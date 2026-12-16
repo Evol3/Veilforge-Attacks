@@ -1,0 +1,61 @@
+{
+  "id": "verdant-tide",
+  "skill_name": "Verdant Tide Breaker",
+  "chant": "Green leaves upon the waves, break upon my foe!",
+  "category": "signature",
+  "element": "water",
+  "palette": [
+    "teal",
+    "mint"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 168,
+    "h": 140
+  },
+  "cell_1x": {
+    "w": 84,
+    "h": 70
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 72,
+    "y": 134,
+    "type": "ground",
+    "attach": "ground under the target (feet); the wave curls up from the ground"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      2,
+      3
+    ]
+  },
+  "sfx_hint": "Water drop plink, slash with water trail (f1), surging wave (f2), wave crash (f3), spray and splash tail.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Mio Aoba signature/ult (teal greatsword)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Invented skill and chant.",
+  "character": "Mio Aoba",
+  "character_id": "mio-aoba",
+  "rarity": "SSR",
+  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2); also art/character-designs/README.md table",
+  "name_source": "invented",
+  "element_source": "visual only (no element assigned in the game yet); teal glowing greatsword, mint hair"
+}
