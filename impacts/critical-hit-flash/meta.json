@@ -1,0 +1,55 @@
+{
+  "id": "critical-hit-flash",
+  "skill_name": "Fatal Bloom",
+  "chant": null,
+  "category": "impacts",
+  "element": "neutral",
+  "palette": [
+    "crimson",
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 172,
+    "h": 172
+  },
+  "cell_1x": {
+    "w": 86,
+    "h": 86
+  },
+  "pixel_scale": 2,
+  "fps": 18,
+  "duration_ms": 444,
+  "loop": false,
+  "anchor": {
+    "x": 84,
+    "y": 88,
+    "type": "center",
+    "attach": "target hit point, draw above other hit effects"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      2
+    ]
+  },
+  "sfx_hint": "sharp high slash-ring + glass shatter, dramatic",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "any critical hit",
+    "pair with screen shake on peak"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": ""
+}

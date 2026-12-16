@@ -32,4 +32,7 @@ All sheets: one row, left to right, transparent, `pixel_scale` 2 (one FX pixel =
 | [slashes/double-x-slash](slashes/double-x-slash/) | Twin Fang Cross | neutral | 8 | 20 | one-shot | 136x160 | center | ![](slashes/double-x-slash/preview.gif) |
 | [slashes/heavy-crescent-slash](slashes/heavy-crescent-slash/) | Crescent Rend | neutral | 8 | 16 | one-shot | 184x168 | center | ![](slashes/heavy-crescent-slash/preview.gif) |
 | [slashes/sword-slash-arc](slashes/sword-slash-arc/) | Moonedge Cut | neutral | 8 | 20 | one-shot | 156x136 | center | ![](slashes/sword-slash-arc/preview.gif) |
+| [impacts/critical-hit-flash](impacts/critical-hit-flash/) | Fatal Bloom | neutral | 8 | 18 | one-shot | 172x172 | center | ![](impacts/critical-hit-flash/preview.gif) |
+| [impacts/heavy-impact-burst](impacts/heavy-impact-burst/) | Thunderous Ruin | neutral | 8 | 16 | one-shot | 164x168 | center | ![](impacts/heavy-impact-burst/preview.gif) |
+| [impacts/hit-spark](impacts/hit-spark/) | Spark Kiss | neutral | 8 | 24 | one-shot | 148x156 | center | ![](impacts/hit-spark/preview.gif) |
 <!-- FX-INDEX:END -->

@@ -1,0 +1,54 @@
+{
+  "id": "hit-spark",
+  "skill_name": "Spark Kiss",
+  "chant": null,
+  "category": "impacts",
+  "element": "neutral",
+  "palette": [
+    "steel",
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 148,
+    "h": 156
+  },
+  "cell_1x": {
+    "w": 74,
+    "h": 78
+  },
+  "pixel_scale": 2,
+  "fps": 24,
+  "duration_ms": 333,
+  "loop": false,
+  "anchor": {
+    "x": 72,
+    "y": 82,
+    "type": "center",
+    "attach": "target hit point"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      1
+    ]
+  },
+  "sfx_hint": "short crisp tick/snap",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "any light/normal hit, combo filler"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": ""
+}

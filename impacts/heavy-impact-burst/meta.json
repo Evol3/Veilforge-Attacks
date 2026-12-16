@@ -1,0 +1,55 @@
+{
+  "id": "heavy-impact-burst",
+  "skill_name": "Thunderous Ruin",
+  "chant": null,
+  "category": "impacts",
+  "element": "neutral",
+  "palette": [
+    "fire",
+    "smoke"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 164,
+    "h": 168
+  },
+  "cell_1x": {
+    "w": 82,
+    "h": 84
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 78,
+    "y": 90,
+    "type": "center",
+    "attach": "target hit point (or ground under hammer)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      1
+    ]
+  },
+  "sfx_hint": "heavy thud + boom, rumble and dust tail",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "hammers, maces, heavy punches",
+    "Ash Brute, Ash Bulwark"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": ""
+}
