@@ -1,0 +1,62 @@
+{
+  "id": "crimson-phoenix-ascension",
+  "skill_name": "Crimson Phoenix Ascension",
+  "chant": "Rise from the ashes, crimson phoenix!",
+  "category": "signature",
+  "element": "fire",
+  "palette": [
+    "fire",
+    "crimson",
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 188,
+    "h": 172
+  },
+  "cell_1x": {
+    "w": 94,
+    "h": 86
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 82,
+    "y": 90,
+    "type": "center",
+    "attach": "centred on the target (or on Beniko as a self-buff ult)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      2,
+      4
+    ]
+  },
+  "sfx_hint": "Fire whoosh rising, wing flap roar (f2), phoenix cry + bright flame burst (f3), shockwave ring thump (f4), crackling feathers.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Beniko Ran signature/ult (gold-crimson sword)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Invented skill and chant.",
+  "character": "Beniko Ran",
+  "character_id": "beniko-ran",
+  "rarity": "SSR",
+  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2); also art/character-designs/README.md table",
+  "name_source": "invented",
+  "element_source": "visual only (no element assigned in the game yet); gold-crimson glowing sword, gold and red armour"
+}
