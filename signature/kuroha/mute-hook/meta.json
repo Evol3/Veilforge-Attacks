@@ -1,0 +1,59 @@
+{
+  "id": "mute-hook",
+  "skill_name": "Mute Hook",
+  "chant": "Hush. The gate hears only me.",
+  "category": "signature",
+  "element": "void",
+  "palette": [
+    "hush"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 168,
+    "h": 180
+  },
+  "cell_1x": {
+    "w": 84,
+    "h": 90
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 76,
+    "y": 94,
+    "type": "center",
+    "attach": "target centre"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3
+    ]
+  },
+  "sfx_hint": "Sound drains away (reverse swell/ducking f0-f2), then a single dry sharp cut (f3) and a low void suck; near-silent tail.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kuroha skill \"Mute Hook\" (src/game/data.ts line 303)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Frames 0-1 are silence rings shrinking inward (sound designer: drain the room before the cut). Game skill name, invented chant.",
+  "character": "Kuroha (id sable)",
+  "character_id": "sable",
+  "rarity": "SSR",
+  "rarity_source": "src/game/data.ts line 306 rarity \"eclipse\"; AGENTS.md line 358 labels Eclipse as SSR; design README line 104 says she is not UR/LR",
+  "name_source": "game",
+  "element_source": "game (src/game/data.ts: void)"
+}
