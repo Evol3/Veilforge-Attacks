@@ -38,6 +38,8 @@ All sheets: one row, left to right, transparent, `pixel_scale` 2 (one FX pixel =
 | [magic/lightning-strike](magic/lightning-strike/) | Heaven Splitter | lightning | 8 | 16 | one-shot | 136x164 | ground | ![](magic/lightning-strike/preview.gif) |
 | [magic/nature-thorn-bloom](magic/nature-thorn-bloom/) | Thornbloom Waltz | nature | 8 | 12 | one-shot | 172x144 | ground | ![](magic/nature-thorn-bloom/preview.gif) |
 | [magic/void-rift](magic/void-rift/) | Abyssal Maw | void | 8 | 12 | one-shot | 168x160 | center | ![](magic/void-rift/preview.gif) |
+| [beams/radiant-beam](beams/radiant-beam/) | Solaris Ray | light | 8 | 14 | one-shot | 344x80 | left | ![](beams/radiant-beam/preview.gif) |
+| [projectiles/spirit-arrow](projectiles/spirit-arrow/) | Azure Wing Arrow | wind | 8 | 12 | loop | 164x112 | center | ![](projectiles/spirit-arrow/preview.gif) |
 | [impacts/critical-hit-flash](impacts/critical-hit-flash/) | Fatal Bloom | neutral | 8 | 18 | one-shot | 172x172 | center | ![](impacts/critical-hit-flash/preview.gif) |
 | [impacts/heavy-impact-burst](impacts/heavy-impact-burst/) | Thunderous Ruin | neutral | 8 | 16 | one-shot | 164x168 | center | ![](impacts/heavy-impact-burst/preview.gif) |
 | [impacts/hit-spark](impacts/hit-spark/) | Spark Kiss | neutral | 8 | 24 | one-shot | 148x156 | center | ![](impacts/hit-spark/preview.gif) |

@@ -1,0 +1,57 @@
+{
+  "id": "radiant-beam",
+  "skill_name": "Solaris Ray",
+  "chant": "Gather, light of a thousand suns!",
+  "category": "beams",
+  "element": "light",
+  "palette": [
+    "light"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 344,
+    "h": 80
+  },
+  "cell_1x": {
+    "w": 172,
+    "h": 40
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 4,
+    "y": 40,
+    "type": "left",
+    "attach": "left end (origin) at the caster hand/weapon tip; beam fires to the right"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      2,
+      3,
+      4
+    ]
+  },
+  "sfx_hint": "charge whine, sustained bright beam hum (hits 2-4), fizzle out",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "light casters, ultimates",
+    "Seraphine",
+    "Wynn"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": "Fixed-length beam; frames 03-04 are the sustain pair (can be ping-ponged to hold the beam longer)."
+}
