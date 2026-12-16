@@ -5,56 +5,59 @@
   "category": "signature",
   "element": "void",
   "palette": [
-    "moon"
+    "moon",
+    "void"
   ],
   "sheet": "sheet.png",
   "sheet_1x": "sheet@1x.png",
   "layout": {
-    "columns": 10,
+    "columns": 12,
     "rows": 1,
     "order": "left-to-right"
   },
-  "frames": 10,
+  "frames": 12,
   "cell": {
-    "w": 164,
-    "h": 148
+    "w": 272,
+    "h": 208
   },
   "cell_1x": {
-    "w": 82,
-    "h": 74
+    "w": 136,
+    "h": 104
   },
   "pixel_scale": 2,
-  "fps": 14,
-  "duration_ms": 714,
+  "fps": 12,
+  "duration_ms": 1000,
   "loop": false,
   "anchor": {
-    "x": 82,
-    "y": 140,
+    "x": 136,
+    "y": 202,
     "type": "ground",
-    "attach": "ground under the target (feet). The crescent forms high above and drops onto them."
+    "attach": "ground under the target (feet). The moon appears high above, falls and crashes onto them; the crater/crack line sits on the anchor."
   },
   "sync": {
     "anticipation": 0,
     "peak": 4,
-    "end": 9,
+    "end": 11,
     "hits": [
+      3,
       4,
       5
     ]
   },
-  "sfx_hint": "Airy whoosh as the crescent forms, descending pitch whistle on the fall (f3), huge deep boom + glass shatter on impact (f4), ringing eclipse swell (f5), crystalline debris tail.",
+  "sfx_hint": "Rising choir hum as the moon appears (f1), descending roar/whistle on the dive (f2), first ground contact crunch (f3), huge white-out boom (f4, main hit), violet explosion rumble (f5), ringing eclipse tone (f6), crystal shard scatter and tinkling fall (f7-f8), long low rumble and sparkle tail (f9-f11).",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
   "fits": [
     "Nyxara Mikazuki ult \"Moonfall\" (src/game/kits.ts line 52; skill in data.ts)"
   ],
-  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Skill name is from the game; the chant is invented. 10 frames: 0-2 crescent forms, 3 falling smear, 4 impact flash, 5 eclipse ring, 6-9 cracks, shards and embers fade.",
+  "source": "GenerateImage key art (2 images, second made with the first as reference) -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via signature/_pipeline/moonfall_v2.py)",
+  "notes": "v2 (2026-12-16): rebuilt as the LR showpiece. 12 frames @ 12 fps (1 s): 0 star glint, 1 giant moon appears high, 2 moon dives with speed streaks, 3 moon lands (first contact, hit), 4 white-core flash peak (main hit + screen shake), 5 violet explosion (aftershock hit), 6 eclipse ring on the ground, 7 crescent shards burst up, 8 shards fall, 9-11 long falloff (embers, cracks, motes). Two key-art images (frames 0-5 and 6-11) merged on a shared ground line. Game skill name, invented chant.",
   "character": "Nyxara Mikazuki",
   "character_id": "nyxara",
   "rarity": "LR",
   "rarity_source": "art/character-designs/README.md (Veilforgev2) line 99; CLAUDE.md line 11",
   "name_source": "game",
-  "element_source": "game (src/game/data.ts: void)"
+  "element_source": "game (src/game/data.ts: void)",
+  "version": 2
 }
