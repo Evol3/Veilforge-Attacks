@@ -75,6 +75,12 @@ Non-attack FX researched against the live game ([study/game-context.md](study/ga
 | [stage/snowfall-frost](stage/snowfall-frost/) | Hoarfrost Drift | background | ice | 32 | 10 | loop | 320x192 | center | ![](stage/snowfall-frost/preview.gif) |
 | [stage/stage-entry-rift](stage/stage-entry-rift/) | Veil Tear | front | void | 14 | 16 | one-shot | 240x300 | center | ![](stage/stage-entry-rift/preview.gif) |
 | [stage/void-wisps](stage/void-wisps/) | Hollow Rift Wisps | background | void | 32 | 10 | loop | 320x192 | center | ![](stage/void-wisps/preview.gif) |
+| [gacha/card-flip-shine](gacha/card-flip-shine/) | Fortune Gleam | ui | light | 10 | 20 | one-shot | 120x176 | center | ![](gacha/card-flip-shine/preview.gif) |
+| [gacha/reveal-lr](gacha/reveal-lr/) | Moonhunt Eclipse Apotheosis | ui | void | 20 | 16 | one-shot | 352x352 | center | ![](gacha/reveal-lr/preview.gif) |
+| [gacha/reveal-sr](gacha/reveal-sr/) | Nova Flare | ui | light | 10 | 20 | one-shot | 192x192 | center | ![](gacha/reveal-sr/preview.gif) |
+| [gacha/reveal-ssr](gacha/reveal-ssr/) | Eclipse Crown Burst | ui | light | 14 | 20 | one-shot | 256x256 | center | ![](gacha/reveal-ssr/preview.gif) |
+| [gacha/reveal-ur](gacha/reveal-ur/) | Crimson Rift Ascension | ui | fire | 16 | 18 | one-shot | 288x288 | center | ![](gacha/reveal-ur/preview.gif) |
+| [gacha/summon-circle](gacha/summon-circle/) | Altar of Binding | ui | light | 12 | 12 | loop | 264x264 | center | ![](gacha/summon-circle/preview.gif) |
 <!-- WORLD-INDEX:END -->
 
 <!-- SIGNATURE-INDEX:START -->

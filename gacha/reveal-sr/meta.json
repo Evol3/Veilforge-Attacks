@@ -1,0 +1,58 @@
+{
+  "id": "reveal-sr",
+  "skill_name": "Nova Flare",
+  "chant": null,
+  "category": "gacha",
+  "layer": "ui",
+  "element": "light",
+  "palette": [
+    "nova"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 192,
+    "h": 192
+  },
+  "cell_1x": {
+    "w": 96,
+    "h": 96
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 96.0,
+    "y": 96.0,
+    "type": "center",
+    "attach": "centre of the card being revealed"
+  },
+  "sync": {
+    "anticipation": 1,
+    "peak": 3,
+    "hits": [
+      3
+    ],
+    "end": 9
+  },
+  "sfx_hint": "bright two-note chime peaking on frame 3 (matches sfx.nova triad)",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "reveal.tsx phase \"rarity\" when card.rarity === \"nova\""
+  ],
+  "fits": [
+    "SR tier card reveal (live game: Nova, teal #3ec6c2)",
+    "10-pull: plays once per SR card (RarityImpact, 320 ms per card)"
+  ],
+  "source": "Procedural (fx-work/batch3/gacha.py)",
+  "notes": "Fast and compact (0.5 s) so a 10-pull is not slowed down: glint, 8 rays on frame 3, ring and 8 sparkles drifting out. Teal is the live game Nova colour."
+}

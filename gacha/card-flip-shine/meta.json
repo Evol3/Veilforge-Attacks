@@ -1,0 +1,58 @@
+{
+  "id": "card-flip-shine",
+  "skill_name": "Fortune Gleam",
+  "chant": null,
+  "category": "gacha",
+  "layer": "ui",
+  "element": "light",
+  "palette": [
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 120,
+    "h": 176
+  },
+  "cell_1x": {
+    "w": 60,
+    "h": 88
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 60,
+    "y": 88,
+    "type": "center",
+    "attach": "over the card, centred (cell is a 2:3 card with a 3 px margin)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "hits": [
+      4
+    ],
+    "end": 9
+  },
+  "sfx_hint": "quick glassy swish across frames 1-7 with a tiny ting on the corner sparkle (frame 7)",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "reveal.tsx card flip when a card is shown (index < opened)"
+  ],
+  "fits": [
+    "card flip / card reveal in the summon grid (2:3 cards)",
+    "new-card shine, shop item highlight; scale to the card size in code (pixel look is fine at 1.5-2x)"
+  ],
+  "source": "Procedural (fx-work/batch3/gacha.py)",
+  "notes": "A diagonal white-gold band sweeps the card (1-7) while the border lights up around it, with corner sparkles on 0, 3-4 and 6-8 and a dotted border twinkle on 9. Gold works for every tier; tint it with a CSS filter or per-rarity colour if wanted."
+}

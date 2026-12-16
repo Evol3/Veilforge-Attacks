@@ -1,0 +1,59 @@
+{
+  "id": "summon-circle",
+  "skill_name": "Altar of Binding",
+  "chant": "By oath and ember, open.",
+  "category": "gacha",
+  "layer": "ui",
+  "element": "light",
+  "palette": [
+    "gold",
+    "rift"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 264,
+    "h": 264
+  },
+  "cell_1x": {
+    "w": 132,
+    "h": 132
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 1000,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 132.0,
+    "y": 132.0,
+    "type": "center",
+    "attach": "screen centre of the summon anticipation"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 0,
+    "end": 11
+  },
+  "sfx_hint": "loop: low choir hum with a soft heartbeat pulse on frame 0",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "reveal.tsx phase \"anticipation\" (800 ms; loop it)",
+    "summon.tsx idle background"
+  ],
+  "fits": [
+    "summon anticipation phase (\"THE RIFT OPENS\", reveal.tsx)",
+    "summon tab idle, banner screens",
+    "any binding/contract moment"
+  ],
+  "source": "Procedural (fx-work/batch3/gacha.py)",
+  "notes": "Gold outer ring with 24 rotating rune ticks, 12 counter-rotating glyph dots, a rotating hexagram, a pulsing rift-red inner ring and a vertical rift eye in the centre (the altar.jpg portal). Every part rotates by its own symmetry angle per loop, so it is seamless. Replaces or sits over the CSS rift-spin/rift-pulse rings (256px vs the CSS 288px ring, scale 1.125x)."
+}

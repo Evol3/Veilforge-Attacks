@@ -1,0 +1,60 @@
+{
+  "id": "reveal-ur",
+  "skill_name": "Crimson Rift Ascension",
+  "chant": null,
+  "category": "gacha",
+  "layer": "ui",
+  "element": "fire",
+  "palette": [
+    "rift",
+    "gold",
+    "void"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 16,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 16,
+  "cell": {
+    "w": 288,
+    "h": 288
+  },
+  "cell_1x": {
+    "w": 144,
+    "h": 144
+  },
+  "pixel_scale": 2,
+  "fps": 18,
+  "duration_ms": 889,
+  "loop": false,
+  "anchor": {
+    "x": 144.0,
+    "y": 144.0,
+    "type": "center",
+    "attach": "centre of the card / screen"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 5,
+    "hits": [
+      5
+    ],
+    "end": 15
+  },
+  "sfx_hint": "tearing crack (0-4), huge boom on frame 5, crackling ember glitter tail",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "top-tier reveal before the full-art Reveal screen (needs a UR tier in game data; today all top units are Eclipse)"
+  ],
+  "fits": [
+    "UR tier reveal (design docs / prototype UR red; uses the game rift red #e23d4a)",
+    "Eclipse-banner featured units (UR Homura, Seraphine, Vorr per signature/ROSTER.md)"
+  ],
+  "source": "Procedural (fx-work/batch3/gacha.py)",
+  "notes": "A rift crack tears open (0-4) with a gold rim, explodes into 16 alternating red/gold rays on frame 5, then shockwave rings, a red-gold star, a crack that seals to a line (9-11) and red and gold glitter. Uses the same rift motif as the summon circle and stage-entry-rift."
+}
