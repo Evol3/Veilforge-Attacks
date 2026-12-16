@@ -1,0 +1,61 @@
+{
+  "id": "ribbon-theft",
+  "skill_name": "Ribbon Theft",
+  "chant": "Nine ribbons, one little theft. I will take that, thank you!",
+  "category": "signature",
+  "element": "nature",
+  "palette": [
+    "petal",
+    "nature",
+    "crimson"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 156,
+    "h": 156
+  },
+  "cell_1x": {
+    "w": 78,
+    "h": 78
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 72,
+    "y": 84,
+    "type": "center",
+    "attach": "centred on the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3
+    ]
+  },
+  "sfx_hint": "",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kohaku skill \"Ribbon Theft\" (src/game/data.ts l.156): damage plus a small heal"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Game skill name, invented chant. Frame 3 is the cinch (hit); on frame 4 the ribbons carry red/green orbs away, so a heal on Kohaku can trigger there.",
+  "character": "Kohaku (id lunette)",
+  "character_id": "lunette",
+  "rarity": "SSR",
+  "rarity_source": "Raf confirmed 2026-12-16",
+  "name_source": "game",
+  "element_source": "game (src/game/data.ts: bloom)"
+}
