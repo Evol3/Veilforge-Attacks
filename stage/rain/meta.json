@@ -1,0 +1,63 @@
+{
+  "id": "rain",
+  "skill_name": "Weeping Sky Rain",
+  "chant": null,
+  "category": "stage",
+  "layer": "background",
+  "element": "water",
+  "palette": [
+    "water"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 16,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 16,
+  "cell": {
+    "w": 320,
+    "h": 192
+  },
+  "cell_1x": {
+    "w": 160,
+    "h": 96
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 1000,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 160,
+    "y": 96,
+    "type": "center",
+    "attach": "whole battle area; for depth draw one copy behind and one in front of the characters"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 0,
+    "end": 15
+  },
+  "tile": {
+    "x": true,
+    "y": true,
+    "note": "tile across the whole battle area; seamless on both axes"
+  },
+  "edge_ok": "tileable fullscreen overlay: pixels cross the cell edges on purpose and wrap to the opposite edge",
+  "sfx_hint": "loop: steady rain hiss, no thunder (add a separate thunder one-shot if wanted)",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "weather layer for any outdoor stage"
+  ],
+  "fits": [
+    "biomes: storm coast, rainy camp, harbour, swamp, monsoon forest, any outdoor night stage as weather",
+    "Jin Kurogane (Rain Sword) and tide skills as a weather layer",
+    "e.g. current placeholder story camp \"In the Rain\""
+  ],
+  "source": "Procedural (fx-work/batch3/stage.py); every particle moves a whole number of tile heights per loop and sways on an integer period, so the loop and the tile both wrap exactly",
+  "notes": "Streaks slant slightly left and fall at 3-5 tile heights per loop (fast, so 16 fps). Bright tip at the bottom of each streak. Splashes are not in the tile; pair with impacts/hit-spark recoloured if ground splashes are wanted."
+}

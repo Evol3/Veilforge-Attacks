@@ -1,0 +1,63 @@
+{
+  "id": "snowfall-frost",
+  "skill_name": "Hoarfrost Drift",
+  "chant": null,
+  "category": "stage",
+  "layer": "background",
+  "element": "ice",
+  "palette": [
+    "ice"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 32,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 32,
+  "cell": {
+    "w": 320,
+    "h": 192
+  },
+  "cell_1x": {
+    "w": 160,
+    "h": 96
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 3200,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 160,
+    "y": 96,
+    "type": "center",
+    "attach": "whole battle area"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 0,
+    "end": 31
+  },
+  "tile": {
+    "x": true,
+    "y": true,
+    "note": "tile across the whole battle area; seamless on both axes"
+  },
+  "edge_ok": "tileable fullscreen overlay: pixels cross the cell edges on purpose and wrap to the opposite edge",
+  "sfx_hint": "loop: soft cold wind, occasional tiny glass-chime on a frost glint",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "battle backdrop overlay for snow/ice biomes"
+  ],
+  "fits": [
+    "biomes: snowfield, frozen road, mountain pass, winter town, ice cave, frozen lake",
+    "ice-boss arenas",
+    "e.g. current placeholder stage Frost Mile"
+  ],
+  "source": "Procedural (fx-work/batch3/stage.py); every particle moves a whole number of tile heights per loop and sways on an integer period, so the loop and the tile both wrap exactly",
+  "notes": "Two depths: near flakes are 5-px plus shapes falling twice as fast, far flakes are single pixels. Six frost glints twinkle at staggered times. No ground mist in the tile (a tile cannot hold a floor band); add the mist in code as a CSS gradient if wanted."
+}

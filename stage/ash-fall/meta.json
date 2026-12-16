@@ -1,0 +1,64 @@
+{
+  "id": "ash-fall",
+  "skill_name": "Ashfall Veil",
+  "chant": null,
+  "category": "stage",
+  "layer": "background",
+  "element": "fire",
+  "palette": [
+    "ash",
+    "fire"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 32,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 32,
+  "cell": {
+    "w": 320,
+    "h": 192
+  },
+  "cell_1x": {
+    "w": 160,
+    "h": 96
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 3200,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 160,
+    "y": 96,
+    "type": "center",
+    "attach": "whole battle area (draw between the backdrop and the characters for depth, or a second copy in front at lower count)"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 16,
+    "end": 31
+  },
+  "tile": {
+    "x": true,
+    "y": true,
+    "note": "tile across the whole battle area; seamless on both axes"
+  },
+  "edge_ok": "tileable fullscreen overlay: pixels cross the cell edges on purpose and wrap to the opposite edge",
+  "sfx_hint": "loop: low wind with a faint crackle; very quiet, sits under the battle",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "battle backdrop overlay for fire/ash biomes"
+  ],
+  "fits": [
+    "biomes: burned town, volcanic slope, war-torn ruins, smouldering battlefield, forge district",
+    "fire-boss arenas",
+    "e.g. current placeholder stages: the academy courtyard, Dragonheat"
+  ],
+  "source": "Procedural (fx-work/batch3/stage.py); every particle moves a whole number of tile heights per loop and sways on an integer period, so the loop and the tile both wrap exactly",
+  "notes": "Sparse on purpose (56 flakes + 5 embers per 320x192 tile) so it never competes with the chibis. Ash uses the dark-to-mid ash ramp only; embers are the only bright pixels."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "enemy-dissolve-ash",
+  "skill_name": "Ashen Unbinding",
+  "chant": null,
+  "category": "stage",
+  "layer": "front",
+  "element": "neutral",
+  "palette": [
+    "ash",
+    "smoke",
+    "fire"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 14,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 14,
+  "cell": {
+    "w": 192,
+    "h": 256
+  },
+  "cell_1x": {
+    "w": 96,
+    "h": 128
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 1000,
+  "loop": false,
+  "anchor": {
+    "x": 96,
+    "y": 236,
+    "type": "ground",
+    "attach": "defeated enemy feet (bottom-centre)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "hits": [
+      0
+    ],
+    "end": 13
+  },
+  "sfx_hint": "soft whump on frame 0, then a dry crumbling hiss rising and fading",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "enemy hp reaches 0 (pair with the sprite defeat frames from grunt-spritesheets)"
+  ],
+  "fits": [
+    "any defeated enemy or grunt (Ashen Legion fits the ash look)",
+    "recolour the embers to the enemy element for variety"
+  ],
+  "source": "Procedural (fx-work/batch3/stage2.py)",
+  "notes": "A body-sized column of ash crumbles from the feet up behind a glowing ember front (0-9), with a ground puff ring (0-3), smoke at the feet (0-5) and ash flecks lifting off and fading (2-13). In code, clip the enemy sprite from the bottom up in sync with the ember front (front line y = anchor.y - t*18 px in sheet scale, i.e. 9 art px per frame) so the body burns away behind it; the sparse ash flecks overlay the remaining body. The column is sized for ~185px-tall grunts. Frames 11-13 are sparse on purpose."
+}

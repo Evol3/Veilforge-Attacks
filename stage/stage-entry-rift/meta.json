@@ -1,0 +1,61 @@
+{
+  "id": "stage-entry-rift",
+  "skill_name": "Veil Tear",
+  "chant": "The veil parts. Something answers.",
+  "category": "stage",
+  "layer": "front",
+  "element": "void",
+  "palette": [
+    "rift",
+    "gold",
+    "void"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 14,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 14,
+  "cell": {
+    "w": 240,
+    "h": 300
+  },
+  "cell_1x": {
+    "w": 120,
+    "h": 150
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 875,
+  "loop": false,
+  "anchor": {
+    "x": 120,
+    "y": 144,
+    "type": "center",
+    "attach": "centre of the enemy side (or the boss)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 7,
+    "hits": [
+      7
+    ],
+    "end": 13
+  },
+  "sfx_hint": "rising tearing-cloth shriek (0-6), bright boom on frame 7, glassy sparkle tail",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "battle start / boss intro (before enemy sprites appear on frame 7)",
+    "pair with stage/boss-aura-rift"
+  ],
+  "fits": [
+    "battle start (enemies step out of the tear), boss intro, wave change, summon-to-field",
+    "any biome (it is the game's rift motif, not a place)"
+  ],
+  "source": "Procedural (fx-work/batch3/stage2.py)",
+  "notes": "A gold-rimmed crack (0-2) tears open into a red rift with a void core (3-6), flashes gold-white on 7, throws a shockwave ring and sparkles (8-11) and seals to a single glint (12-13). Uses the altar.jpg ring colours (gold rim, rift red core)."
+}

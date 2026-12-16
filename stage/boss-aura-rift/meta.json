@@ -1,0 +1,59 @@
+{
+  "id": "boss-aura-rift",
+  "skill_name": "Riftborn Dread",
+  "chant": null,
+  "category": "stage",
+  "layer": "behind",
+  "element": "void",
+  "palette": [
+    "rift",
+    "void"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 208,
+    "h": 296
+  },
+  "cell_1x": {
+    "w": 104,
+    "h": 148
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 800,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 104,
+    "y": 272,
+    "type": "ground",
+    "attach": "boss feet (bottom-centre); draw BEHIND the boss sprite"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 4,
+    "end": 7
+  },
+  "sfx_hint": "loop: deep ominous rumble with a heartbeat-like swell every loop",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "enemy with boss: true for the whole fight",
+    "pair with stage/stage-entry-rift on the boss intro"
+  ],
+  "fits": [
+    "any boss or elite enemy (engine Combatant.boss = true)",
+    "enemy-side ultimate-ready state",
+    "e.g. current placeholder bosses Kairi, Vorr, Homura, Nyxara, Kuroha"
+  ],
+  "source": "Procedural (fx-work/batch3/stage2.py)",
+  "notes": "Rift-red flame envelope with a dithered dark-violet inner haze and a rotating 8-tick rune ring at the feet; centre left clear so the boss stays readable. Same construction as auras/battle-aura-gold so the player and boss auras feel like a pair (gold vs rift red)."
+}

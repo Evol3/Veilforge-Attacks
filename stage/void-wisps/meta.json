@@ -1,0 +1,65 @@
+{
+  "id": "void-wisps",
+  "skill_name": "Hollow Rift Wisps",
+  "chant": null,
+  "category": "stage",
+  "layer": "background",
+  "element": "void",
+  "palette": [
+    "void",
+    "rift"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 32,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 32,
+  "cell": {
+    "w": 320,
+    "h": 192
+  },
+  "cell_1x": {
+    "w": 160,
+    "h": 96
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 3200,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 160,
+    "y": 96,
+    "type": "center",
+    "attach": "whole battle area"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 0,
+    "end": 31
+  },
+  "tile": {
+    "x": true,
+    "y": true,
+    "note": "tile across the whole battle area; seamless on both axes"
+  },
+  "edge_ok": "tileable fullscreen overlay: pixels cross the cell edges on purpose and wrap to the opposite edge",
+  "sfx_hint": "loop: low eerie drone with faint whispery shimmers",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "battle backdrop overlay for void/rift biomes",
+    "title/entrance screen"
+  ],
+  "fits": [
+    "biomes: void rift, cursed ruins, dimensional tear, haunted night, moon realm, final-dungeon",
+    "void-boss arenas (Nyxara, Kuroha)",
+    "e.g. current placeholder stages Moonhunt / The Quiet Gate"
+  ],
+  "source": "Procedural (fx-work/batch3/stage.py); every particle moves a whole number of tile heights per loop and sways on an integer period, so the loop and the tile both wrap exactly",
+  "notes": "Wisps are 3-6 px tails that wave as they rise (lighter head, darker tail); a few rift-red specks hint at the tear. Reads violet-on-brown on the current backdrop and blends with the entrance.jpg moon."
+}

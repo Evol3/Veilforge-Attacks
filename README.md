@@ -2,7 +2,7 @@
 
 Attack and effect sprite sheets for Veilforge, the anime-style isekai gacha game in [Evol3/Veilforgev2](https://github.com/Evol3/Veilforgev2).
 
-This repo is only for attack visuals: slashes, magic, beams, arrows and other projectiles, auras, abilities, buffs, debuffs, impacts and hit sparks. Character and enemy sprites live in Veilforgev2.
+This repo holds attack visuals and, since batch 3, world/UI FX (particles, stage ambients, gacha and status). Attack visuals: slashes, magic, beams, arrows and other projectiles, auras, abilities, buffs, debuffs, impacts and hit sparks. Character and enemy sprites live in Veilforgev2.
 
 ## Folders
 - `slashes/` sword, dagger, claw and weapon trails
@@ -12,6 +12,10 @@ This repo is only for attack visuals: slashes, magic, beams, arrows and other pr
 - `auras/` looping character auras, charge-ups, buffs and debuffs
 - `abilities/` ultimates, summons, shields, heals, AoE fields
 - `impacts/` hit sparks, explosions, dust, death puffs
+- `particles/` small particle sprites with emitter notes (embers, snow, motes, petals, pickups)
+- `stage/` biome ambient loops, boss aura, battle-entry tear, enemy dissolve
+- `gacha/` summon circle, rarity reveal bursts, card shine
+- `status/` battle status overlays, heal, level-up, star-up
 - `signature/` character-specific signature skills and ultimates for SSR, UR and LR characters
 - `signature/` character-specific signature skills and ultimates for SSR, UR and LR characters
 - `study/` research notes on how professional pixel VFX are made
@@ -50,6 +54,28 @@ All sheets: one row, left to right, transparent, `pixel_scale` 2 (one FX pixel =
 | [impacts/heavy-impact-burst](impacts/heavy-impact-burst/) | Thunderous Ruin | neutral | 8 | 16 | one-shot | 164x168 | center | ![](impacts/heavy-impact-burst/preview.gif) |
 | [impacts/hit-spark](impacts/hit-spark/) | Spark Kiss | neutral | 8 | 24 | one-shot | 148x156 | center | ![](impacts/hit-spark/preview.gif) |
 <!-- FX-INDEX:END -->
+
+<!-- WORLD-INDEX:START -->
+## Particles, stage, gacha and status FX (batch 3)
+
+Non-attack FX researched against the live game ([study/game-context.md](study/game-context.md)). Stage FX are named by biome or mood because the story and stage content is a placeholder. Same files and meta.json schema as above, plus `layer` (background / behind / front / ui), and for some effects `tile`, `edge_ok` or `emitter` (see [study/meta-schema.md](study/meta-schema.md)). Stage ambients also have `preview-stage.gif` over the battle backdrop; particles have `emitter-preview.gif`.
+
+| Path | Name | Layer | Element | Frames | FPS | Type | Cell (px) | Anchor | Preview |
+|---|---|---|---|---|---|---|---|---|---|
+| [particles/ember-mote](particles/ember-mote/) | Ember Mote | front | fire | 6 | 10 | loop | 20x20 | center | ![](particles/ember-mote/preview.gif) |
+| [particles/ink-petal](particles/ink-petal/) | Ink-Tipped Petal | front | nature | 8 | 10 | loop | 28x28 | center | ![](particles/ink-petal/preview.gif) |
+| [particles/rift-mote](particles/rift-mote/) | Rift Mote | front | void | 8 | 10 | loop | 24x24 | center | ![](particles/rift-mote/preview.gif) |
+| [particles/shard-pickup](particles/shard-pickup/) | Rift Shard Get | ui | neutral | 10 | 20 | one-shot | 88x104 | center | ![](particles/shard-pickup/preview.gif) |
+| [particles/snowflake](particles/snowflake/) | Frost Flake | front | ice | 8 | 8 | loop | 24x24 | center | ![](particles/snowflake/preview.gif) |
+| [stage/ash-fall](stage/ash-fall/) | Ashfall Veil | background | fire | 32 | 10 | loop | 320x192 | center | ![](stage/ash-fall/preview.gif) |
+| [stage/boss-aura-rift](stage/boss-aura-rift/) | Riftborn Dread | behind | void | 8 | 10 | loop | 208x296 | ground | ![](stage/boss-aura-rift/preview.gif) |
+| [stage/enemy-dissolve-ash](stage/enemy-dissolve-ash/) | Ashen Unbinding | front | neutral | 14 | 14 | one-shot | 192x256 | ground | ![](stage/enemy-dissolve-ash/preview.gif) |
+| [stage/festival-lantern-sparks](stage/festival-lantern-sparks/) | Lantern Festival Sparks | background | light | 32 | 10 | loop | 320x192 | center | ![](stage/festival-lantern-sparks/preview.gif) |
+| [stage/rain](stage/rain/) | Weeping Sky Rain | background | water | 16 | 16 | loop | 320x192 | center | ![](stage/rain/preview.gif) |
+| [stage/snowfall-frost](stage/snowfall-frost/) | Hoarfrost Drift | background | ice | 32 | 10 | loop | 320x192 | center | ![](stage/snowfall-frost/preview.gif) |
+| [stage/stage-entry-rift](stage/stage-entry-rift/) | Veil Tear | front | void | 14 | 16 | one-shot | 240x300 | center | ![](stage/stage-entry-rift/preview.gif) |
+| [stage/void-wisps](stage/void-wisps/) | Hollow Rift Wisps | background | void | 32 | 10 | loop | 320x192 | center | ![](stage/void-wisps/preview.gif) |
+<!-- WORLD-INDEX:END -->
 
 <!-- SIGNATURE-INDEX:START -->
 ## Signature effects (SSR / UR / LR)
