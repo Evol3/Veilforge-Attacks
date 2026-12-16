@@ -1,0 +1,57 @@
+{
+  "id": "double-x-slash",
+  "skill_name": "Twin Fang Cross",
+  "chant": null,
+  "category": "slashes",
+  "element": "neutral",
+  "palette": [
+    "steel"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 136,
+    "h": 160
+  },
+  "cell_1x": {
+    "w": 68,
+    "h": 80
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 400,
+  "loop": false,
+  "anchor": {
+    "x": 62,
+    "y": 86,
+    "type": "center",
+    "attach": "centred on the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      1,
+      2
+    ]
+  },
+  "sfx_hint": "two sharp swishes (hits 1 and 2), sparkle tinkle tail",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "dual blades",
+    "Ash Skulker",
+    "Gin Nekomata",
+    "fast rogues"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": "Frames 00 and 01 are close (first slash appears then holds at full width); acts as a hit-stop hold."
+}

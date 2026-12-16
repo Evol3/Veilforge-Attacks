@@ -1,0 +1,55 @@
+{
+  "id": "heavy-crescent-slash",
+  "skill_name": "Crescent Rend",
+  "chant": "Moon, bare your fang!",
+  "category": "slashes",
+  "element": "neutral",
+  "palette": [
+    "cyan"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 184,
+    "h": 168
+  },
+  "cell_1x": {
+    "w": 92,
+    "h": 84
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 78,
+    "y": 84,
+    "type": "center",
+    "attach": "in front of the attacker, centred on the target hit point"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      2
+    ]
+  },
+  "sfx_hint": "deep whoosh building to a heavy energy slice, crystalline shatter tail",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "greatsword skills",
+    "SSR/UR glowing-sword women (recolour per sword)",
+    "Ash Brute (heavy)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": ""
+}

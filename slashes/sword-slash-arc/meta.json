@@ -1,0 +1,54 @@
+{
+  "id": "sword-slash-arc",
+  "skill_name": "Moonedge Cut",
+  "chant": null,
+  "category": "slashes",
+  "element": "neutral",
+  "palette": [
+    "steel"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 156,
+    "h": 136
+  },
+  "cell_1x": {
+    "w": 78,
+    "h": 68
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 400,
+  "loop": false,
+  "anchor": {
+    "x": 70,
+    "y": 86,
+    "type": "center",
+    "attach": "weapon arc centre, ~0.45 char-height in front of the attacker at chest height"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      2
+    ]
+  },
+  "sfx_hint": "quick airy blade swish, bright metallic ring on peak",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "basic attack for any sword/katana/greatsword wielder",
+    "Ash Footsoldier, Ash Sergeant"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": "Frame 1->2 changes arc orientation slightly (a smear jump); reads fine at speed."
+}
