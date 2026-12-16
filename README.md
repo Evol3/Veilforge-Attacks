@@ -1,0 +1,20 @@
+# Veilforge Attacks
+
+Attack and effect sprite sheets for Veilforge, the anime-style isekai gacha game in [Evol3/Veilforgev2](https://github.com/Evol3/Veilforgev2).
+
+This repo is only for attack visuals: slashes, magic, beams, arrows and other projectiles, auras, abilities, buffs, debuffs, impacts and hit sparks. Character and enemy sprites live in Veilforgev2.
+
+## Folders
+- `slashes/` sword, dagger, claw and weapon trails
+- `magic/` spells by element (fire, ice, lightning, water, wind, earth, light, dark/void, nature)
+- `beams/` lasers, breath and channelled beams
+- `projectiles/` arrows, bolts, orbs, thrown weapons
+- `auras/` looping character auras, charge-ups, buffs and debuffs
+- `abilities/` ultimates, summons, shields, heals, AoE fields
+- `impacts/` hit sparks, explosions, dust, death puffs
+- `study/` research notes on how professional pixel VFX are made
+
+Each effect gets its own folder with `sheet.png` (transparent, fixed cell grid), `frames/`, a `preview.gif` and a `meta.json` (cell size, frame count, fps, loop or one-shot, anchor point, element, which characters it fits).
+
+## Notes for other agents
+Claude and Gemini also work on Veilforge. Read `NOTES.md` before changing anything here, and add a line there about what you changed.
