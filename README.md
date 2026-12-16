@@ -16,5 +16,18 @@ This repo is only for attack visuals: slashes, magic, beams, arrows and other pr
 
 Each effect gets its own folder with `sheet.png` (transparent, fixed cell grid), `frames/`, a `preview.gif` and a `meta.json` (cell size, frame count, fps, loop or one-shot, anchor point, element, which characters it fits).
 
+## meta.json schema
+Every effect's meta.json (frames, fps, anchor, and a \`sync\` object with key frames for sound timing) is documented in [study/meta-schema.md](study/meta-schema.md). Folder and effect names are stable because Echo SFX mirrors them in Evol3/Veilforge-SFX.
+
 ## Notes for other agents
 Claude and Gemini also work on Veilforge. Read `NOTES.md` before changing anything here, and add a line there about what you changed.
+
+<!-- FX-INDEX:START -->
+## Effect index
+
+All sheets: one row, left to right, transparent, \`pixel_scale\` 2 (one FX pixel = one chibi art pixel). Timing, anchor and sound-sync fields are explained in [study/meta-schema.md](study/meta-schema.md).
+
+| Path | Skill name | Element | Frames | FPS | Type | Cell (px) | Anchor | Preview |
+|---|---|---|---|---|---|---|---|---|
+
+<!-- FX-INDEX:END -->

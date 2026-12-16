@@ -1,0 +1,34 @@
+# meta.json schema (every effect folder)
+
+Effect folder: `<category>/<effect-id>/`. **Folder names and ids are stable**: Echo SFX makes matching sounds in Evol3/Veilforge-SFX under the same `<category>/<effect-id>` names, so never rename. Add a new id instead.
+
+Files: `sheet.png` (game scale, transparent, one row), `sheet@1x.png` (art-pixel scale), `frames/NN.png` (game scale, 0-based), `preview.gif` (dark bg), `preview-dark.gif`, `preview-light.gif`, `preview-dark.png`, `preview-light.png`, `meta.json`.
+
+| Field | Type | Meaning |
+|---|---|---|
+| id | string | Same as the folder name |
+| skill_name | string | In-game named skill ("Crescent Rend") |
+| chant | string or null | Optional spell chant line |
+| category | string | Top-level folder |
+| element | string | neutral, fire, ice, lightning, wind, earth, water, light, void, nature |
+| palette | string[] | Ramps from element-palettes.md |
+| sheet / sheet_1x | string | File names |
+| layout | {columns, rows, order} | Always one row, left to right |
+| frames | int | Frame count (checked against the sheet width) |
+| cell | {w,h} | Cell size in sheet.png pixels (sheet width = w x frames) |
+| cell_1x | {w,h} | Cell size in sheet@1x.png |
+| pixel_scale | int | sheet.png = sheet@1x.png x pixel_scale (nearest). Currently 2 = chibi art-pixel size |
+| fps | number | Playback speed, uniform |
+| duration_ms | int | frames x 1000 / fps |
+| loop | bool | true = loop, false = one-shot |
+| loop_start | int | Loops only: frame the loop restarts on |
+| anchor | {x,y,type,attach} | Pixel inside a cell (sheet.png scale) to place on the attach point. type: center, ground (bottom contact line, e.g. feet), left (beam origin) |
+| sync | object | 0-based frame indices for sound/gameplay timing: anticipation, peak, end; hits: [..] for each damage/sound hit (multi-hit effects list several); loops have loop_start and pulse |
+| sfx_hint | string | Short description of the sound for Echo SFX |
+| facing | string | Direction the art faces ("right"); flip_x_for_left: mirror for left-facing users |
+| blend | string | normal (no additive needed) |
+| fits | string[] | Characters / weapons / uses it suits |
+| source | string | How it was made |
+| notes | string | Honest notes, weak frames |
+
+Timing rule: a sound or damage number for a hit should fire at `sync.hits[i] * 1000 / fps` ms after the effect starts.
