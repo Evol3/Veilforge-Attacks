@@ -1,5 +1,7 @@
 # Game context for FX (Veilforge, Evol3/Veilforgev2)
 
+> **Placeholder warning (per Raf, 2026-12-16):** the story content (chapters, stage names, regions, blurbs and the story/casting statuses) is a placeholder and will be heavily reworked. Stage FX are therefore named and designed by **generic biome or mood** (ash-fall, snowfall-frost, festival-lantern-sparks, void-wisps, rain), not by chapter or stage name, and meta.json `fits` lists biome types first, with current stages only as examples. The solid foundations FX can rely on are the art style, the UI palette (gold `#e8c56b`, rift red `#e23d4a`, violet moon), the five elements, the rarity tiers, the gacha/summon flow and the engine battle states (atkBuff, defDown, marked, heal, crit, gauge, level, stars).
+
 Researched 2026-12-16 by Forge FX from Veilforgev2 `main` @ `b9d8ae2` (read-only; nothing pushed there) and Claude's local prototype at `/workspace/claude-proto` (shared box only, not in Veilforgev2). Use this before making any non-attack FX so effects fit the game instead of looking generic.
 
 ## 1. Look and colours
