@@ -1,0 +1,87 @@
+{
+  "id": "rift-mote",
+  "skill_name": "Rift Mote",
+  "chant": null,
+  "category": "particles",
+  "layer": "front",
+  "element": "void",
+  "palette": [
+    "void"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 24,
+    "h": 24
+  },
+  "cell_1x": {
+    "w": 12,
+    "h": 12
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 800,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 12,
+    "y": 12,
+    "type": "center",
+    "attach": "particle centre"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 2,
+    "end": 7
+  },
+  "emitter": {
+    "shape": "ellipse around the area or the caster",
+    "rate_per_s": 4,
+    "lifetime_ms": [
+      1500,
+      3000
+    ],
+    "velocity_px_s": {
+      "x": [
+        -6,
+        6
+      ],
+      "y": [
+        -18,
+        -6
+      ]
+    },
+    "gravity_px_s2": 0,
+    "sway": {
+      "amplitude_px": 3,
+      "period_ms": 2000
+    },
+    "start_frame": "random",
+    "scale": [
+      1,
+      1
+    ]
+  },
+  "sfx_hint": "none per particle",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "void biome overlay",
+    "void caster idle",
+    "summon rift"
+  ],
+  "fits": [
+    "biomes: void rift, ruined/cursed places, moonlit night, dimensional tear",
+    "void skills, summon rift",
+    "e.g. title screen moon (entrance.jpg)"
+  ],
+  "source": "Procedural (fx-work/batch3/particles.py), periodic so loops wrap exactly",
+  "notes": "Diamond swells on frames 2-3; a pixel orbits once per loop. Reads best on dark backgrounds (its outer ring is the mid violet, not the darkest step)."
+}

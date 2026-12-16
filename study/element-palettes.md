@@ -24,3 +24,13 @@ Accent ramps:
 | crimson | critical hits, blood-red runes (Ashen Legion) | #3a0a14 #8a1428 #d8283c #ff6a5a #ffd23f #ffffff |
 | gold | auras, charge-ups, buffs | #5a3410 #b8741c #f0b030 #ffe070 #fffbe0 |
 | cyan | heavy/energy slashes, spirit arrows | #0a1a40 #164a9a #1f8ae0 #4fd0ff #b0f4ff #ffffff |
+
+Batch 3 ramps (game UI colours from Veilforgev2 src/styles.css; machine-readable in `study/pipeline/batch3/b3lib.py`):
+
+| Ramp | Use | Colours |
+|---|---|---|
+| nova | SR / Nova reveal (game Nova teal #3ec6c2) | #0a2a30 #13706e #3ec6c2 #9ff0e6 #f0fffc |
+| rift | summon rift, boss aura, UR reveal (game rift red #e23d4a) | #2a0610 #7a1424 #e23d4a #ff8a7a #ffe0d8 #ffffff |
+| pearl | LR reveal (prototype LR #f3ecff + game void #b9a6e8) | #2a1f48 #6a5aa8 #b9a6e8 #e6dcff #f3ecff #ffffff |
+| silver | R / Spark accents (game spark #c5cedb) | #2a3040 #5a6478 #c5cedb #f0f4fa |
+| ash | ash fall, enemy dissolve | #2a2630 #4a4450 #7a7480 #a8a2ac |

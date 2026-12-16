@@ -32,3 +32,15 @@ Files: `sheet.png` (game scale, transparent, one row), `sheet@1x.png` (art-pixel
 | notes | string | Honest notes, weak frames |
 
 Timing rule: a sound or damage number for a hit should fire at `sync.hits[i] * 1000 / fps` ms after the effect starts.
+
+## Batch 3 additions (world, UI and status FX)
+
+| Field | Type | Meaning |
+|---|---|---|
+| layer | string | Where to draw it: `background` (between the backdrop and the characters, e.g. stage ambients), `behind` (behind one sprite, e.g. auras), `front` (over the sprite), `ui` (screen/UI space: summon, reveals, icons) |
+| tile | {x,y,note} | Stage ambients only: the cell tiles seamlessly on these axes. Repeat it across the whole battle area |
+| edge_ok | string | Why pixels touching the cell edge are intentional (tileable fullscreen loops). Without it, the QA treats edge pixels as a cut-off |
+| emitter | object | Particles only: suggested emitter (shape, rate_per_s, lifetime_ms, velocity_px_s, gravity_px_s2, sway, start_frame). The sheet is one particle's own flicker/tumble loop; spawn many copies with random start frames |
+| game_hooks | string[] | Where it fits in the current game flow / engine state (e.g. "engine atkBuff > 0") |
+
+Extra preview files: `preview-stage.gif` (stage ambients tiled over a replica of the battle backdrop from battle.tsx) and `emitter-preview.gif` (particles spawned by a simple emitter). `fits` lists generic biome/use types first; named stages are examples only, because the story content is a placeholder.

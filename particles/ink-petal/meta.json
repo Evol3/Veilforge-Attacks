@@ -1,0 +1,88 @@
+{
+  "id": "ink-petal",
+  "skill_name": "Ink-Tipped Petal",
+  "chant": null,
+  "category": "particles",
+  "layer": "front",
+  "element": "nature",
+  "palette": [
+    "petal",
+    "void"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 28,
+    "h": 28
+  },
+  "cell_1x": {
+    "w": 14,
+    "h": 14
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 800,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 14,
+    "y": 14,
+    "type": "center",
+    "attach": "particle centre"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 0,
+    "end": 7
+  },
+  "emitter": {
+    "shape": "line across the top, offset to the windward side",
+    "rate_per_s": 3,
+    "lifetime_ms": [
+      3000,
+      5000
+    ],
+    "velocity_px_s": {
+      "x": [
+        10,
+        24
+      ],
+      "y": [
+        14,
+        30
+      ]
+    },
+    "gravity_px_s2": 0,
+    "sway": {
+      "amplitude_px": 10,
+      "period_ms": 2600
+    },
+    "start_frame": "random",
+    "scale": [
+      1,
+      1
+    ]
+  },
+  "sfx_hint": "none per particle (soft paper flutter if anything)",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "bloom biome overlay",
+    "Seraphine / Kohaku skill afterglow",
+    "heal/mend lingering petals"
+  ],
+  "fits": [
+    "biomes: blossom garden, shrine, library/cathedral, spring field",
+    "bloom element skills, Seraphine (ink) and Kohaku (petals)",
+    "e.g. current placeholder stage Ink Cathedral"
+  ],
+  "source": "Procedural (fx-work/batch3/particles.py), periodic so loops wrap exactly",
+  "notes": "Half-turn per loop with a width squash that flips to the darker back face on frames 3-5. The violet ink tip keeps it from reading as a generic sakura petal."
+}

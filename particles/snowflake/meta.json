@@ -1,0 +1,87 @@
+{
+  "id": "snowflake",
+  "skill_name": "Frost Flake",
+  "chant": null,
+  "category": "particles",
+  "layer": "front",
+  "element": "ice",
+  "palette": [
+    "ice"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 24,
+    "h": 24
+  },
+  "cell_1x": {
+    "w": 12,
+    "h": 12
+  },
+  "pixel_scale": 2,
+  "fps": 8,
+  "duration_ms": 1000,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 12,
+    "y": 12,
+    "type": "center",
+    "attach": "particle centre"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 2,
+    "end": 7
+  },
+  "emitter": {
+    "shape": "line across the top of the area",
+    "rate_per_s": 10,
+    "lifetime_ms": [
+      3000,
+      5000
+    ],
+    "velocity_px_s": {
+      "x": [
+        -6,
+        6
+      ],
+      "y": [
+        24,
+        48
+      ]
+    },
+    "gravity_px_s2": 0,
+    "sway": {
+      "amplitude_px": 6,
+      "period_ms": 2400
+    },
+    "start_frame": "random",
+    "scale": [
+      1,
+      1
+    ],
+    "note": "for depth, spawn 30% at half speed; stage/snowfall-frost is a ready-made tile"
+  },
+  "sfx_hint": "none per particle",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "snow biome overlay",
+    "after an ice/frozen status ends"
+  ],
+  "fits": [
+    "biomes: snowfield, frozen road, mountain pass, winter town, ice cave",
+    "ice skills (ambient after a freeze)",
+    "e.g. current placeholder stage Frost Mile"
+  ],
+  "source": "Procedural (fx-work/batch3/particles.py), periodic so loops wrap exactly",
+  "notes": "Turns a quarter-turn per 4 frames, twinkles white on frames 2 and 6. Spawn with random start frames so flakes do not twinkle in sync."
+}

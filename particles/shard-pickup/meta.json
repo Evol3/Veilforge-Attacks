@@ -1,0 +1,61 @@
+{
+  "id": "shard-pickup",
+  "skill_name": "Rift Shard Get",
+  "chant": null,
+  "category": "particles",
+  "layer": "ui",
+  "element": "neutral",
+  "palette": [
+    "rift",
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 88,
+    "h": 104
+  },
+  "cell_1x": {
+    "w": 44,
+    "h": 52
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 44,
+    "y": 40,
+    "type": "center",
+    "attach": "where the reward drops (enemy position or reward slot); move toward the shard counter in code if desired"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "hits": [
+      4
+    ],
+    "end": 9
+  },
+  "sfx_hint": "bright crystalline ping on frame 4 (glint), soft chime sparkle tail",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "battle victory reward (store.ts grantVictory shards)",
+    "shop bundle purchase",
+    "daily shard claim"
+  ],
+  "fits": [
+    "currency rewards: rift shards (summon currency), victory/first-clear rewards, shop purchases",
+    "recolour the crystal to gold for pact medals"
+  ],
+  "source": "Procedural (fx-work/batch3/particles.py), periodic so loops wrap exactly",
+  "notes": "Shard pops up (0-2), spins with a width squash (2-5), glints on 3-4, flashes a ring on 6 and bursts into 8 sparkles (7-9). Crystal is rift red with gold glints to match the summon/altar look."
+}
