@@ -1,0 +1,62 @@
+{
+  "id": "dragonwake",
+  "skill_name": "Dragonwake",
+  "chant": "Burn, crown of the ember throne. Dragon, wake!",
+  "category": "signature",
+  "element": "fire",
+  "palette": [
+    "fire",
+    "smoke"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 176,
+    "h": 156
+  },
+  "cell_1x": {
+    "w": 88,
+    "h": 78
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 80,
+    "y": 148,
+    "type": "ground",
+    "attach": "ground under the target (feet); dragon pillar rises from the ground."
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      2,
+      4
+    ]
+  },
+  "sfx_hint": "Ground rumble and crackle, dragon roar + fire whoosh as the head erupts (f2-f3), big explosion thump (f4), sizzling embers.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Homura Infernum ult \"Dragonwake\" (src/game/kits.ts line 80)",
+    "also usable for his skill \"Ember Throne\""
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Game skill name, invented chant.",
+  "character": "Homura Infernum (id kael)",
+  "character_id": "kael",
+  "rarity": "UR",
+  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 100; CLAUDE.md line 11",
+  "name_source": "game",
+  "element_source": "game (src/game/data.ts: flame)"
+}
