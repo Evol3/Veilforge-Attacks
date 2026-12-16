@@ -8,7 +8,7 @@ Compiled by Forge FX on 2026-12-16 from Evol3/Veilforgev2 at commit b9d8ae2 (rea
 Veilforge has two rarity systems in play, so some labels conflict:
 - **Live game code** (`src/game/types.ts`, `src/game/data.ts`) uses Spark / Blaze / Nova / Eclipse. `AGENTS.md` line 358 maps them as "SSR Eclipse", "SR Nova", "R" = Spark + Blaze.
 - **Design docs** (`art/character-designs/README.md` lines 92-104, `CLAUDE.md` line 11) use N / R / SR / SSR / UR / LR, as Raf asked, and name one LR and three URs from Claude's prototype. `art/spritesheets/women/ROSTER.md` stamps SR / SSR / UR on the 16 new women.
-- Claude's local prototype (`/workspace/claude-proto/src/core/data.js` on the shared box, not in Veilforgev2) also lists rarities; where it disagrees with Veilforgev2 the character is marked **unconfirmed**.
+- Claude's local prototype (`/workspace/claude-proto/src/core/data.js` on the shared box, not in Veilforgev2) also lists rarities. Mizuki, Shiden, Kohaku, Jin and Garan were SSR there but Nova (SR) in the game; **Raf confirmed them as SSR on 2026-12-16**.
 
 ## Confirmed roster
 
@@ -26,26 +26,22 @@ Veilforge has two rarity systems in play, so some labels conflict:
 | **Hotaru Ame** | **SSR** | none assigned (visual: amber) | amber glowing sword | none in game | curly auburn ponytail, mustard coat | women/ROSTER.md; design README l.15; women/hotaru-ame.jpg |
 | **Mio Aoba** | **SSR** | none assigned (visual: teal) | teal glowing greatsword | none in game | mint hair, black crop top | women/ROSTER.md; design README l.16; women/mio-aoba.jpg |
 | **Beniko Ran** | **SSR** | none assigned (visual: gold-crimson) | gold-crimson glowing sword | none in game | long dark-red hair, gold and red armour | women/ROSTER.md; design README l.16; women/beniko-ran.jpg |
+| **Mizuki** (id `mira`) | **SSR** | water (tide) | rapier, Duelist | Coral Waltz (skill), Third Tide (ult), Tide Feint, Black Lunge, passive Riptide | black twin-tail hair, dark teal coat, rapier | rarity: Raf confirmed 2026-12-16 (also SSR in Claude's prototype data.js l.12; Nova in data.ts); data.ts l.105; kits.ts l.143-168; art/spritesheets/mira.jpg |
+| **Shiden** (id `rook`) | **SSR** | lightning (storm) | rifle, Marksman | Ash Line | black hair, grey trench coat, long rifle | rarity: Raf confirmed 2026-12-16; data.ts l.123; art/spritesheets/rook.jpg |
+| **Kohaku** (id `lunette`) | **SSR** | nature (bloom) | curved blade, Skirmisher (fox) | Ribbon Theft | cream-pink hair, fox ears and tails, pink dress | rarity: Raf confirmed 2026-12-16; data.ts l.141; art/spritesheets/lunette.jpg |
+| **Jin Kurogane** (id `jin`) | **SSR** | fire (flame) | twin katanas, Duelist | Rain Cut | black hair, dark crimson cloak, two blades | rarity: Raf confirmed 2026-12-16; data.ts l.159; art/spritesheets/jin.jpg |
+| **Garan** (id `halden`) | **SSR** | nature (bloom) | prayer beads, Warden (stone monk) | Planet Bead | grey temple-stone skin, olive-brown robe, bead necklace | rarity: Raf confirmed 2026-12-16; data.ts l.177; art/spritesheets/halden.jpg |
 
 Note: Nyxara, Homura, Seraphine and Vorr are also "eclipse" in data.ts, which AGENTS.md labels SSR. The LR/UR labels come from the design docs and Raf's N-LR scheme; I followed those.
 
-## Unconfirmed (not done)
-SSR in Claude's local prototype (`/workspace/claude-proto/src/core/data.js` l.12-16) but **Nova** in Veilforgev2 `src/game/data.ts`, which AGENTS.md maps to **SR**. Left for Raf to decide:
-
-| Character (game name / prototype name) | Game rarity | Element | Game skill | Source |
-|---|---|---|---|---|
-| Mizuki / Mira Tideheart (id mira) | nova (SR) vs SSR | water (tide) | Coral Waltz; ult Third Tide (kits.ts l.162) | data.ts l.105 |
-| Shiden / Rook Ashen (id rook) | nova vs SSR | lightning (storm) | Ash Line | data.ts l.123 |
-| Kohaku / Lunette (id lunette) | nova vs SSR | nature (bloom) | Ribbon Theft | data.ts l.141 |
-| Jin Kurogane (id jin) | nova vs SSR | fire (flame) | Rain Cut | data.ts l.159 |
-| Garan / Brother Halden (id halden) | nova vs SSR | nature (bloom) | Planet Bead | data.ts l.177 |
-
 ## Signature effects made
+
+All 17 confirmed SSR/UR/LR characters have at least one effect (18 effects). Nothing is left on the roster.
 
 | Character | Rarity | Effect | Skill (source) | Frames @ fps | Sync (peak / hits) |
 |---|---|---|---|---|---|
 | Nyxara Mikazuki | LR | [moonhunt-eclipse-charge](nyxara-mikazuki/moonhunt-eclipse-charge/) | Moonhunt Eclipse (invented, named after her banner weapon) | 8 @ 12 | 4 / — (charge) |
-| Nyxara Mikazuki | LR | [moonfall](nyxara-mikazuki/moonfall/) | Moonfall (game) | 10 @ 14 | 4 / 4,5 |
+| Nyxara Mikazuki | LR | [moonfall](nyxara-mikazuki/moonfall/) | Moonfall (game), v2 LR showpiece, cell 272x208 | 12 @ 12 | 4 / 3,4,5 |
 | Homura Infernum | UR | [dragonwake](homura-infernum/dragonwake/) | Dragonwake (game) | 8 @ 12 | 3 / 2,4 |
 | Seraphine Shion | UR | [unwritten-end](seraphine-shion/unwritten-end/) | Unwritten End (game) | 8 @ 12 | 3 / 3 |
 | Vorr | UR | [star-chain](vorr/star-chain/) | Star Chain (game) | 8 @ 14 | 3 / 3,4 |
@@ -57,6 +53,11 @@ SSR in Claude's local prototype (`/workspace/claude-proto/src/core/data.js` l.12
 | Hotaru Ame | SSR | [firefly-rain](hotaru-ame/firefly-rain/) | Hotaru Ame: Firefly Rain (invented) | 7 @ 12 | 3 / 3 |
 | Mio Aoba | SSR | [verdant-tide](mio-aoba/verdant-tide/) | Verdant Tide Breaker (invented) | 8 @ 14 | 3 / 2,3 |
 | Beniko Ran | SSR | [crimson-phoenix-ascension](beniko-ran/crimson-phoenix-ascension/) | Crimson Phoenix Ascension (invented) | 8 @ 12 | 3 / 2,4 |
+| Mizuki | SSR | [third-tide](mizuki/third-tide/) | Third Tide (game ult) | 8 @ 16 | 4 / 1,2,3 |
+| Shiden | SSR | [ash-line](shiden/ash-line/) | Ash Line (game) | 8 @ 16 | 2 / 2 |
+| Kohaku | SSR | [ribbon-theft](kohaku/ribbon-theft/) | Ribbon Theft (game) | 8 @ 12 | 3 / 3 |
+| Jin Kurogane | SSR | [rain-cut](jin-kurogane/rain-cut/) | Rain Cut (game) | 8 @ 16 | 3 / 1,2 |
+| Garan | SSR | [planet-bead](garan/planet-bead/) | Planet Bead (game) | 8 @ 12 | 3 / 3,4 |
 
 All chants are invented (the game has none yet). Every invented name is marked `"name_source": "invented"` in meta.json.
 

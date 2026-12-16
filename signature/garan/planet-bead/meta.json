@@ -1,0 +1,62 @@
+{
+  "id": "planet-bead",
+  "skill_name": "Planet Bead",
+  "chant": "Small worlds, turn for them. Heal what the rift tore.",
+  "category": "signature",
+  "element": "nature",
+  "palette": [
+    "earth",
+    "nature",
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 176,
+    "h": 188
+  },
+  "cell_1x": {
+    "w": 88,
+    "h": 94
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 80,
+    "y": 90,
+    "type": "center",
+    "attach": "ally (or Garan) body centre; frame 4 column rises from the feet"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3,
+      4
+    ]
+  },
+  "sfx_hint": "",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Garan skill \"Planet Bead\" (src/game/data.ts l.192): heal and steady the line"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Game skill name, invented chant. Heal pulse on frame 3 (mandala) and 4 (light column). Garan has no ult in kits.ts.",
+  "character": "Garan (id halden)",
+  "character_id": "halden",
+  "rarity": "SSR",
+  "rarity_source": "Raf confirmed 2026-12-16",
+  "name_source": "game",
+  "element_source": "game (src/game/data.ts: bloom)"
+}
