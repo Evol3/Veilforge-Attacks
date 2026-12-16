@@ -1,0 +1,54 @@
+{
+  "id": "charge-up",
+  "skill_name": "Limit Surge",
+  "chant": "My soul, burn brighter!",
+  "category": "abilities",
+  "element": "light",
+  "palette": [
+    "gold",
+    "fire"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 156,
+    "h": 192
+  },
+  "cell_1x": {
+    "w": 78,
+    "h": 96
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 76,
+    "y": 74,
+    "type": "center",
+    "attach": "caster chest/core"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 5,
+    "end": 7,
+    "hits": [
+      6
+    ]
+  },
+  "sfx_hint": "rising pitch power-up hum, burst on hit frame",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "any skill wind-up, ultimates"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": ""
+}

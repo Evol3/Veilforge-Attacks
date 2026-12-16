@@ -1,0 +1,50 @@
+{
+  "id": "buff-power-up",
+  "skill_name": "Valor Ascend",
+  "chant": null,
+  "category": "abilities",
+  "element": "fire",
+  "palette": [
+    "fire"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 144,
+    "h": 168
+  },
+  "cell_1x": {
+    "w": 72,
+    "h": 84
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 64,
+    "y": 160,
+    "type": "ground",
+    "attach": "caster feet"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7
+  },
+  "sfx_hint": "rising whoosh with a heroic sparkle sting",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "ATK up / power buffs, any character"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": ""
+}

@@ -1,0 +1,52 @@
+{
+  "id": "battle-aura-gold",
+  "skill_name": "Sovereign Flame Aura",
+  "chant": "Awaken, blood of the hero!",
+  "category": "auras",
+  "element": "light",
+  "palette": [
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 192,
+    "h": 280
+  },
+  "cell_1x": {
+    "w": 96,
+    "h": 140
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 800,
+  "loop": true,
+  "anchor": {
+    "x": 96,
+    "y": 260,
+    "type": "ground",
+    "attach": "caster feet (bottom-centre); draw BEHIND the character sprite"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 4,
+    "end": 7
+  },
+  "sfx_hint": "loop: low roaring flame rumble with a soft swell on the pulse frame",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "any chibi (sized for ~185px-tall characters)",
+    "ultimate-ready / overdrive / limit-break state"
+  ],
+  "source": "Procedural (fx-work/aura.py): flame-shaped envelope with time-periodic wobble + 16 flame tongues and sparks on 8-frame periodic life cycles, so frame 7 -> 0 wraps exactly; gold ramp",
+  "notes": "Seamless 8-frame loop; faint inner fill pulses brightest on frame 4. Centre is left clear so the character stays readable.",
+  "loop_start": 0
+}
