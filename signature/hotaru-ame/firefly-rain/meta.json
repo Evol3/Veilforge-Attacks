@@ -1,0 +1,60 @@
+{
+  "id": "firefly-rain",
+  "skill_name": "Hotaru Ame: Firefly Rain",
+  "chant": "Glow in the rain, little lights. Show me the way to their heart.",
+  "category": "signature",
+  "element": "light",
+  "palette": [
+    "amber",
+    "rain"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 7,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 7,
+  "cell": {
+    "w": 156,
+    "h": 176
+  },
+  "cell_1x": {
+    "w": 78,
+    "h": 88
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 583,
+  "loop": false,
+  "anchor": {
+    "x": 68,
+    "y": 88,
+    "type": "center",
+    "attach": "centred on the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 6,
+    "hits": [
+      3
+    ]
+  },
+  "sfx_hint": "Soft twinkles and light rain patter, warm golden slash swell (f3), firefly twinkle scatter tail.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Hotaru Ame signature/ult (amber sword)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Invented skill and chant (her name means firefly rain). 7 frames; an 8th near-empty frame was dropped. Frame 6 is sparse on purpose (fireflies blinking out).",
+  "character": "Hotaru Ame",
+  "character_id": "hotaru-ame",
+  "rarity": "SSR",
+  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2); also art/character-designs/README.md table",
+  "name_source": "invented",
+  "element_source": "visual only (no element assigned in the game yet); amber glowing sword"
+}
