@@ -1,0 +1,61 @@
+{
+  "id": "crimson-requiem",
+  "skill_name": "Crimson Requiem",
+  "chant": "Sing, crimson blade. Let the white streak be your last sight.",
+  "category": "signature",
+  "element": "neutral",
+  "palette": [
+    "ruby"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 176,
+    "h": 164
+  },
+  "cell_1x": {
+    "w": 88,
+    "h": 82
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 82,
+    "y": 86,
+    "type": "center",
+    "attach": "centred on the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      1,
+      2,
+      3
+    ]
+  },
+  "sfx_hint": "Sharp blade ring, two fast heavy slashes (f1, f2), resonant crimson burst (f3), shard tinkle tail.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Shirase Kuren signature/ult (crimson greatsword)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Invented skill and chant: she has no kit in the game yet.",
+  "character": "Shirase Kuren",
+  "character_id": "shirase-kuren",
+  "rarity": "UR",
+  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2)",
+  "name_source": "invented",
+  "element_source": "visual only (no element assigned in the game yet); crimson glowing greatsword; schema element set to neutral, colour carried by the ruby (crimson accent) ramp"
+}
