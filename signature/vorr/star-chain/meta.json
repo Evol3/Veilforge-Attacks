@@ -32,7 +32,7 @@
     "x": 90,
     "y": 170,
     "type": "ground",
-    "attach": "ground under the target (feet); the chain hangs from above the frame."
+    "attach": "ground under the target (feet); the chain hangs from above and fades out near the top of the cell, so place it as-is."
   },
   "sync": {
     "anticipation": 0,
@@ -51,11 +51,12 @@
     "Vorr skill and ult \"Star Chain\" (data.ts line 87, kits.ts line 135)"
   ],
   "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Game skill name, invented chant.",
+  "notes": "Game skill name, invented chant. v2 (2026-12-16): the chain on frames 00-02 now tapers and fades out (ordered dither + darker ramp step) inside the cell instead of being cut flat at the cell top.",
   "character": "Vorr",
   "character_id": "vorr",
   "rarity": "UR",
   "rarity_source": "art/character-designs/README.md (Veilforgev2) line 102; CLAUDE.md line 11",
   "name_source": "game",
-  "element_source": "game (src/game/data.ts: storm)"
+  "element_source": "game (src/game/data.ts: storm)",
+  "version": 2
 }
