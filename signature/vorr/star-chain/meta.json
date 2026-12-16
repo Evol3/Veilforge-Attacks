@@ -1,0 +1,61 @@
+{
+  "id": "star-chain",
+  "skill_name": "Star Chain",
+  "chant": "Storm that ate my name, come down in chains!",
+  "category": "signature",
+  "element": "lightning",
+  "palette": [
+    "lightning",
+    "iron"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 200,
+    "h": 176
+  },
+  "cell_1x": {
+    "w": 100,
+    "h": 88
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 90,
+    "y": 170,
+    "type": "ground",
+    "attach": "ground under the target (feet); the chain hangs from above the frame."
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3,
+      4
+    ]
+  },
+  "sfx_hint": "Chain rattle, electric crackle building, heavy chain whoosh (f2), thunderclap + metal clang on impact (f3), lightning skitter along the ground (f4).",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Vorr skill and ult \"Star Chain\" (data.ts line 87, kits.ts line 135)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Game skill name, invented chant.",
+  "character": "Vorr",
+  "character_id": "vorr",
+  "rarity": "UR",
+  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 102; CLAUDE.md line 11",
+  "name_source": "game",
+  "element_source": "game (src/game/data.ts: storm)"
+}
