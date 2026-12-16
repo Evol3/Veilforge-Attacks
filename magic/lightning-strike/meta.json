@@ -1,0 +1,56 @@
+{
+  "id": "lightning-strike",
+  "skill_name": "Heaven Splitter",
+  "chant": "Thunder of the seventh sky, fall!",
+  "category": "magic",
+  "element": "lightning",
+  "palette": [
+    "lightning"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 136,
+    "h": 164
+  },
+  "cell_1x": {
+    "w": 68,
+    "h": 82
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 62,
+    "y": 156,
+    "type": "ground",
+    "attach": "ground under the target; bolt comes from above"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      2,
+      4
+    ]
+  },
+  "sfx_hint": "crack of thunder on peak, second crackle on hit 2, buzzing arcs",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "lightning casters",
+    "Toma",
+    "Seraphine"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": "Bolt top is flat-cut at the top of the cell (generator touched its slot top); place the cell so the top sits off-screen or under a cloud. Frames 02 and 03 are similar (intentional sustain flicker)."
+}

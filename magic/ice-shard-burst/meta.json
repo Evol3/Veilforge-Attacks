@@ -1,0 +1,55 @@
+{
+  "id": "ice-shard-burst",
+  "skill_name": "Glacial Spire",
+  "chant": "Frozen fangs of the north, pierce!",
+  "category": "magic",
+  "element": "ice",
+  "palette": [
+    "ice"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 160,
+    "h": 140
+  },
+  "cell_1x": {
+    "w": 80,
+    "h": 70
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 70,
+    "y": 134,
+    "type": "ground",
+    "attach": "ground under the target (feet)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      2
+    ]
+  },
+  "sfx_hint": "crystal growth crunch, icy shatter on frames 4-5",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "ice casters",
+    "Shizuku Rei",
+    "Ylva"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": "Frames 04-05 are similar (crack/hold before shatter)."
+}

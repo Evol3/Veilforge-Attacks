@@ -1,0 +1,57 @@
+{
+  "id": "void-rift",
+  "skill_name": "Abyssal Maw",
+  "chant": "Open, gate of the endless night!",
+  "category": "magic",
+  "element": "void",
+  "palette": [
+    "void"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 168,
+    "h": 160
+  },
+  "cell_1x": {
+    "w": 84,
+    "h": 80
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 78,
+    "y": 82,
+    "type": "center",
+    "attach": "target centre"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      2,
+      3
+    ]
+  },
+  "sfx_hint": "reverse-suck whoosh, low distorted drone, collapse thump",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "dark casters",
+    "Nyxara",
+    "Sable",
+    "Ash Acolyte (recolour red)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": ""
+}

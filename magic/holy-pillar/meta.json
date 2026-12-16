@@ -1,0 +1,55 @@
+{
+  "id": "holy-pillar",
+  "skill_name": "Seraph Judgement",
+  "chant": "Light of the heavens, pass judgement!",
+  "category": "magic",
+  "element": "light",
+  "palette": [
+    "light"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 148,
+    "h": 188
+  },
+  "cell_1x": {
+    "w": 74,
+    "h": 94
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 64,
+    "y": 162,
+    "type": "ground",
+    "attach": "ground under the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      2
+    ]
+  },
+  "sfx_hint": "choral swell into a bright bell-like blast, shimmering tail",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "holy casters/healers",
+    "Wynn",
+    "Himari Rosa"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": "Pillar top is flat-cut at the cell top on frames 02-03 (reads as light from the sky); weak if the cell top is visible on screen."
+}

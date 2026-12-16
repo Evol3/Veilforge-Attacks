@@ -32,6 +32,12 @@ All sheets: one row, left to right, transparent, `pixel_scale` 2 (one FX pixel =
 | [slashes/double-x-slash](slashes/double-x-slash/) | Twin Fang Cross | neutral | 8 | 20 | one-shot | 136x160 | center | ![](slashes/double-x-slash/preview.gif) |
 | [slashes/heavy-crescent-slash](slashes/heavy-crescent-slash/) | Crescent Rend | neutral | 8 | 16 | one-shot | 184x168 | center | ![](slashes/heavy-crescent-slash/preview.gif) |
 | [slashes/sword-slash-arc](slashes/sword-slash-arc/) | Moonedge Cut | neutral | 8 | 20 | one-shot | 156x136 | center | ![](slashes/sword-slash-arc/preview.gif) |
+| [magic/fire-burst](magic/fire-burst/) | Crimson Nova | fire | 8 | 14 | one-shot | 144x172 | center | ![](magic/fire-burst/preview.gif) |
+| [magic/holy-pillar](magic/holy-pillar/) | Seraph Judgement | light | 8 | 12 | one-shot | 148x188 | ground | ![](magic/holy-pillar/preview.gif) |
+| [magic/ice-shard-burst](magic/ice-shard-burst/) | Glacial Spire | ice | 8 | 12 | one-shot | 160x140 | ground | ![](magic/ice-shard-burst/preview.gif) |
+| [magic/lightning-strike](magic/lightning-strike/) | Heaven Splitter | lightning | 8 | 16 | one-shot | 136x164 | ground | ![](magic/lightning-strike/preview.gif) |
+| [magic/nature-thorn-bloom](magic/nature-thorn-bloom/) | Thornbloom Waltz | nature | 8 | 12 | one-shot | 172x144 | ground | ![](magic/nature-thorn-bloom/preview.gif) |
+| [magic/void-rift](magic/void-rift/) | Abyssal Maw | void | 8 | 12 | one-shot | 168x160 | center | ![](magic/void-rift/preview.gif) |
 | [impacts/critical-hit-flash](impacts/critical-hit-flash/) | Fatal Bloom | neutral | 8 | 18 | one-shot | 172x172 | center | ![](impacts/critical-hit-flash/preview.gif) |
 | [impacts/heavy-impact-burst](impacts/heavy-impact-burst/) | Thunderous Ruin | neutral | 8 | 16 | one-shot | 164x168 | center | ![](impacts/heavy-impact-burst/preview.gif) |
 | [impacts/hit-spark](impacts/hit-spark/) | Spark Kiss | neutral | 8 | 24 | one-shot | 148x156 | center | ![](impacts/hit-spark/preview.gif) |

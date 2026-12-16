@@ -1,0 +1,56 @@
+{
+  "id": "fire-burst",
+  "skill_name": "Crimson Nova",
+  "chant": "Blaze of the crimson sun, burn all to ash!",
+  "category": "magic",
+  "element": "fire",
+  "palette": [
+    "fire",
+    "smoke"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 144,
+    "h": 172
+  },
+  "cell_1x": {
+    "w": 72,
+    "h": 86
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 68,
+    "y": 90,
+    "type": "center",
+    "attach": "target centre"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      1
+    ]
+  },
+  "sfx_hint": "whoomp ignition into a roaring fireball, crackling embers",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "fire casters",
+    "Mao Enka",
+    "Kael"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
+  "notes": ""
+}
