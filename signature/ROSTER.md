@@ -1,0 +1,76 @@
+# Signature FX roster (SSR / UR / LR)
+
+Character-specific signature effects for Veilforge's top rarities. Each effect lives in `signature/<character-slug>/<effect-id>/` with the same files and meta.json schema as the rest of the library ([study/meta-schema.md](../study/meta-schema.md)), plus `character`, `character_id`, `rarity`, `rarity_source`, `name_source` (game or invented) and `element_source`.
+
+Compiled by Forge FX on 2026-12-16 from Evol3/Veilforgev2 at commit b9d8ae2 (read-only). Paths below are in Veilforgev2 unless noted.
+
+## How rarity was decided (read this first)
+Veilforge has two rarity systems in play, so some labels conflict:
+- **Live game code** (`src/game/types.ts`, `src/game/data.ts`) uses Spark / Blaze / Nova / Eclipse. `AGENTS.md` line 358 maps them as "SSR Eclipse", "SR Nova", "R" = Spark + Blaze.
+- **Design docs** (`art/character-designs/README.md` lines 92-104, `CLAUDE.md` line 11) use N / R / SR / SSR / UR / LR, as Raf asked, and name one LR and three URs from Claude's prototype. `art/spritesheets/women/ROSTER.md` stamps SR / SSR / UR on the 16 new women.
+- Claude's local prototype (`/workspace/claude-proto/src/core/data.js` on the shared box, not in Veilforgev2) also lists rarities; where it disagrees with Veilforgev2 the character is marked **unconfirmed**.
+
+## Confirmed roster
+
+| Character | Rarity | Element | Weapon / role | Game skill names | Look & colours | Sources |
+|---|---|---|---|---|---|---|
+| **Nyxara Mikazuki** (id `nyxara`) | **LR** | void | crescent sword, Finisher | Moonfall (skill + ult), Crescent Step (strike), passive Moon Debt; banner weapon "Moonhunt Eclipse" | silver-white hair, black/navy coat, pale moon blade, violet glow | rarity: art/character-designs/README.md l.99, CLAUDE.md l.11; element/role/skill: src/game/data.ts l.33; ult: src/game/kits.ts l.52; look: art/spritesheets/nyxara.jpg |
+| **Homura Infernum** (id `kael`) | **UR** | fire (flame) | dragon arm, Vanguard | Ember Throne (skill), Dragonwake (ult), passive Ember Crown | black hair, dark armour, crimson-orange lava dragon arm | rarity: design README l.100; data.ts l.51; kits.ts l.80; art/spritesheets/kael.jpg |
+| **Seraphine Shion** (id `seraphine`) | **UR** | nature (bloom) | needle/quill blade, Warden | Margin Note (skill), Unwritten End (ult), passive Margin | dark violet hair, white-silver dress, ink and petals | rarity: design README l.101; data.ts l.69; kits.ts l.107; art/spritesheets/seraphine.jpg |
+| **Vorr** (id `vorr`) | **UR** | lightning (storm) | chains, Bulwark (oni) | Star Chain (skill + ult), passive The Bargain | white hair, horns, dark armour, iron chains | rarity: design README l.102; data.ts l.87; kits.ts l.135; art/spritesheets/vorr.jpg |
+| **Shirase Kuren** | **UR** | none assigned (visual: crimson) | crimson glowing greatsword | none in game | black hair with white streak, burgundy dress-armour | art/spritesheets/women/ROSTER.md; art/character-designs/README.md l.13; art/spritesheets/women/shirase-kuren.jpg |
+| **Renka Kuro** | **UR** | none assigned (visual: ruby/gold) | ruby glowing greatsword | none in game | black bob, crimson and gold dress | women/ROSTER.md; design README l.15; women/renka-kuro.jpg |
+| **Kuroha** (id `sable`) | **SSR** (Eclipse) | void | hooked blade, Finisher | Mute Hook | black hair, one eye stitched shut, dark coat | data.ts l.303 (rarity "eclipse") + AGENTS.md l.358 (Eclipse = SSR); design README l.104 says she is *not* UR/LR |
+| **Emiri Hisui** | **SSR** | none assigned (visual: jade) | jade glowing greatsword | none in game | orange side braid, emerald crop top | women/ROSTER.md; design README l.13; women/emiri-hisui.jpg |
+| **Mao Enka** | **SSR** | none assigned (visual: magenta) | magenta energy greatsword | none in game | spiky magenta hair, cropped jacket | women/ROSTER.md; design README l.14; women/mao-enka.jpg |
+| **Hotaru Ame** | **SSR** | none assigned (visual: amber) | amber glowing sword | none in game | curly auburn ponytail, mustard coat | women/ROSTER.md; design README l.15; women/hotaru-ame.jpg |
+| **Mio Aoba** | **SSR** | none assigned (visual: teal) | teal glowing greatsword | none in game | mint hair, black crop top | women/ROSTER.md; design README l.16; women/mio-aoba.jpg |
+| **Beniko Ran** | **SSR** | none assigned (visual: gold-crimson) | gold-crimson glowing sword | none in game | long dark-red hair, gold and red armour | women/ROSTER.md; design README l.16; women/beniko-ran.jpg |
+
+Note: Nyxara, Homura, Seraphine and Vorr are also "eclipse" in data.ts, which AGENTS.md labels SSR. The LR/UR labels come from the design docs and Raf's N-LR scheme; I followed those.
+
+## Unconfirmed (not done)
+SSR in Claude's local prototype (`/workspace/claude-proto/src/core/data.js` l.12-16) but **Nova** in Veilforgev2 `src/game/data.ts`, which AGENTS.md maps to **SR**. Left for Raf to decide:
+
+| Character (game name / prototype name) | Game rarity | Element | Game skill | Source |
+|---|---|---|---|---|
+| Mizuki / Mira Tideheart (id mira) | nova (SR) vs SSR | water (tide) | Coral Waltz; ult Third Tide (kits.ts l.162) | data.ts l.105 |
+| Shiden / Rook Ashen (id rook) | nova vs SSR | lightning (storm) | Ash Line | data.ts l.123 |
+| Kohaku / Lunette (id lunette) | nova vs SSR | nature (bloom) | Ribbon Theft | data.ts l.141 |
+| Jin Kurogane (id jin) | nova vs SSR | fire (flame) | Rain Cut | data.ts l.159 |
+| Garan / Brother Halden (id halden) | nova vs SSR | nature (bloom) | Planet Bead | data.ts l.177 |
+
+## Signature effects made
+
+| Character | Rarity | Effect | Skill (source) | Frames @ fps | Sync (peak / hits) |
+|---|---|---|---|---|---|
+| Nyxara Mikazuki | LR | [moonhunt-eclipse-charge](nyxara-mikazuki/moonhunt-eclipse-charge/) | Moonhunt Eclipse (invented, named after her banner weapon) | 8 @ 12 | 4 / — (charge) |
+| Nyxara Mikazuki | LR | [moonfall](nyxara-mikazuki/moonfall/) | Moonfall (game) | 10 @ 14 | 4 / 4,5 |
+| Homura Infernum | UR | [dragonwake](homura-infernum/dragonwake/) | Dragonwake (game) | 8 @ 12 | 3 / 2,4 |
+| Seraphine Shion | UR | [unwritten-end](seraphine-shion/unwritten-end/) | Unwritten End (game) | 8 @ 12 | 3 / 3 |
+| Vorr | UR | [star-chain](vorr/star-chain/) | Star Chain (game) | 8 @ 14 | 3 / 3,4 |
+| Shirase Kuren | UR | [crimson-requiem](shirase-kuren/crimson-requiem/) | Crimson Requiem (invented) | 8 @ 16 | 3 / 1,2,3 |
+| Renka Kuro | UR | [ruby-lotus-severance](renka-kuro/ruby-lotus-severance/) | Ruby Lotus Severance (invented) | 8 @ 14 | 3 / 2,3,4 |
+| Kuroha | SSR | [mute-hook](kuroha/mute-hook/) | Mute Hook (game) | 8 @ 14 | 3 / 3 |
+| Emiri Hisui | SSR | [jade-tempest-cleave](emiri-hisui/jade-tempest-cleave/) | Jade Tempest Cleave (invented) | 8 @ 14 | 3 / 1,3 |
+| Mao Enka | SSR | [enka-ranbu](mao-enka/enka-ranbu/) | Enka Ranbu: Flame-Flower Wild Dance (invented) | 8 @ 16 | 3 / 1,2,3 |
+| Hotaru Ame | SSR | [firefly-rain](hotaru-ame/firefly-rain/) | Hotaru Ame: Firefly Rain (invented) | 7 @ 12 | 3 / 3 |
+| Mio Aoba | SSR | [verdant-tide](mio-aoba/verdant-tide/) | Verdant Tide Breaker (invented) | 8 @ 14 | 3 / 2,3 |
+| Beniko Ran | SSR | [crimson-phoenix-ascension](beniko-ran/crimson-phoenix-ascension/) | Crimson Phoenix Ascension (invented) | 8 @ 12 | 3 / 2,4 |
+
+All chants are invented (the game has none yet). Every invented name is marked `"name_source": "invented"` in meta.json.
+
+## Character accent ramps
+Added on top of study/element-palettes.md (defined in `signature/_pipeline/sig_build.py`):
+
+| Ramp | Character | Colours |
+|---|---|---|
+| moon | Nyxara | #0e0820 #2a1850 #5a3aa0 #9a7ae0 #cfc0ff #f0ecff #ffffff |
+| ink + mint | Seraphine | #100c28 #2a2058 #4a3a8c #8a78c8 #d0c8f0 / #1f5a4a #4fb88a #a8f0c8 |
+| iron | Vorr (chain links) | #34343e #6a6a78 #a8a8b8 |
+| hush | Kuroha | #0a0610 #24142e #4a2a5e #7a5a96 #b8a8c8 #f4f0ff |
+| ruby | Shirase, Renka | #2e0610 #7a0e22 #c81830 #ff4050 #ff9a9a #fff0f0 |
+| magenta | Mao (never pure #FF00FF) | #2e0828 #7a1460 #c8289a #ff5ac8 #ffb0ec #fff0fc |
+| jade | Emiri | #0a2a1e #14664a #22a870 #5ae8a0 #c0ffe0 #f4fff8 |
+| amber + rain | Hotaru | #3a1a06 #8a4a0c #d8861a #ffc040 #ffe890 #fffbe8 / #1a2a4a #3a5a8a #8ab0d8 |
+| teal | Mio | #06242a #0c5a66 #14a0a8 #4ae0d8 #b0fff4 #f0fffe |

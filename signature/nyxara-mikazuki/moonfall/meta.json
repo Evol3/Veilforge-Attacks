@@ -1,0 +1,60 @@
+{
+  "id": "moonfall",
+  "skill_name": "Moonfall",
+  "chant": "Fall, dead moon. Your debt is called.",
+  "category": "signature",
+  "element": "void",
+  "palette": [
+    "moon"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 164,
+    "h": 148
+  },
+  "cell_1x": {
+    "w": 82,
+    "h": 74
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 714,
+  "loop": false,
+  "anchor": {
+    "x": 82,
+    "y": 140,
+    "type": "ground",
+    "attach": "ground under the target (feet). The crescent forms high above and drops onto them."
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 9,
+    "hits": [
+      4,
+      5
+    ]
+  },
+  "sfx_hint": "Airy whoosh as the crescent forms, descending pitch whistle on the fall (f3), huge deep boom + glass shatter on impact (f4), ringing eclipse swell (f5), crystalline debris tail.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Nyxara Mikazuki ult \"Moonfall\" (src/game/kits.ts line 52; skill in data.ts)"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Skill name is from the game; the chant is invented. 10 frames: 0-2 crescent forms, 3 falling smear, 4 impact flash, 5 eclipse ring, 6-9 cracks, shards and embers fade.",
+  "character": "Nyxara Mikazuki",
+  "character_id": "nyxara",
+  "rarity": "LR",
+  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 99; CLAUDE.md line 11",
+  "name_source": "game",
+  "element_source": "game (src/game/data.ts: void)"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "moonhunt-eclipse-charge",
+  "skill_name": "Moonhunt Eclipse",
+  "chant": "Dead moon, open your eye. I name my prey.",
+  "category": "signature",
+  "element": "void",
+  "palette": [
+    "moon"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 168,
+    "h": 208
+  },
+  "cell_1x": {
+    "w": 84,
+    "h": 104
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 90,
+    "y": 78,
+    "type": "center",
+    "attach": "caster chest/core; plays before Moonfall (ult wind-up). Draw in front of the caster."
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 7,
+    "hits": []
+  },
+  "sfx_hint": "Low void hum rising into a choir-like shimmer, bright glassy chime on the corona flash (f4), soft sparkle tail.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Nyxara Mikazuki ult wind-up (Moonfall)",
+    "LR summon/reveal flourish"
+  ],
+  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
+  "notes": "Name borrowed from her banner weapon \"Moonhunt Eclipse\" (design README), used here as the charge-up; not a game skill. Frames 0-3 build, 4 is the white-corona flash, 5-7 collapse to a crescent and sparkle out.",
+  "character": "Nyxara Mikazuki",
+  "character_id": "nyxara",
+  "rarity": "LR",
+  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 99; CLAUDE.md line 11",
+  "name_source": "invented",
+  "element_source": "game (src/game/data.ts: void)"
+}
