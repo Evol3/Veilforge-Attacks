@@ -1,0 +1,56 @@
+{
+  "id": "riptide-mark",
+  "skill_name": "Riptide Mark",
+  "chant": null,
+  "category": "status",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "water"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 96,
+    "h": 96
+  },
+  "cell_1x": {
+    "w": 48,
+    "h": 48
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 800,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 48,
+    "y": 48,
+    "type": "center",
+    "attach": "target centre (body middle)"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 2,
+    "end": 7
+  },
+  "sfx_hint": "one-shot on apply: watery ping + click-lock; loop: none",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "while target.marked (engine.ts); play impacts/hit-spark when it is consumed"
+  ],
+  "fits": [
+    "target mark / \"marked for death\" debuff (engine Combatant.marked; next hit x1.3, ult consumes it)",
+    "Mizuki Riptide passive; any hunter-mark or focus-fire mechanic"
+  ],
+  "source": "Procedural (fx-work/batch3/status.py)",
+  "notes": "Tide reticle: ring with four ticks rotating 90 degrees per loop, a pulsing diamond and three droplets orbiting. Clear centre so the target stays visible."
+}

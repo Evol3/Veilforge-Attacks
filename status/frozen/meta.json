@@ -1,0 +1,56 @@
+{
+  "id": "frozen",
+  "skill_name": "Glacial Shackle",
+  "chant": null,
+  "category": "status",
+  "layer": "front",
+  "element": "ice",
+  "palette": [
+    "ice"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 144,
+    "h": 160
+  },
+  "cell_1x": {
+    "w": 72,
+    "h": 80
+  },
+  "pixel_scale": 2,
+  "fps": 8,
+  "duration_ms": 1000,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 72,
+    "y": 144,
+    "type": "ground",
+    "attach": "unit feet (bottom-centre)"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 4,
+    "end": 7
+  },
+  "sfx_hint": "one-shot on apply: crackling ice-lock; loop: faint glassy tinkle on the glint",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "no freeze state in the engine yet; ready for a future skip-turn/root status"
+  ],
+  "fits": [
+    "generic freeze / root / skip-turn status (ice/tide element)",
+    "frozen-ground hazard"
+  ],
+  "source": "Procedural (fx-work/batch3/status.py)",
+  "notes": "Ice crystals encase the feet and shins (static so the encasement reads as solid), a frost ring on the ground, a glint sweeping left to right once per loop and a few frost motes falling. Tint the character sprite pale blue in code while frozen."
+}

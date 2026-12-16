@@ -81,6 +81,14 @@ Non-attack FX researched against the live game ([study/game-context.md](study/ga
 | [gacha/reveal-ssr](gacha/reveal-ssr/) | Eclipse Crown Burst | ui | light | 14 | 20 | one-shot | 256x256 | center | ![](gacha/reveal-ssr/preview.gif) |
 | [gacha/reveal-ur](gacha/reveal-ur/) | Crimson Rift Ascension | ui | fire | 16 | 18 | one-shot | 288x288 | center | ![](gacha/reveal-ur/preview.gif) |
 | [gacha/summon-circle](gacha/summon-circle/) | Altar of Binding | ui | light | 12 | 12 | loop | 264x264 | center | ![](gacha/summon-circle/preview.gif) |
+| [status/atk-up](status/atk-up/) | Valor Surge | front | fire | 8 | 10 | loop | 112x144 | ground | ![](status/atk-up/preview.gif) |
+| [status/burn](status/burn/) | Cinder Brand | front | fire | 8 | 12 | loop | 128x112 | ground | ![](status/burn/preview.gif) |
+| [status/frozen](status/frozen/) | Glacial Shackle | front | ice | 8 | 8 | loop | 144x160 | ground | ![](status/frozen/preview.gif) |
+| [status/guard-break](status/guard-break/) | Sundered Guard | ui | neutral | 8 | 8 | loop | 56x60 | center | ![](status/guard-break/preview.gif) |
+| [status/heal-sparkle](status/heal-sparkle/) | Verdant Mend | front | nature | 12 | 14 | one-shot | 144x208 | ground | ![](status/heal-sparkle/preview.gif) |
+| [status/level-up](status/level-up/) | Ascension Pillar | front | light | 14 | 16 | one-shot | 176x272 | ground | ![](status/level-up/preview.gif) |
+| [status/riptide-mark](status/riptide-mark/) | Riptide Mark | front | water | 8 | 10 | loop | 96x96 | center | ![](status/riptide-mark/preview.gif) |
+| [status/star-up](status/star-up/) | Pact Star Awakening | ui | light | 12 | 16 | one-shot | 160x160 | center | ![](status/star-up/preview.gif) |
 <!-- WORLD-INDEX:END -->
 
 <!-- SIGNATURE-INDEX:START -->

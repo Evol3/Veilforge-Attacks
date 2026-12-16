@@ -1,0 +1,57 @@
+{
+  "id": "burn",
+  "skill_name": "Cinder Brand",
+  "chant": null,
+  "category": "status",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "fire"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 128,
+    "h": 112
+  },
+  "cell_1x": {
+    "w": 64,
+    "h": 56
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 64,
+    "y": 96,
+    "type": "ground",
+    "attach": "unit feet (bottom-centre)"
+  },
+  "sync": {
+    "loop_start": 0,
+    "pulse": 0,
+    "end": 7
+  },
+  "sfx_hint": "loop: soft crackle; tick: short sizzle on each damage tick (game timing)",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "game_hooks": [
+    "no burn state in the engine yet (story-only); ready for a future DoT, or Homura heat > 0"
+  ],
+  "fits": [
+    "generic burn / damage-over-time (flame element)",
+    "reusable for Homura heat stacks (1-3: scale or add copies)",
+    "any fire-hazard tile"
+  ],
+  "source": "Procedural (fx-work/batch3/status.py)",
+  "notes": "Eleven small flame tongues lick up from an ember bed at the feet, staggered so the loop wraps; embers rise. Kept below knee height so the character stays readable."
+}
