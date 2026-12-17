@@ -1,0 +1,142 @@
+{
+  "id": "suzume-kogane-basic-attack",
+  "skill_name": "Suzume Kogane: basic attack (two short heavy falchions)",
+  "chant": "This road stays shut. Gate, fall!",
+  "category": "signature",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "suzume-kogane ramp: #2a1206 #7a3a14 #c8702a #f8b878 #fff4e8",
+    "accent: #3b0f1a #8e2a1c #e0461c #ffd23f #fff8e0"
+  ],
+  "character": "Suzume Kogane",
+  "character_id": "suzume",
+  "rarity": "SR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "element_source": "live game data.js: fire; casting tracker says storm",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 176,
+    "h": 152
+  },
+  "cell_1x": {
+    "w": 88,
+    "h": 76
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 92,
+    "y": 76,
+    "type": "center",
+    "attach": "centred on the target hit point"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 6,
+    "end": 9,
+    "hits": [
+      2,
+      4,
+      6
+    ]
+  },
+  "frame_map": {
+    "sheet_row": 3,
+    "sheet_row_index0": 2,
+    "sheet_frame_ms": 120,
+    "sheet_frames": [
+      "wind-up",
+      "strike",
+      "impact",
+      "recover"
+    ],
+    "fx_frames_per_sheet_frame": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "peak_fx_frame": 6,
+    "peak_on_sheet_frame": 2,
+    "note": "Start the FX on the first frame of the attack row. FX frame i plays at i*1000/fps ms; the row plays 120 ms per frame. Peak lands on sheet frame 2 (impact)."
+  },
+  "sync_to_sheet": {
+    "sheet": "Evol3/Veilforgev2 @13fd501: art/character-designs/cast-revamp/suzume-kogane/sheet.png",
+    "row": 3,
+    "row_index0": 2,
+    "frames": [
+      "art/character-designs/cast-revamp/suzume-kogane/frames/attack-1.png",
+      "art/character-designs/cast-revamp/suzume-kogane/frames/attack-2.png",
+      "art/character-designs/cast-revamp/suzume-kogane/frames/attack-3.png",
+      "art/character-designs/cast-revamp/suzume-kogane/frames/attack-4.png"
+    ],
+    "sheet_frame_ms": 120,
+    "frame_map": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "peak_on_sheet_frame": 2,
+    "contact_point": {
+      "x": 258,
+      "y": 110,
+      "space": "one 298x201 sheet cell, game px (feet line y=196)"
+    },
+    "placement": "Put meta.anchor on contact_point (mirror x for left-facing). preview-on-sprite.gif shows it over the real attack row.",
+    "live_game_note": "The live game draws its own 7-frame attack rows (veilforge-game, HANDOFF.md). There, start the FX on the wind-up and line the peak FX frame up with the strike frame."
+  },
+  "sfx_hint": "three fast blade hits: tick-tick then a crossed X clang on f6",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Suzume Kogane basic attack / strike (two short heavy falchions)",
+    "dual blades",
+    "twin falchions"
+  ],
+  "built_from": "weapons/dual-blade-flurry",
+  "source": "Procedural: weapons/dual-blade-flurry palette-swapped to the character ramp plus character accents (study/pipeline/weapons/cast.py). Forge FX 2026-12-17.",
+  "notes": "Down cut (f2), up cut (f4), X finisher (f6, peak). Chant duplicated from the character's named effect so veilforge-game tools/effects/effects.py picks a line whichever folder sorts first.",
+  "kind": "basic-attack",
+  "cast_folder": "suzume-kogane",
+  "roster_group": "other-cast"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "kotone-kin-basic-attack",
+  "skill_name": "Kotone Kin: basic attack (golden broadsword + small round gold buckler)",
+  "chant": "Gold leaf on the wind, find your mark!",
+  "category": "signature",
+  "layer": "front",
+  "element": "lightning",
+  "palette": [
+    "kotone-kin ramp: #5a3410 #b8741c #f0b030 #ffe070 #fffbe0",
+    "accent: #1a1240 #3b2f9a #7a6cf0 #ffe14a #fffbe0"
+  ],
+  "character": "Kotone Kin",
+  "character_id": "kotone",
+  "rarity": "SR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "element_source": "live game data.js: storm; casting tracker says flame",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 192,
+    "h": 160
+  },
+  "cell_1x": {
+    "w": 96,
+    "h": 80
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 124,
+    "y": 88,
+    "type": "center",
+    "attach": "target centre (hit point)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 7,
+    "hits": [
+      2,
+      4
+    ]
+  },
+  "frame_map": {
+    "sheet_row": 3,
+    "sheet_row_index0": 2,
+    "sheet_frame_ms": 120,
+    "sheet_frames": [
+      "wind-up",
+      "strike",
+      "impact",
+      "recover"
+    ],
+    "fx_frames_per_sheet_frame": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "peak_fx_frame": 4,
+    "peak_on_sheet_frame": 2,
+    "note": "Start the FX on the first frame of the attack row. FX frame i plays at i*1000/fps ms; the row plays 120 ms per frame. Peak lands on sheet frame 2 (impact)."
+  },
+  "sync_to_sheet": {
+    "sheet": "Evol3/Veilforgev2 @13fd501: art/character-designs/cast-revamp/kotone-kin/sheet.png",
+    "row": 3,
+    "row_index0": 2,
+    "frames": [
+      "art/character-designs/cast-revamp/kotone-kin/frames/attack-1.png",
+      "art/character-designs/cast-revamp/kotone-kin/frames/attack-2.png",
+      "art/character-designs/cast-revamp/kotone-kin/frames/attack-3.png",
+      "art/character-designs/cast-revamp/kotone-kin/frames/attack-4.png"
+    ],
+    "sheet_frame_ms": 120,
+    "frame_map": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "peak_on_sheet_frame": 2,
+    "contact_point": {
+      "x": 262,
+      "y": 120,
+      "space": "one 298x201 sheet cell, game px (feet line y=196)"
+    },
+    "placement": "Put meta.anchor on contact_point (mirror x for left-facing). preview-on-sprite.gif shows it over the real attack row.",
+    "live_game_note": "The live game draws its own 7-frame attack rows (veilforge-game, HANDOFF.md). There, start the FX on the wind-up and line the peak FX frame up with the strike frame."
+  },
+  "sfx_hint": "sword swipe f2 then round shield bash (dull bonk + ring) f4",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kotone Kin basic attack / strike (golden broadsword + small round gold buckler)",
+    "broadsword + buckler",
+    "sword and board"
+  ],
+  "built_from": "weapons/broadsword-and-buckler",
+  "source": "Procedural: weapons/broadsword-and-buckler palette-swapped to the character ramp plus character accents (study/pipeline/weapons/cast.py). Forge FX 2026-12-17.",
+  "notes": "Two-beat basic: flat sword swipe (hit 1, f2), then a round buckler bash ring (hit 2, f4 peak). Chant duplicated from the character's named effect so veilforge-game tools/effects/effects.py picks a line whichever folder sorts first.",
+  "kind": "basic-attack",
+  "cast_folder": "kotone-kin",
+  "roster_group": "other-cast"
+}

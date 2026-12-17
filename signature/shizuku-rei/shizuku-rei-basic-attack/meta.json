@@ -1,0 +1,140 @@
+{
+  "id": "shizuku-rei-basic-attack",
+  "skill_name": "Shizuku Rei: basic attack (segmented water-whip sword)",
+  "chant": "One cold drop, and the river becomes a wall.",
+  "category": "signature",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "shizuku-rei ramp: #0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff",
+    "accent: #1a2440 #4a5a80 #9aa8c8 #dce4f4 #ffffff"
+  ],
+  "character": "Shizuku Rei",
+  "character_id": "shizuku",
+  "rarity": "SR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "element_source": "live game data.js: water; casting tracker says tide",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 288,
+    "h": 128
+  },
+  "cell_1x": {
+    "w": 144,
+    "h": 64
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 8,
+    "y": 68,
+    "type": "left",
+    "attach": "left edge = blade hilt/hand. The segmented blade whips out to the right, cracks at 134 art px on f5 and retracts"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 5,
+    "end": 9,
+    "hits": [
+      5
+    ]
+  },
+  "frame_map": {
+    "sheet_row": 3,
+    "sheet_row_index0": 2,
+    "sheet_frame_ms": 120,
+    "sheet_frames": [
+      "wind-up",
+      "strike",
+      "impact",
+      "recover"
+    ],
+    "fx_frames_per_sheet_frame": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "peak_fx_frame": 5,
+    "peak_on_sheet_frame": 2,
+    "note": "Start the FX on the first frame of the attack row. FX frame i plays at i*1000/fps ms; the row plays 120 ms per frame. Peak lands on sheet frame 2 (impact)."
+  },
+  "sync_to_sheet": {
+    "sheet": "Evol3/Veilforgev2 @13fd501: art/character-designs/cast-revamp/shizuku-rei/sheet.png",
+    "row": 3,
+    "row_index0": 2,
+    "frames": [
+      "art/character-designs/cast-revamp/shizuku-rei/frames/attack-1.png",
+      "art/character-designs/cast-revamp/shizuku-rei/frames/attack-2.png",
+      "art/character-designs/cast-revamp/shizuku-rei/frames/attack-3.png",
+      "art/character-designs/cast-revamp/shizuku-rei/frames/attack-4.png"
+    ],
+    "sheet_frame_ms": 120,
+    "frame_map": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "peak_on_sheet_frame": 2,
+    "contact_point": {
+      "x": 230,
+      "y": 118,
+      "space": "one 298x201 sheet cell, game px (feet line y=196)"
+    },
+    "placement": "Put meta.anchor on contact_point (mirror x for left-facing). preview-on-sprite.gif shows it over the real attack row.",
+    "live_game_note": "The live game draws its own 7-frame attack rows (veilforge-game, HANDOFF.md). There, start the FX on the wind-up and line the peak FX frame up with the strike frame."
+  },
+  "sfx_hint": "segmented rattle-swish out, whip CRACK f5 (add water splash for water users), rattle back",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Shizuku Rei basic attack / strike (segmented water-whip sword)",
+    "whip-sword",
+    "urumi"
+  ],
+  "built_from": "weapons/whip-sword-lash",
+  "source": "Procedural: weapons/whip-sword-lash palette-swapped to the character ramp plus character accents (study/pipeline/weapons/cast.py). Forge FX 2026-12-17.",
+  "notes": "Segmented sine wave; tint water users with the water ramp and droplets. Chant duplicated from the character's named effect so veilforge-game tools/effects/effects.py picks a line whichever folder sorts first.",
+  "kind": "basic-attack",
+  "cast_folder": "shizuku-rei",
+  "roster_group": "other-cast"
+}

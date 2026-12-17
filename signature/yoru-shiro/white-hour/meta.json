@@ -1,0 +1,65 @@
+{
+  "id": "white-hour",
+  "skill_name": "White Hour",
+  "chant": "Midnight rings once. Every shadow answers to me.",
+  "category": "signature",
+  "layer": "front",
+  "element": "void",
+  "palette": [
+    "#0a0e24 #1e2a5a #4a5a9a #b8c4e8 #ffffff",
+    "#0e0618 #5a1f8a #9a4fe0 #d0a0ff #f4e8ff",
+    "#2a1f48 #6a5aa8 #b9a6e8 #e6dcff #ffffff"
+  ],
+  "character": "Yoru Shiro",
+  "character_id": "yoru",
+  "rarity": "SR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "name_source": "game",
+  "element_source": "live game data.js: void; casting tracker says storm",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 352,
+    "h": 256
+  },
+  "cell_1x": {
+    "w": 176,
+    "h": 128
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 714,
+  "loop": false,
+  "anchor": {
+    "x": 176,
+    "y": 128,
+    "type": "center",
+    "attach": "centre of the enemy line (the clock face spans all enemies). All enemies, Weaken"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 9,
+    "hits": [
+      4
+    ]
+  },
+  "sfx_hint": "clock ticks f0-2, single deep midnight bell f3, full-circle silver slash f4, falling violet weakness after",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Yoru Shiro ultimate \"White Hour\" (live game: veilforge-game data.js ult name / kits.js, Evol3/Veilforgev2 @13fd501)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "A silver clock face sweeps its hand to midnight with a moon flare at 12, a full-circle silver slash cuts through on f3-6, violet drips under each enemy f5-8 (Weaken). Live game element is void.",
+  "kind": "ultimate",
+  "cast_folder": "yoru-shiro",
+  "roster_group": "other-cast"
+}

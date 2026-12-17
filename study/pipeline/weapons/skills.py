@@ -201,6 +201,7 @@ def seiran():
             x=gx+g.uniform(-70,70); y=gy-20-g.uniform(0,40)-k*4; ring(B[i],x,y,2+k*0.4,0.8,4)
     for i in (4,5):
         for ex in enemies(gx,48): star(A[i],ex,58,4,10,4,0.4,4); spike(A[i],ex,46,P/2,14,3,3)
+    motes(B[9],gx,gy-40,10,80,20,9,3); motes(A[9],gx,gy-50,4,70,20,10,2)
     for i in (5,6,7):
         for k in range(3): x=gx-60+k*60; y=gy-50-(i-5)*8; line(C[i],x-3,y,x+3,y,4); line(C[i],x,y-3,x,y+3,4)
     return [A,B,C],(gx,gy),dict(name='Green Measure',src='game',chant='One measure for you, one for the rift. The last dose is mine to give.',peak=4,hits=[4],heal=[5,6],fps=14,
@@ -333,7 +334,7 @@ def kotone_kin():
     w,h=176,120; n=10; A,B,C=L(w,h,n); cx,cy=88,90
     sparkle(A[0],20,90,4,4)
     for i,(prog,fade) in enumerate([(0.35,0),(0.7,0),(1,0),(1,0.3),(1,0.6),(1,0.85)],start=1):
-        smear(A[i],cx,cy+20,78,14,P,0,prog=prog,fade=fade,sq=0.85)
+        smear(A[i],cx,cy+20,78,14,P,2*P,prog=prog,fade=fade,sq=0.85)
     for i in (2,3,4):
         g=np.random.default_rng(i)
         for k in range(12):
@@ -399,10 +400,15 @@ def sora_ao():
 def suzume_kogane():
     w,h=176,136; n=10; A,B,C=L(w,h,n); gx,gy=88,128
     for i,yy in enumerate([8,24,52,84]):
-        if i<3: poly(A[i],[(gx-40,yy),(gx+40,yy),(gx+40,yy+18),(gx-40,yy+18)],4); 
-        for k in range(5): line(A[i],gx-40+k*20,yy,gx-40+k*20,yy+18,1) if i<3 else None
+        if i<3:
+            poly(A[i],[(gx-40,yy),(gx+40,yy),(gx+40,yy+18),(gx-40,yy+18)],3)
+            for k in range(1,8):
+                x=int(gx-40+k*10); A[i].a[yy+2:yy+17,x]=1; A[i].a[yy+2:yy+17,x+1]=2
+            A[i].a[yy+8:yy+10,gx-38:gx+39]=1
+            for k in range(1,8): A[i].a[yy+8:yy+10,int(gx-40+k*10)]=4
         if i>0 and i<3: speed_lines(B[i],gx-38,gx+38,yy-12,6,6,i,3) if False else [line(B[i],gx-36+j*12,yy-14,gx-36+j*12,yy-2,3) for j in range(7)]
-    poly(A[3],[(gx-44,gy-22),(gx+44,gy-22),(gx+44,gy-4),(gx-44,gy-4)],4)
+    poly(A[3],[(gx-44,gy-22),(gx+44,gy-22),(gx+44,gy-4),(gx-44,gy-4)],3)
+    for k in range(1,9): A[3].a[gy-20:gy-5,int(gx-44+k*10)]=1
     star(B[3],gx,gy-10,10,40,14,0.1,4,jit=0.3,seed=1,sq=0.5); ring(B[3],gx,gy-4,44,1.6,4,sq=0.2)
     for i in (4,5,6,7):
         k=i-4; ring(B[i],gx,gy-4,52+k*12,1.4,4-k,sq=0.2)
