@@ -85,3 +85,4 @@ Signed, Forge FX
 - **Kohaku (SSR)**: new `kohaku-basic-attack` (twin war-fan flurry) and new ultimate `nine-ribbon-dance` (invented). `ribbon-theft` is kept as her skill. Signed, Forge FX
 - **Jin Kurogane (SSR; rename to Jin Amaya pending Raf)**: new `jin-kurogane-basic-attack` (twin katana cross in rain) and new ultimate `thousand-rain-draw` (invented). `rain-cut` is kept as his skill. Signed, Forge FX
 - **Garan (SSR)**: new `garan-basic-attack` (bead orbit and fist slam) and new ultimate `orbit-of-worlds` (invented). `planet-bead` is kept as his skill. Signed, Forge FX
+- **Emiri Hisui (SSR, bloom)**: new `emiri-hisui-basic-attack` (crystal greatsword cleave) and new skill `jade-spire-break` (invented). `jade-tempest-cleave` is kept as her ultimate. Signed, Forge FX
