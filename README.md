@@ -216,6 +216,10 @@ Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 `art/character-designs/mov
 | [impacts/vent-puff](impacts/vent-puff/) | Vent Puff | puck | fire | 8 | 14 | one-shot | 120x160 | ground | hits 0 | ![](impacts/vent-puff/preview.gif) |
 | [abilities/golden-sound-rings-round](abilities/golden-sound-rings-round/) | Golden Toll | suzuha | light | 12 | 16 | one-shot | 352x288 | center | hits 0,4,8 | ![](abilities/golden-sound-rings-round/preview.gif) |
 | [abilities/golden-sound-rings-flat](abilities/golden-sound-rings-flat/) | Koto Chord | kotone | fire | 10 | 18 | one-shot | 400x216 | left | hits 1,4,7 | ![](abilities/golden-sound-rings-flat/preview.gif) |
+| [projectiles/wind-boomerang-trail](projectiles/wind-boomerang-trail/) | Errand of the Wind: Wind Trail | pell | wind | 8 | 16 | loop | 352x136 | center | hits  loop 0 pulse 0,4 | ![](projectiles/wind-boomerang-trail/preview.gif) |
+| [abilities/frozen-rain-drops](abilities/frozen-rain-drops/) | Gate in the Rain: Frozen Rain | jin | water | 8 | 10 | loop | 416x264 | center | hits  loop 0 pulse 0 | ![](abilities/frozen-rain-drops/preview.gif) |
+| [projectiles/fire-orb-projectile](projectiles/fire-orb-projectile/) | Burn the Last Page: Page-Fire Orb | kagari | fire | 6 | 16 | loop | 224x120 | center | hits  loop 0 pulse 0,3 | ![](projectiles/fire-orb-projectile/preview.gif) |
+| [projectiles/splitting-thorn-arrow](projectiles/splitting-thorn-arrow/) | Thorn Volley | iori | nature | 10 | 20 | one-shot | 624x240 | left | hits 7 | ![](projectiles/splitting-thorn-arrow/preview.gif) |
 
 Covered by the weapons library (palette tint, so these aren't duplicated):
 - `shield-bash-flash` (hinata): use [weapons/tower-shield-bash](weapons/tower-shield-bash/), tint the whitesteel ramp to light/gold (sun-gold), e.g. light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0.

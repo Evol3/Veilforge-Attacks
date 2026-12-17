@@ -1,0 +1,62 @@
+{
+  "id": "frozen-rain-drops",
+  "skill_name": "Gate in the Rain: Frozen Rain",
+  "chant": "Rain, wait for me.",
+  "category": "abilities",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "water",
+    "ice"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 416,
+    "h": 264
+  },
+  "cell_1x": {
+    "w": 208,
+    "h": 132
+  },
+  "pixel_scale": 2,
+  "fps": 10,
+  "duration_ms": 800,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 208,
+    "y": 132,
+    "type": "center",
+    "attach": "the stage area between Jin and the enemies (it is a field, not a hit)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 0,
+    "end": 7,
+    "hits": [],
+    "loop_start": 0,
+    "pulse": [
+      0
+    ]
+  },
+  "sfx_hint": "A held, eerie high shimmer (time stopped), with soft glass ticks as glints pass; a subtle swell on f0.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Jin Kurogane (jin): Gate in the Rain ult charge (rain freezes mid-air) and release (he walks through, cutting drops)",
+    "time-stop / suspended weather moments"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "About 40 raindrops hang still, each with a short frozen fall streak. Glints travel across them on staggered phases, and a shimmer sweeps once per loop. Seamless. It is time-stopped rain, not ice: the drops stay water-blue, and nothing is frozen in the status sense. For the cut beat, play signature/jin-kurogane/rain-cut over it and fade this out; MOVES.md's \"red line on the target\" is the rain-cut hit.",
+  "character_id": "jin",
+  "moves_ref": "MOVES.md jin (gap) frozen rain drops",
+  "game_element": "fire"
+}

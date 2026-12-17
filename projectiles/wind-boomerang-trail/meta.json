@@ -1,0 +1,63 @@
+{
+  "id": "wind-boomerang-trail",
+  "skill_name": "Errand of the Wind: Wind Trail",
+  "chant": null,
+  "category": "projectiles",
+  "layer": "behind",
+  "element": "wind",
+  "palette": [
+    "wind",
+    "lightning"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 352,
+    "h": 136
+  },
+  "cell_1x": {
+    "w": 176,
+    "h": 68
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 308,
+    "y": 68,
+    "type": "center",
+    "attach": "the flying boomerang blade (the bright glint at the right end); the trail streams behind it, so rotate the sheet to the flight direction"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 0,
+    "end": 7,
+    "hits": [],
+    "loop_start": 0,
+    "pulse": [
+      0,
+      4
+    ]
+  },
+  "sfx_hint": "Looping whirr / whoosh, with a brighter swish on f0 and f4 (pulse).",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Tsubame (game id pell): boomerang flight in basics, Hawk Dive and Errand of the Wind loops; layer on weapons/boomerang-blade-throw",
+    "thrown chakram / wind shuriken"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "A looping twin-ribbon wind spiral (front strands bright, back strands dim), speed streaks and leaves that scroll exactly one period per loop, and a spinning 4-arm glint at the blade. Seamless (frame 8 == frame 0). Replaces the \"spirit-arrow loop\" stopgap.",
+  "character_id": "pell",
+  "moves_ref": "MOVES.md pell/Tsubame (gap) wind boomerang trail",
+  "game_element": "storm"
+}

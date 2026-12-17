@@ -1,0 +1,61 @@
+{
+  "id": "splitting-thorn-arrow",
+  "skill_name": "Thorn Volley",
+  "chant": "Split, and find them all.",
+  "category": "projectiles",
+  "layer": "front",
+  "element": "nature",
+  "palette": [
+    "nature",
+    "petal"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 624,
+    "h": 240
+  },
+  "cell_1x": {
+    "w": 312,
+    "h": 120
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 16,
+    "y": 120,
+    "type": "left",
+    "attach": "the bow string / arrow nock; the lane runs right to about 290 art px (580 px game scale)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 9,
+    "hits": [
+      7
+    ],
+    "release": 0,
+    "split": 3
+  },
+  "sfx_hint": "Bow twang on f0, an arrow whistle f1-2, a crisp splitting crack on f3, three thin whistles, then three thorn thunks on f7 (one transient or three stacked).",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Wakaba Espina (game id iori): Splitting thorn basic (B), Thorn Volley skill",
+    "vine / nature archers"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "A living-vine arrow flies, splits into three barbed thorns on f3 (peak) and fans out to hit three points on f7, then petal and leaf bits scatter. Replaces the \"spirit-arrow recoloured green\" stopgap. The hit points are fixed (y offsets of -32/0/+32 art px); for one target, all three land on it.",
+  "character_id": "iori",
+  "moves_ref": "MOVES.md wakaba-espina (gap) splitting thorn arrow",
+  "game_element": "grass"
+}

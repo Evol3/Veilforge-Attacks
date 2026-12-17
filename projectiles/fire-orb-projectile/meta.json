@@ -1,0 +1,63 @@
+{
+  "id": "fire-orb-projectile",
+  "skill_name": "Burn the Last Page: Page-Fire Orb",
+  "chant": "Read this, and burn.",
+  "category": "projectiles",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "fire",
+    "amber"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 6,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 6,
+  "cell": {
+    "w": 224,
+    "h": 120
+  },
+  "cell_1x": {
+    "w": 112,
+    "h": 60
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 375,
+  "loop": true,
+  "loop_start": 0,
+  "anchor": {
+    "x": 168,
+    "y": 60,
+    "type": "center",
+    "attach": "the orb centre; travels right towards the target (rotate for arcs). On contact play magic/fire-burst"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 0,
+    "end": 5,
+    "hits": [],
+    "loop_start": 0,
+    "pulse": [
+      0,
+      3
+    ]
+  },
+  "sfx_hint": "A looping roaring flame flutter, with a page-crackle pop on f0 and f3.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Hiiro Favilla (game id kagari): grimoire fire-orb shots, Burn the Last Page volleys",
+    "fire mages, fireballs"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "A looping fireball with a white-gold core, a flame tail whose tongues scroll back seamlessly, three burning page scraps orbiting it (passing behind and in front), and trailing embers. Orange-gold only, as the casting rule says (no purple, no Seraphine ink). Seamless at 6 frames.",
+  "character_id": "kagari",
+  "moves_ref": "MOVES.md hiiro-favilla (gap) fire orb projectile",
+  "game_element": "fire"
+}

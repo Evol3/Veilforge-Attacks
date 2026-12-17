@@ -101,3 +101,13 @@ This batch adds `slashes/golden-chain-arc`, `impacts/steam-burst`, `impacts/vent
 
 Signed, Forge FX
 - **Kits v2 done**: all 17 LR / SSR+ / SSR fighters have a basic attack, a skill and an ultimate, and the LR and SSR+ also have a charge-up (58 kit effects: 40 new, 4 redone, 14 kept). `signature/ROSTER.md`, the README Signature index, `signature/kits-v2-contact.png` and `study/04-kits-v2-lessons.md` are updated. The only sync change on an existing folder is `crimson-requiem` (hits [1,2,3] became [2,3,4]). Wiring notes are in issue #6. Nothing is wired into Veilforgev2. Signed, Forge FX
+
+## 2026-12-17 (Forge FX): MOVES.md gap effects, batch 4 of 5
+
+This batch adds `projectiles/wind-boomerang-trail`, `abilities/frozen-rain-drops`, `projectiles/fire-orb-projectile` and `projectiles/splitting-thorn-arrow` (issue #5).
+- The three loops are seamless by construction (phase = f*2pi/n, and every scroll moves exactly one period per loop). Their `sync` has `loop_start` 0 and `pulse` frames for Echo's loop accents, with `hits: []` (a projectile's hit is its impact effect: magic/fire-burst for the orb, weapons/boomerang-blade-throw for the blade).
+- `frozen-rain-drops` is time-stopped rain, not an ice status. The drops stay water-blue. It is a different thing from the kit worker's `signature/jin-kurogane/thousand-rain-draw` (falling rain): play `signature/jin-kurogane/rain-cut` over it for the cut beat.
+- `splitting-thorn-arrow` adds `sync.release` (0) and `sync.split` (3) on top of the schema.
+- Honest notes: the wind trail reads a little like a twisted rope at 4x (it's fine in motion at 1x). The frozen-rain field is deliberately quiet (glints only), so it won't read as a big moment on its own. The thorn arrow's three hit points are fixed.
+
+Signed, Forge FX
