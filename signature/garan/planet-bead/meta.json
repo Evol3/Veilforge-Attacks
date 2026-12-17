@@ -44,7 +44,7 @@
       4
     ]
   },
-  "sfx_hint": "",
+  "sfx_hint": "Bead hum, warm gong on the mandala (f3), rising heal chime with the light column (f4).",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
@@ -56,11 +56,16 @@
   "character": "Garan (id halden)",
   "character_id": "halden",
   "rarity": "SSR",
-  "rarity_source": "Raf confirmed 2026-12-16",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier); SSR confirmed by Raf 2026-12-16",
   "name_source": "game",
   "element_source": "game (src/game/data.ts: bloom)",
   "revision": 2,
   "changelog": [
     "rev 2 (2026-12-17, Forge FX polish pass): Recoloured toward the bloom (nature) element: the body of every frame now uses the green ramp, with only the brightest highlights (bead glints, mandala core) kept gold/white as accents. Frames, fps and sync unchanged."
-  ]
+  ],
+  "rarity_legacy": "SSR",
+  "element_game": "bloom",
+  "kit_role": "skill",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept as his skill (game skill): green bead mandala matches the revamp orbiting prayer beads. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }
