@@ -1,0 +1,135 @@
+{
+  "id": "tetsu-basic-attack",
+  "skill_name": "Tetsu: basic attack (huge steam hammer / giant wrench)",
+  "chant": "Pressure up, valves open. Workshop blessing, delivered!",
+  "category": "signature",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "tetsu ramp: #2a1406 #7a4a14 #d0901c #ffd070 #fff8e0"
+  ],
+  "character": "Tetsu (cast folder puck)",
+  "character_id": "puck",
+  "rarity": "SR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "element_source": "live game data.js: fire; casting tracker says flame",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 200,
+    "h": 176
+  },
+  "cell_1x": {
+    "w": 100,
+    "h": 88
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 116,
+    "y": 160,
+    "type": "ground",
+    "attach": "anchor = ground contact under the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3
+    ]
+  },
+  "frame_map": {
+    "sheet_row": 3,
+    "sheet_row_index0": 2,
+    "sheet_frame_ms": 120,
+    "sheet_frames": [
+      "wind-up",
+      "strike",
+      "impact",
+      "recover"
+    ],
+    "fx_frames_per_sheet_frame": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "peak_fx_frame": 3,
+    "peak_on_sheet_frame": 1,
+    "note": "Start the FX on the first frame of the attack row. FX frame i plays at i*1000/fps ms; the row plays 120 ms per frame. Peak lands on sheet frame 1 (strike)."
+  },
+  "sync_to_sheet": {
+    "sheet": "Evol3/Veilforgev2 @13fd501: art/character-designs/cast-revamp/puck/sheet.png",
+    "row": 3,
+    "row_index0": 2,
+    "frames": [
+      "art/character-designs/cast-revamp/puck/frames/attack-1.png",
+      "art/character-designs/cast-revamp/puck/frames/attack-2.png",
+      "art/character-designs/cast-revamp/puck/frames/attack-3.png",
+      "art/character-designs/cast-revamp/puck/frames/attack-4.png"
+    ],
+    "sheet_frame_ms": 120,
+    "frame_map": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "peak_on_sheet_frame": 1,
+    "contact_point": {
+      "x": 262,
+      "y": 196,
+      "space": "one 298x201 sheet cell, game px (feet line y=196)"
+    },
+    "placement": "Put meta.anchor on contact_point (mirror x for left-facing). preview-on-sprite.gif shows it over the real attack row.",
+    "live_game_note": "The live game draws its own 7-frame attack rows (veilforge-game, HANDOFF.md). There, start the FX on the wind-up and line the peak FX frame up with the strike frame."
+  },
+  "sfx_hint": "steam hiss wind-up f0-1, heavy whoosh f2, metal-on-stone SLAM f3, steam vent billow f4-7",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Tetsu basic attack / strike (huge steam hammer / giant wrench)",
+    "war hammer",
+    "steam hammer"
+  ],
+  "built_from": "weapons/hammer-smash-steam",
+  "source": "Procedural: weapons/hammer-smash-steam palette-swapped to the character ramp plus character accents (study/pipeline/weapons/cast.py). Forge FX 2026-12-17.",
+  "notes": "Steam puffs use indices 1-2 only so they stay soft grey, never white. Chant duplicated from the character's named effect so veilforge-game tools/effects/effects.py picks a line whichever folder sorts first.",
+  "kind": "basic-attack",
+  "cast_folder": "puck",
+  "roster_group": "other-cast"
+}

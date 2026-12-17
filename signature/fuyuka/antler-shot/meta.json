@@ -1,0 +1,64 @@
+{
+  "id": "antler-shot",
+  "skill_name": "Antler Shot",
+  "chant": "Winter hunts with antlers of ice. Freeze where you stand!",
+  "category": "signature",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "#10234a #1f5fa8 #3fa8e8 #9fe6ff #e8fcff",
+    "#2a2418 #6a5a40 #b8a888 #ece4d4 #ffffff"
+  ],
+  "character": "Fuyuka (cast folder ylva)",
+  "character_id": "ylva",
+  "rarity": "SR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "name_source": "game",
+  "element_source": "live game data.js: water; casting tracker says tide",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 352,
+    "h": 224
+  },
+  "cell_1x": {
+    "w": 176,
+    "h": 112
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 714,
+  "loop": false,
+  "anchor": {
+    "x": 176,
+    "y": 200,
+    "type": "ground",
+    "attach": "ground centre of the enemy line; arrows launch from the upper-left corner (Fuyuka side). All enemies, Chill"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 9,
+    "hits": [
+      4
+    ]
+  },
+  "sfx_hint": "bow creak + release f0-1, three arrow whistles f1-3, ice antlers crack up f4, frost tinkle after",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Fuyuka ultimate \"Antler Shot\" (live game: veilforge-game data.js ult name / kits.js, Evol3/Veilforgev2 @13fd501)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "Three frost arrows arc onto the three enemies, then antler-shaped ice bursts grow from the ground (f4 peak) with a frost ring (Chill).",
+  "kind": "ultimate",
+  "cast_folder": "ylva",
+  "roster_group": "other-cast"
+}

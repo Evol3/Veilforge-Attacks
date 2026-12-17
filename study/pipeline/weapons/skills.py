@@ -210,9 +210,12 @@ def seiran():
 @reg
 def tetsu():
     w,h=176,128; n=10; A,B,C=L(w,h,n); gx,gy=88,120
-    for i,(x,y) in enumerate([(gx-40,10),(gx-20,26),(gx,52)]):
-        poly(A[i],[(x-10,y-14),(x+10,y-14),(x+10,y+10),(x-10,y+10)],3+(i>0)); line(A[i],x,y-14,x-30,y-40,2,3)
-        puff(B[i],x-14,y-10,5,3,i)
+    for i,(x,y) in enumerate([(gx-40,24),(gx-20,38),(gx,62)]):
+        if i>0: smear(A[i],gx-70,y+60,90,14,-1.6,-1.6+0.5*i,prog=1)
+        line(A[i],x,y,x-30,y-34,1,4); line(A[i],x,y,x-30,y-34,2,2)
+        poly(A[i],[(x-16,y-12),(x+14,y-12),(x+14,y+10),(x-16,y+10)],3+(i>0))
+        poly(A[i],[(x-20,y-8),(x-16,y-8),(x-16,y+6),(x-20,y+6)],2); poly(A[i],[(x+14,y-8),(x+18,y-8),(x+18,y+6),(x+14,y+6)],2)
+        puff(B[i],x-20,y-14,6,3,i); puff(B[i],x+20,y-14,5,3,i+5)
     star(A[3],gx,gy-10,10,36,12,0.1,4,jit=0.3,seed=1,sq=0.6); ring(A[3],gx,gy-4,40,1.6,4,sq=0.22)
     for i in (3,4,5,6):         # gear-tooth shockwave ring
         r_=30+(i-3)*16; ring(A[i],gx,gy-4,r_,1.4,4-max(0,i-4),sq=0.24)
@@ -243,7 +246,7 @@ def akari():
         g=np.random.default_rng(i)
         for k in range(16):
             x=cx+g.uniform(-80,80); y=cy+10+((g.uniform(0,90)+(i-3)*10)%90)
-            petal(B[i],x,y,g.uniform(0,TAU),3,4 if k%3==0 else 3)
+            petal(B[i],x,y,g.uniform(0,TAU),4,4 if k%2==0 else 3)
     for i in (4,5,6,7):
         for k in range(4):
             x=cx-60+k*40; y=gy-20-(i-4)*8; line(C[i],x-3,y,x+3,y,4); line(C[i],x,y-3,x,y+3,4)

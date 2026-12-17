@@ -1,0 +1,66 @@
+{
+  "id": "steam-hammer",
+  "skill_name": "Steam Hammer",
+  "chant": "Pressure up, valves open. Workshop blessing, delivered!",
+  "category": "signature",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "#2a1406 #7a4a14 #d0901c #ffd070 #fff8e0",
+    "#2a2630 #5e5a64 #9a96a0 #d8d4dc #f4f0f8",
+    "#2a3040 #5a6478 #c5cedb #f0f4fa #ffffff"
+  ],
+  "character": "Tetsu (cast folder puck)",
+  "character_id": "puck",
+  "rarity": "SR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "name_source": "game",
+  "element_source": "live game data.js: fire; casting tracker says flame",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 352,
+    "h": 256
+  },
+  "cell_1x": {
+    "w": 176,
+    "h": 128
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 714,
+  "loop": false,
+  "anchor": {
+    "x": 176,
+    "y": 240,
+    "type": "ground",
+    "attach": "ground centre of the enemy line (SR ultimate, all enemies)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 9,
+    "hits": [
+      3,
+      4
+    ]
+  },
+  "sfx_hint": "pipe hiss + gear clatter f0-2, colossal hammer SLAM f3, crack bursts f4, steam geyser roar f4-9",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Tetsu ultimate \"Steam Hammer\" (live game: veilforge-game data.js ult name / kits.js, Evol3/Veilforgev2 @13fd501)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "The hammer drops on f3, a gear-toothed shockwave spreads, white crack lines (Break) mark each enemy on f4-5, and steam geysers billow over all three.",
+  "kind": "ultimate",
+  "cast_folder": "puck",
+  "roster_group": "other-cast"
+}

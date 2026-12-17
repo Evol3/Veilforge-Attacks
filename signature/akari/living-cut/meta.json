@@ -1,0 +1,70 @@
+{
+  "id": "living-cut",
+  "skill_name": "Living Cut",
+  "chant": "Lantern, keep the gate. Close what the rift has cut.",
+  "category": "signature",
+  "layer": "front",
+  "element": "nature",
+  "palette": [
+    "#4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0",
+    "#0f2a14 #1f6a2a #4fb83f #b0e860 #f0ffc8",
+    "#1e3a2a #3a8a5a #7fe0a0 #d0ffe0 #ffffff"
+  ],
+  "character": "Akari (cast folder wynn)",
+  "character_id": "wynn",
+  "rarity": "SR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "name_source": "game",
+  "element_source": "live game data.js: grass; casting tracker says bloom",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 352,
+    "h": 256
+  },
+  "cell_1x": {
+    "w": 176,
+    "h": 128
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 833,
+  "loop": false,
+  "anchor": {
+    "x": 176,
+    "y": 240,
+    "type": "ground",
+    "attach": "ground centre of the field; the lantern rises over the middle. SR ultimate: hits all enemies and heals all allies, so play it over the enemy line and reuse the heal crosses over allies"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 9,
+    "hits": [
+      4
+    ],
+    "heal": [
+      4,
+      5,
+      6
+    ]
+  },
+  "sfx_hint": "paper lantern whoomp f0-2, warm bell bloom f3-4, petal rustle, heal chime f4-6",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Akari ultimate \"Living Cut\" (live game: veilforge-game data.js ult name / kits.js, Evol3/Veilforgev2 @13fd501)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "Paper-lantern sun rises and blooms with rays and rings (f4 peak), green-gold petals drift down across the field, white heal crosses on f4-7 (heal + cleanse).",
+  "kind": "ultimate",
+  "cast_folder": "wynn",
+  "roster_group": "other-cast"
+}
