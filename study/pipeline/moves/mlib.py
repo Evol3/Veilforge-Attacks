@@ -103,12 +103,12 @@ def chain_link(img,x,y,ang,L,ramp,flat):
     h,w=img.shape[:2]
     ca,sa=np.cos(ang),np.sin(ang)
     if flat:
-        m=line_mask(h,w,[(x-ca*L/2,y-sa*L/2),(x+ca*L/2,y+sa*L/2)],2)
+        m=line_mask(h,w,[(x-ca*L/2,y-sa*L/2),(x+ca*L/2,y+sa*L/2)],2 if L<7 else 3)
         put_mask(img,m,ramp[1]); put_mask(img,line_mask(h,w,[(x-ca*L/2+0.5*sa,y-sa*L/2-0.5*ca),(x+ca*L/2+0.5*sa,y+sa*L/2-0.5*ca)],1)&m,ramp[-1])
     else:
         yy,xx=grid(h,w); dx=xx-x; dy=yy-y
         u=dx*ca+dy*sa; v=-dx*sa+dy*ca
-        d=np.sqrt((u/(L/2+0.6))**2+(v/1.9)**2)
+        d=np.sqrt((u/(L/2+0.6))**2+(v/max(1.9,L*0.4))**2)
         ringm=(d<=1.0)&(d>=0.45)
         put_mask(img,ringm,ramp[0])
         put_mask(img,ringm&(v<0),ramp[-1])

@@ -1,0 +1,62 @@
+{
+  "id": "chain-stitch-line",
+  "skill_name": "Split Current: Chain Stitch",
+  "chant": "Stay. The current holds you.",
+  "category": "abilities",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "steel",
+    "water"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 304,
+    "h": 280
+  },
+  "cell_1x": {
+    "w": 152,
+    "h": 140
+  },
+  "pixel_scale": 2,
+  "fps": 18,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 152,
+    "y": 140,
+    "type": "center",
+    "attach": "target centre (chest)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 10,
+    "end": 11,
+    "hits": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ]
+  },
+  "sfx_hint": "Four needle-pierce + chain rattle hits on f2, f4, f6 and f8, a tightening chain creak on f9, then a big water SNAP on f10.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kaien (game id dren; MOVES.md entry dren): Split Current ult zigzag stitch and closing snap, Chain Needle pin line",
+    "harpoon / chain-needle users"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "The needle stitches the target in a 4-pass zigzag of chain thread over water (one hit each), the thread pulls tight on f9, and it closes into a bright water seam on f10. Replaces the \"ice-shard-burst recoloured sea-green\" stopgap. dren is not in data.js ALL @ 13fd501, so character_id follows MOVES.md.",
+  "character_id": "dren",
+  "moves_ref": "MOVES.md dren/Kaien (gap) chain stitch line"
+}

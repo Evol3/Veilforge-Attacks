@@ -1,0 +1,57 @@
+{
+  "id": "anchor-splash",
+  "skill_name": "Drop Anchor: Breaking Wave",
+  "chant": "Down to the seabed!",
+  "category": "impacts",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "water"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 368,
+    "h": 280
+  },
+  "cell_1x": {
+    "w": 184,
+    "h": 140
+  },
+  "pixel_scale": 2,
+  "fps": 18,
+  "duration_ms": 556,
+  "loop": false,
+  "anchor": {
+    "x": 184,
+    "y": 252,
+    "type": "ground",
+    "attach": "ground contact under the target (where the anchor lands)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 1,
+    "end": 9,
+    "hits": [
+      1
+    ]
+  },
+  "sfx_hint": "Falling whoosh on f0, a huge deep water SPLOOSH on f1, then spatter and drips landing f4-8.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kairi (game id brine): Drop Anchor contact, pendulum swing landing; layer over weapons/anchor-chain-slam",
+    "any heavy water slam"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Water crown splash: a jet up to 100 art px tall on f1-2, crown sheets, 16 arcing drops and ripple rings. weapons/anchor-chain-slam is the rock/dust slam; this is the water layer.",
+  "character_id": "brine",
+  "moves_ref": "MOVES.md brine/Kairi (gap) anchor splash"
+}

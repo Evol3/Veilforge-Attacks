@@ -1,0 +1,59 @@
+{
+  "id": "ink-line-trail",
+  "skill_name": "Margin Run: Ink Line",
+  "chant": "A line on the map is a road on the ground.",
+  "category": "slashes",
+  "layer": "behind",
+  "element": "storm",
+  "palette": [
+    "ink",
+    "gold",
+    "lightning"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 592,
+    "h": 112
+  },
+  "cell_1x": {
+    "w": 296,
+    "h": 56
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 400,
+  "loop": false,
+  "anchor": {
+    "x": 12,
+    "y": 60,
+    "type": "left",
+    "attach": "Toma's start point at feet/blade height; the line runs right across the platform (engine dash)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      2
+    ]
+  },
+  "sfx_hint": "Pen scratch on f0-1 accelerating, a sharp ink snap with an electric zip on f2, then soft paper flutter f4-7.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Toma Arata (toma): Margin Run dash line, Ink Mile route",
+    "map / ink / cartographer dashes"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "An ink line draws itself across the lane with a lightning-yellow core, gold map-route dashes either side and a glint head. It fills the lane on f2 and peels into ink flakes from left to right. Pairs with weapons/compass-knife-and-map-glyph (the X stamp).",
+  "character_id": "toma",
+  "moves_ref": "MOVES.md toma (gap) ink line trail"
+}

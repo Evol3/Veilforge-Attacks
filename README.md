@@ -156,7 +156,7 @@ Reusable basic-attack FX for every weapon type in the revamped cast (Veilforgev2
 <!-- MOVES-INDEX:START -->
 ## MOVES.md gap effects (Motion's move bible)
 
-Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 \`art/character-designs/movesets/MOVES.md\` (26 ids, because four gaps name two effects each). Tracked in issue #5. \`character_id\` is the game id in \`veilforge-game/src/core/data.js\`. The ids follow MOVES.md's wording, and Echo SFX mirrors them.
+Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 `art/character-designs/movesets/MOVES.md` (26 ids, because four gaps name two effects each). Tracked in issue #5. `character_id` is the game id in `veilforge-game/src/core/data.js`. The ids follow MOVES.md's wording, and Echo SFX mirrors them.
 
 | Path | Skill name | character_id | Element | Frames | FPS | Type | Cell (px) | Anchor | Sync | Preview |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -166,10 +166,15 @@ Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 \`art/character-designs/mo
 | [abilities/raven-feather-burst](abilities/raven-feather-burst/) | Last Feather | rook | storm | 12 | 16 | one-shot | 304x256 | center | hits 4 | ![](abilities/raven-feather-burst/preview.gif) |
 | [impacts/glass-vial-pop](impacts/glass-vial-pop/) | Green Measure: Vial Pop | ivyne | void | 9 | 20 | one-shot | 208x208 | center | hits 1 | ![](impacts/glass-vial-pop/preview.gif) |
 | [impacts/muzzle-flash](impacts/muzzle-flash/) | Standing Shot: Muzzle Flash | rook | storm | 6 | 24 | one-shot | 192x128 | left | hits 0 | ![](impacts/muzzle-flash/preview.gif) |
+| [impacts/anchor-splash](impacts/anchor-splash/) | Drop Anchor: Breaking Wave | brine | water | 10 | 18 | one-shot | 368x280 | ground | hits 1 | ![](impacts/anchor-splash/preview.gif) |
+| [abilities/ink-tentacle](abilities/ink-tentacle/) | Kraken Wake | brine | water | 10 | 16 | one-shot | 384x312 | ground | hits 4 | ![](abilities/ink-tentacle/preview.gif) |
+| [slashes/ink-line-trail](slashes/ink-line-trail/) | Margin Run: Ink Line | toma | storm | 8 | 20 | one-shot | 592x112 | left | hits 2 | ![](slashes/ink-line-trail/preview.gif) |
+| [abilities/chain-stitch-line](abilities/chain-stitch-line/) | Split Current: Chain Stitch | dren | water | 12 | 18 | one-shot | 304x280 | center | hits 2,4,6,8,10 | ![](abilities/chain-stitch-line/preview.gif) |
+| [abilities/chain-wrap-bind](abilities/chain-wrap-bind/) | Bind the Name | vorr | storm | 10 | 16 | one-shot | 272x352 | center | hits 3,6 | ![](abilities/chain-wrap-bind/preview.gif) |
 
 Covered by the weapons library (palette tint, so these aren't duplicated):
-- \`shield-bash-flash\` (hinata): use [weapons/tower-shield-bash](weapons/tower-shield-bash/), tint the whitesteel ramp to light/gold (sun-gold), e.g. light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0.
-- \`water-whip-trail\` (shizuku): use [weapons/whip-sword-lash](weapons/whip-sword-lash/), tint the whitesteel ramp to water #0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff.
+- `shield-bash-flash` (hinata): use [weapons/tower-shield-bash](weapons/tower-shield-bash/), tint the whitesteel ramp to light/gold (sun-gold), e.g. light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0.
+- `water-whip-trail` (shizuku): use [weapons/whip-sword-lash](weapons/whip-sword-lash/), tint the whitesteel ramp to water #0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff.
 <!-- MOVES-INDEX:END -->
 
 <!-- OTHERCAST-INDEX:START -->

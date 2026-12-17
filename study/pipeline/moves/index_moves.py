@@ -11,14 +11,14 @@ for p in done:
 txt='''<!-- MOVES-INDEX:START -->
 ## MOVES.md gap effects (Motion's move bible)
 
-Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 \`art/character-designs/movesets/MOVES.md\` (26 ids, because four gaps name two effects each). Tracked in issue #5. \`character_id\` is the game id in \`veilforge-game/src/core/data.js\`. The ids follow MOVES.md's wording, and Echo SFX mirrors them.
+Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 `art/character-designs/movesets/MOVES.md` (26 ids, because four gaps name two effects each). Tracked in issue #5. `character_id` is the game id in `veilforge-game/src/core/data.js`. The ids follow MOVES.md's wording, and Echo SFX mirrors them.
 
 | Path | Skill name | character_id | Element | Frames | FPS | Type | Cell (px) | Anchor | Sync | Preview |
 |---|---|---|---|---|---|---|---|---|---|---|
 '''+'\n'.join(rows)+'''
 
 Covered by the weapons library (palette tint, so these aren't duplicated):
-'''+'\n'.join(f"- \`{k}\` ({v[1]}): use [{v[0]}]({v[0]}/), {v[2]}." for k,v in reuse.items())+'''
+'''+'\n'.join(f"- `{k}` ({v[1]}): use [{v[0]}]({v[0]}/), {v[2]}." for k,v in reuse.items())+'''
 <!-- MOVES-INDEX:END -->
 '''
 r=open(f'{REPO}/README.md').read()

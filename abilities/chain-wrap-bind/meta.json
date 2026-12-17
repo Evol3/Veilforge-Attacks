@@ -1,0 +1,60 @@
+{
+  "id": "chain-wrap-bind",
+  "skill_name": "Bind the Name",
+  "chant": "Your name. I have it now.",
+  "category": "abilities",
+  "layer": "front",
+  "element": "storm",
+  "palette": [
+    "steel",
+    "iron",
+    "lightning"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 272,
+    "h": 352
+  },
+  "cell_1x": {
+    "w": 136,
+    "h": 176
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 625,
+  "loop": false,
+  "anchor": {
+    "x": 136,
+    "y": 184,
+    "type": "center",
+    "attach": "target centre; the chain arrives from Vorr's side (left)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 6,
+    "end": 9,
+    "hits": [
+      3,
+      6
+    ]
+  },
+  "sfx_hint": "Chain whirr f0-2 with rattles, a clank as the wrap closes on f3, crackling links f4-5, a hard tightening crunch + thunder snap on f6, then fizzle.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Vorr (vorr): Bind the Name skill (wrap, then the chain hauls him in)",
+    "chain / kusarigama binds"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "The flail head flies in and the chain coils up round the target in a 3-turn helix (links behind are darker), closing on f3 (hit 1). Lightning crawls along it, and it tightens with a flash on f6 (hit 2), then holds and fizzles. This is a bind, not a stun: no turn is skipped. Pair it with status/guard-break as MOVES.md says.",
+  "character_id": "vorr",
+  "moves_ref": "MOVES.md vorr (gap) chain-wrap bind effect"
+}
