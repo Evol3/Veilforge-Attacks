@@ -222,3 +222,11 @@ The 18 revamped characters outside the SSR+/UR/LR signature kits. Each has a `ba
 | [signature/yoru-shiro/white-hour](signature/yoru-shiro/white-hour/) | Yoru Shiro | SR | White Hour (game) | ultimate | void | 10 | 14 | 352x256 | ![](signature/yoru-shiro/white-hour/preview.gif) |
 | [signature/yoru-shiro/yoru-shiro-basic-attack](signature/yoru-shiro/yoru-shiro-basic-attack/) | Yoru Shiro | SR | Yoru Shiro: basic attack (black bastard sword engraved with a silver moon) () | basic-attack | void | 8 | 16 | 224x208 | ![](signature/yoru-shiro/yoru-shiro-basic-attack/preview-on-sprite.gif) |
 <!-- OTHERCAST-INDEX:END -->
+
+<!-- REQUESTS-INDEX:START -->
+## Shared FX requested by the live game (veilforge-game ART-REQUESTS section 5)
+| Effect | Folder | Frames | Notes |
+|---|---|---|---|
+| Armour Break | `impacts/armour-break/` | 12f @16, peak f5 | A gold heater shield forms over the enemy, cracks, then shatters. Anchor: enemy centre. |
+| Screen Cut | `impacts/screen-cut/` | 8f @20, peak f2 | One slanted white cut across the whole view, 320x180 art px (640x360). Layer: ui. Scale it to cover the battle view. |
+<!-- REQUESTS-INDEX:END -->

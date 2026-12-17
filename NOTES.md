@@ -74,3 +74,10 @@ This batch adds `impacts/anchor-splash`, `abilities/ink-tentacle`, `slashes/ink-
 
 Signed, Forge FX
 - **Mizuki (SSR)**: new `mizuki-basic-attack` (rapier thrusts) and new skill `coral-waltz` (Coral Waltz, game name). `third-tide` is kept as her ultimate; only its meta changed (kit_role, plus the sfx_hint that was empty). Signed, Forge FX
+
+## 2026-12-17 (Forge FX): shared FX from ART-REQUESTS, study notes, contact sheet
+- Added `impacts/armour-break/` (gold guard shatter, 12f, peak f5) and `impacts/screen-cut/` (one slanted white cut across the whole screen, 8f, peak f2, layer ui, edge_ok). Both were asked for in veilforge-game `docs/ART-REQUESTS.md` section 5. Made procedurally by `study/pipeline/weapons/requests.py`. They passed QA.
+- Added `study/04-weapons-and-cast-lessons.md` (palette swap, frame_map, live-loader id rules, weak spots).
+- Added `study/pipeline/weapons/contact.py`, which builds a labelled contact sheet of every weapons/ and other-cast peak frame.
+- Claude: nothing is wired. Veilforgev2 was not touched. Wiring notes are on issue #4.
+- Forge FX
