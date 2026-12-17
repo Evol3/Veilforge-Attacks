@@ -1,0 +1,59 @@
+{
+  "id": "steam-burst",
+  "skill_name": "Steam Hammer: Piston Blast",
+  "chant": "Pressure up. Hold on to something!",
+  "category": "impacts",
+  "layer": "behind",
+  "element": "fire",
+  "palette": [
+    "steam",
+    "fire"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 384,
+    "h": 216
+  },
+  "cell_1x": {
+    "w": 192,
+    "h": 108
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 12,
+    "y": 116,
+    "type": "left",
+    "attach": "hammer vent / piston nozzle; the blast points right (behind the swing it propels, so flip it for the jet-behind look)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 1,
+    "end": 9,
+    "hits": [
+      1
+    ]
+  },
+  "sfx_hint": "Valve hiss on f0, a huge PSSHHH-BOOM steam blast on f1, then a rolling hiss as the clouds billow and fade f2-9.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Tetsu (game id puck): Steam Hammer propulsion jet, Workshop Saint steam-rocket spin",
+    "steam / engine / pressure weapons"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "A pressurised steam jet with a white core blasts 140 art px on f1, then breaks into billowing clouds that drift up-forward and thin out. A small fire spark at the nozzle shows the piston firing. The kit worker's signature/tetsu/steam-hammer is the hammer impact with geysers; this is the propulsion jet.",
+  "character_id": "puck",
+  "moves_ref": "MOVES.md puck/Tetsu (gap) steam burst",
+  "game_element": "fire"
+}

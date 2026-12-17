@@ -54,5 +54,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "A glass vial cracks (f0), shatters with a serum-green crown splash (f1), shards and drops arc out and fall into a small puddle. This is an impact burst only, NOT a poison status: the game has no poison, and the serum green is just Seiran's colour.",
   "character_id": "ivyne",
-  "moves_ref": "MOVES.md ivyne/Seiran (gap) glass-shatter vial pop"
+  "moves_ref": "MOVES.md ivyne/Seiran (gap) glass-shatter vial pop",
+  "game_element": "void"
 }

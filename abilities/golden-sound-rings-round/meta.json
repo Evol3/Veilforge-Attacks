@@ -1,0 +1,61 @@
+{
+  "id": "golden-sound-rings-round",
+  "skill_name": "Golden Toll",
+  "chant": "Ring once for courage, twice for steel, thrice for home.",
+  "category": "abilities",
+  "layer": "front",
+  "element": "light",
+  "palette": [
+    "gold",
+    "light"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 352,
+    "h": 288
+  },
+  "cell_1x": {
+    "w": 176,
+    "h": 144
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 750,
+  "loop": false,
+  "anchor": {
+    "x": 176,
+    "y": 144,
+    "type": "center",
+    "attach": "the bell on Rin's staff (for Golden Toll) or the enemy line centre (Thousand-Bell Shrine ripples)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 8,
+    "end": 11,
+    "hits": [
+      0,
+      4,
+      8
+    ]
+  },
+  "sfx_hint": "Three bell tolls on f0, f4 and f8 (the third is the biggest), each ringing out as its ring expands.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Rin Campana (game id suzuha; NOT the game's rin, who is Otoha): Golden Toll three tolls, Thousand-Bell Shrine ripples",
+    "bell / chime / sound-magic buffers"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Round ripples: three tolls, each a bright double ring that expands and cools through the gold ramp with sparkles on the ring. The third toll is bigger with a ray burst. It shares its gold with golden-sound-rings-flat, but the shape differs as MOVES.md asks (round ripples for Rin, flat chord lines for Kotone). Game element for suzuha is water; the gold is the bell, and the light ramp is used for sparkles only.",
+  "character_id": "suzuha",
+  "moves_ref": "MOVES.md rin-campana (gap) round golden sound rings",
+  "game_element": "water"
+}

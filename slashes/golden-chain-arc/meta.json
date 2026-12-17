@@ -1,0 +1,59 @@
+{
+  "id": "golden-chain-arc",
+  "skill_name": "Three Knots: Golden Chain",
+  "chant": "Hold still. This chain is a promise.",
+  "category": "slashes",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "gold",
+    "ruby"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 448,
+    "h": 344
+  },
+  "cell_1x": {
+    "w": 224,
+    "h": 172
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 400,
+  "loop": false,
+  "anchor": {
+    "x": 400,
+    "y": 214,
+    "type": "center",
+    "attach": "target hit point; the arc comes over from Tsubaki's side (left/top)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 2,
+    "end": 7,
+    "hits": [
+      2
+    ]
+  },
+  "sfx_hint": "Chain jingle building f0-1, a bright metallic knife hit with a chime on f2, then the chain rattling back f4-5.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Tsubaki Catenata (game id akemi): chain-knife swings, Three Knots, Red Thread ult swings",
+    "chain-knife / kusarigama / rope-dart users"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "A big readable gold chain arc with the knife at its head. The smear is a thin gold band with a ruby thread line, deliberately not a red crescent (the sprite review fix in MOVES.md). Element follows the game (akemi is fire); MOVES.md says void.",
+  "character_id": "akemi",
+  "moves_ref": "MOVES.md tsubaki-catenata (gap) golden chain arc",
+  "game_element": "fire"
+}

@@ -161,16 +161,21 @@ Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 `art/character-designs/mov
 | Path | Skill name | character_id | Element | Frames | FPS | Type | Cell (px) | Anchor | Sync | Preview |
 |---|---|---|---|---|---|---|---|---|---|---|
 | [impacts/snip-flash](impacts/snip-flash/) | Thread Cutter: Snip | renka | fire | 8 | 20 | one-shot | 208x160 | center | hits 3 | ![](impacts/snip-flash/preview.gif) |
-| [impacts/paw-print-hit-spark](impacts/paw-print-hit-spark/) | Nine Lives: Paw Strike | mikan | storm | 7 | 20 | one-shot | 144x144 | center | hits 1 | ![](impacts/paw-print-hit-spark/preview.gif) |
-| [impacts/gold-feather-burst](impacts/gold-feather-burst/) | Gold Sparrow Storm: Feather Burst | suzume | storm | 10 | 18 | one-shot | 272x240 | center | hits 1 | ![](impacts/gold-feather-burst/preview.gif) |
-| [abilities/raven-feather-burst](abilities/raven-feather-burst/) | Last Feather | rook | storm | 12 | 16 | one-shot | 304x256 | center | hits 4 | ![](abilities/raven-feather-burst/preview.gif) |
+| [impacts/paw-print-hit-spark](impacts/paw-print-hit-spark/) | Nine Lives: Paw Strike | mikan | lightning | 7 | 20 | one-shot | 144x144 | center | hits 1 | ![](impacts/paw-print-hit-spark/preview.gif) |
+| [impacts/gold-feather-burst](impacts/gold-feather-burst/) | Gold Sparrow Storm: Feather Burst | suzume | lightning | 10 | 18 | one-shot | 272x240 | center | hits 1 | ![](impacts/gold-feather-burst/preview.gif) |
+| [abilities/raven-feather-burst](abilities/raven-feather-burst/) | Last Feather | rook | lightning | 12 | 16 | one-shot | 304x256 | center | hits 4 | ![](abilities/raven-feather-burst/preview.gif) |
 | [impacts/glass-vial-pop](impacts/glass-vial-pop/) | Green Measure: Vial Pop | ivyne | void | 9 | 20 | one-shot | 208x208 | center | hits 1 | ![](impacts/glass-vial-pop/preview.gif) |
-| [impacts/muzzle-flash](impacts/muzzle-flash/) | Standing Shot: Muzzle Flash | rook | storm | 6 | 24 | one-shot | 192x128 | left | hits 0 | ![](impacts/muzzle-flash/preview.gif) |
+| [impacts/muzzle-flash](impacts/muzzle-flash/) | Standing Shot: Muzzle Flash | rook | lightning | 6 | 24 | one-shot | 192x128 | left | hits 0 | ![](impacts/muzzle-flash/preview.gif) |
 | [impacts/anchor-splash](impacts/anchor-splash/) | Drop Anchor: Breaking Wave | brine | water | 10 | 18 | one-shot | 368x280 | ground | hits 1 | ![](impacts/anchor-splash/preview.gif) |
 | [abilities/ink-tentacle](abilities/ink-tentacle/) | Kraken Wake | brine | water | 10 | 16 | one-shot | 384x312 | ground | hits 4 | ![](abilities/ink-tentacle/preview.gif) |
-| [slashes/ink-line-trail](slashes/ink-line-trail/) | Margin Run: Ink Line | toma | storm | 8 | 20 | one-shot | 592x112 | left | hits 2 | ![](slashes/ink-line-trail/preview.gif) |
+| [slashes/ink-line-trail](slashes/ink-line-trail/) | Margin Run: Ink Line | toma | lightning | 8 | 20 | one-shot | 592x112 | left | hits 2 | ![](slashes/ink-line-trail/preview.gif) |
 | [abilities/chain-stitch-line](abilities/chain-stitch-line/) | Split Current: Chain Stitch | dren | water | 12 | 18 | one-shot | 304x280 | center | hits 2,4,6,8,10 | ![](abilities/chain-stitch-line/preview.gif) |
-| [abilities/chain-wrap-bind](abilities/chain-wrap-bind/) | Bind the Name | vorr | storm | 10 | 16 | one-shot | 272x352 | center | hits 3,6 | ![](abilities/chain-wrap-bind/preview.gif) |
+| [abilities/chain-wrap-bind](abilities/chain-wrap-bind/) | Bind the Name | vorr | lightning | 10 | 16 | one-shot | 272x352 | center | hits 3,6 | ![](abilities/chain-wrap-bind/preview.gif) |
+| [slashes/golden-chain-arc](slashes/golden-chain-arc/) | Three Knots: Golden Chain | akemi | fire | 8 | 20 | one-shot | 448x344 | center | hits 2 | ![](slashes/golden-chain-arc/preview.gif) |
+| [impacts/steam-burst](impacts/steam-burst/) | Steam Hammer: Piston Blast | puck | fire | 10 | 20 | one-shot | 384x216 | left | hits 1 | ![](impacts/steam-burst/preview.gif) |
+| [impacts/vent-puff](impacts/vent-puff/) | Vent Puff | puck | fire | 8 | 14 | one-shot | 120x160 | ground | hits 0 | ![](impacts/vent-puff/preview.gif) |
+| [abilities/golden-sound-rings-round](abilities/golden-sound-rings-round/) | Golden Toll | suzuha | light | 12 | 16 | one-shot | 352x288 | center | hits 0,4,8 | ![](abilities/golden-sound-rings-round/preview.gif) |
+| [abilities/golden-sound-rings-flat](abilities/golden-sound-rings-flat/) | Koto Chord | kotone | fire | 10 | 18 | one-shot | 400x216 | left | hits 1,4,7 | ![](abilities/golden-sound-rings-flat/preview.gif) |
 
 Covered by the weapons library (palette tint, so these aren't duplicated):
 - `shield-bash-flash` (hinata): use [weapons/tower-shield-bash](weapons/tower-shield-bash/), tint the whitesteel ramp to light/gold (sun-gold), e.g. light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0.

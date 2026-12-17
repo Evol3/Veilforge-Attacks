@@ -151,7 +151,12 @@ def clean(c):
     kill=a&(nb==0)&(lum<450)
     c[kill,3]=0; c[c[...,3]==0]=0; return c
 def rng(seed): return np.random.default_rng(seed)
+GAME_EL={'renka':'void','mikan':'storm','suzume':'fire','rook':'storm','ivyne':'void','brine':'water','toma':'storm','dren':'water','vorr':'storm',
+ 'akemi':'fire','puck':'fire','suzuha':'water','kotone':'storm','pell':'storm','jin':'fire','kagari':'fire','iori':'grass','reika':'water','ginka':'storm','shizuku':'water','hinata':'grass'}
+SCHEMA_EL={'storm':'lightning','grass':'nature','tide':'water','flame':'fire','bloom':'nature'}
 def make(spec,cells,anchor,cat,extra):
+    spec['element']=SCHEMA_EL.get(spec['element'],spec['element'])
+    if extra.get('character_id') in GAME_EL: extra['game_element']=GAME_EL[extra['character_id']]
     cells=[clean(erase_edges(c)) for c in cells]
     for c in cells: assert (c[...,3]>0).any(), spec['id']
     od=f"{REPO}/{cat}/{spec['id']}"

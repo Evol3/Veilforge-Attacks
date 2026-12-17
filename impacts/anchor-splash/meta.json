@@ -53,5 +53,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "Water crown splash: a jet up to 100 art px tall on f1-2, crown sheets, 16 arcing drops and ripple rings. weapons/anchor-chain-slam is the rock/dust slam; this is the water layer.",
   "character_id": "brine",
-  "moves_ref": "MOVES.md brine/Kairi (gap) anchor splash"
+  "moves_ref": "MOVES.md brine/Kairi (gap) anchor splash",
+  "game_element": "water"
 }

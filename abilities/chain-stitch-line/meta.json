@@ -58,5 +58,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "The needle stitches the target in a 4-pass zigzag of chain thread over water (one hit each), the thread pulls tight on f9, and it closes into a bright water seam on f10. Replaces the \"ice-shard-burst recoloured sea-green\" stopgap. dren is not in data.js ALL @ 13fd501, so character_id follows MOVES.md.",
   "character_id": "dren",
-  "moves_ref": "MOVES.md dren/Kaien (gap) chain stitch line"
+  "moves_ref": "MOVES.md dren/Kaien (gap) chain stitch line",
+  "game_element": "water"
 }

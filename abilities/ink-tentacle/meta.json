@@ -53,5 +53,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "Teal-ink tentacle rises from Kairi's side, curls up high, whips over and slams the target on f4, then snaps back into ink drops. Replaces the \"verdant-tide recoloured teal-ink\" stopgap in MOVES.md. The cell is 384 px wide at game scale, so place it with the anchor on the target and let the base sit between the two fighters.",
   "character_id": "brine",
-  "moves_ref": "MOVES.md brine/Kairi (gap) ink tentacle"
+  "moves_ref": "MOVES.md brine/Kairi (gap) ink tentacle",
+  "game_element": "water"
 }

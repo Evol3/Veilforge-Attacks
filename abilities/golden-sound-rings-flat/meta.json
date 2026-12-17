@@ -1,0 +1,61 @@
+{
+  "id": "golden-sound-rings-flat",
+  "skill_name": "Koto Chord",
+  "chant": "Thirteen strings, one song. Listen.",
+  "category": "abilities",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "gold",
+    "fire"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 400,
+    "h": 216
+  },
+  "cell_1x": {
+    "w": 200,
+    "h": 108
+  },
+  "pixel_scale": 2,
+  "fps": 18,
+  "duration_ms": 556,
+  "loop": false,
+  "anchor": {
+    "x": 16,
+    "y": 108,
+    "type": "left",
+    "attach": "Kotone's buckler (where the sword strikes it); the chords run right to the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 7,
+    "end": 9,
+    "hits": [
+      1,
+      4,
+      7
+    ]
+  },
+  "sfx_hint": "Three plucked koto chords on f1, f4 and f7 (rising pitch), each with a metallic buckler ring; f7 adds the sword cut.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kotone Kin (kotone): Koto Chord (buckler strike, chord pulses, the sword cut on the last chord), Thirteen Strings ult strings",
+    "koto / harp / string-sound attackers"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Flat chord lines: five parallel gold strings vibrate, and a flat vertical chord bar travels down them to the target on each of three pulses. The last pulse bursts at the target with the sword cut. MOVES.md says the rings \"stun the target\"; this is only the hit visual, so pair it with a status effect if the kit applies one.",
+  "character_id": "kotone",
+  "moves_ref": "MOVES.md kotone-kin (gap) golden sound rings (flat chord version)",
+  "game_element": "storm"
+}

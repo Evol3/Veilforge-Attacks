@@ -4,7 +4,7 @@
   "chant": null,
   "category": "impacts",
   "layer": "front",
-  "element": "storm",
+  "element": "lightning",
   "palette": [
     "gold",
     "lightning"
@@ -54,5 +54,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "Hit spark that stamps a gold paw print (4 toe beans + pad) on the target. Element follows the game (mikan is storm); MOVES.md lists Tamao as flame, so for a fire tint swap lightning -> fire.",
   "character_id": "mikan",
-  "moves_ref": "MOVES.md tamao-zarpa (gap) paw-print hit spark"
+  "moves_ref": "MOVES.md tamao-zarpa (gap) paw-print hit spark",
+  "game_element": "storm"
 }

@@ -4,7 +4,7 @@
   "chant": null,
   "category": "impacts",
   "layer": "front",
-  "element": "storm",
+  "element": "lightning",
   "palette": [
     "lightning",
     "smoke",
@@ -55,5 +55,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "Muzzle-only layer: a big jagged star flash with a forward cone on f0, a smoke ring and lightning crackle on f1, then storm-grey smoke drifting up. It has no tracer, so stack it on weapons/rifle-shot (tracer + impact) or signature/shiden/ash-line; rifle-shot's own muzzle star is small and neutral.",
   "character_id": "rook",
-  "moves_ref": "MOVES.md rook/Shiden (gap) muzzle flash"
+  "moves_ref": "MOVES.md rook/Shiden (gap) muzzle flash",
+  "game_element": "storm"
 }

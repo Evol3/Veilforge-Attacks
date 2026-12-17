@@ -4,7 +4,7 @@
   "chant": "Fly, little thunder.",
   "category": "impacts",
   "layer": "front",
-  "element": "storm",
+  "element": "lightning",
   "palette": [
     "gold",
     "lightning"
@@ -54,5 +54,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "Twelve gold feathers burst out on f1, tumble outward, then hang quill-up and drift down with a sway. Small lightning sparks for the storm element.",
   "character_id": "suzume",
-  "moves_ref": "MOVES.md suzume-kogane (gap) gold feather burst"
+  "moves_ref": "MOVES.md suzume-kogane (gap) gold feather burst",
+  "game_element": "fire"
 }

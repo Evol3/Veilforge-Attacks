@@ -55,5 +55,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "Blades converge on a pivot at the left (f0-2), white-hot horizontal snip on f3, threads split and petal sparks fall f4-7. Ruby/magenta to match ruby-lotus-severance.",
   "character_id": "renka",
-  "moves_ref": "MOVES.md renka-kuro (gap) snip flash"
+  "moves_ref": "MOVES.md renka-kuro (gap) snip flash",
+  "game_element": "void"
 }

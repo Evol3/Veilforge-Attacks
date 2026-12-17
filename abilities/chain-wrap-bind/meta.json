@@ -4,7 +4,7 @@
   "chant": "Your name. I have it now.",
   "category": "abilities",
   "layer": "front",
-  "element": "storm",
+  "element": "lightning",
   "palette": [
     "steel",
     "iron",
@@ -56,5 +56,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "The flail head flies in and the chain coils up round the target in a 3-turn helix (links behind are darker), closing on f3 (hit 1). Lightning crawls along it, and it tightens with a flash on f6 (hit 2), then holds and fizzles. This is a bind, not a stun: no turn is skipped. Pair it with status/guard-break as MOVES.md says.",
   "character_id": "vorr",
-  "moves_ref": "MOVES.md vorr (gap) chain-wrap bind effect"
+  "moves_ref": "MOVES.md vorr (gap) chain-wrap bind effect",
+  "game_element": "storm"
 }

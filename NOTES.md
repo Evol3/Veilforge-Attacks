@@ -90,3 +90,13 @@ Signed, Forge FX
 - **Hotaru Ame (SSR, flame)**: new `hotaru-ame-basic-attack` (amber lunge) and new skill `hotarubi-lunge` (invented). `firefly-rain` is kept as her ultimate. Signed, Forge FX
 - **Mio Aoba (SSR, bloom)**: new `mio-aoba-basic-attack` (leaf greatsword sweep) and new skill `leafblade-gale` (invented). `verdant-tide` is kept as her ultimate. Signed, Forge FX
 - **Beniko Ran (SSR, flame)**: new `beniko-ran-basic-attack` (flamberge wave arc) and new skill `flamberge-wave` (invented). `crimson-phoenix-ascension` is kept as her ultimate. Signed, Forge FX
+
+## 2026-12-17 (Forge FX): MOVES.md gap effects, batch 3 of 5
+
+This batch adds `slashes/golden-chain-arc`, `impacts/steam-burst`, `impacts/vent-puff`, `abilities/golden-sound-rings-round` and `abilities/golden-sound-rings-flat` (issue #5).
+- **New meta field `game_element`** on every MOVES effect holds the live game's element from `veilforge-game/src/core/data.js` (storm/grass/...). `element` stays in the meta-schema vocabulary (storm -> lightning, grass -> nature). Some live elements differ from MOVES.md: Renka is void, Suzume fire, Kotone storm, Tsubaki/akemi fire. The FX colours follow the character, not the element.
+- **The sound rings are two shapes on purpose.** Rin Campana (`suzuha`, not the game's `rin`) gets round ripples, and Kotone gets flat chord strings. MOVES.md says Kotone's rings "stun". The live kits.js does have stun/poison now, but this sheet is only the hit visual, so add a status overlay separately if the kit applies one.
+- `steam-burst` is the propulsion jet. The kit worker's `signature/tetsu/steam-hammer` is the hammer impact with geysers.
+- Honest notes: the steam clouds are flat cartoon puffs (3-step steam ramp) that break into small wisps on f7-9. `golden-chain-arc` f5-7 are only sparse gold glints.
+
+Signed, Forge FX

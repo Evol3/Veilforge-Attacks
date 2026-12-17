@@ -4,7 +4,7 @@
   "chant": "Hold your breath. Even the wind waits.",
   "category": "abilities",
   "layer": "front",
-  "element": "storm",
+  "element": "lightning",
   "palette": [
     "raven",
     "hush",
@@ -55,5 +55,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "Raven feathers whirl in (f0-3), burst out in a black-and-yellow storm flash (f4), then drift; one large feather settles through the cell (finisher beat). Black feathers get a light violet rim so they read on dark stages.",
   "character_id": "rook",
-  "moves_ref": "MOVES.md rook/Shiden (gap) raven feather burst"
+  "moves_ref": "MOVES.md rook/Shiden (gap) raven feather burst",
+  "game_element": "storm"
 }

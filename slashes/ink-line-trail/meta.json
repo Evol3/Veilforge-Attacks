@@ -4,7 +4,7 @@
   "chant": "A line on the map is a road on the ground.",
   "category": "slashes",
   "layer": "behind",
-  "element": "storm",
+  "element": "lightning",
   "palette": [
     "ink",
     "gold",
@@ -55,5 +55,6 @@
   "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
   "notes": "An ink line draws itself across the lane with a lightning-yellow core, gold map-route dashes either side and a glint head. It fills the lane on f2 and peels into ink flakes from left to right. Pairs with weapons/compass-knife-and-map-glyph (the X stamp).",
   "character_id": "toma",
-  "moves_ref": "MOVES.md toma (gap) ink line trail"
+  "moves_ref": "MOVES.md toma (gap) ink line trail",
+  "game_element": "storm"
 }
