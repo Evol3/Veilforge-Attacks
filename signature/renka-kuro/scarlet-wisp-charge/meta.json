@@ -1,0 +1,61 @@
+{
+  "id": "scarlet-wisp-charge",
+  "skill_name": "Scarlet Wisp",
+  "chant": "Hair of flame, gather. Blades, wake.",
+  "category": "signature",
+  "element": "fire",
+  "palette": [
+    "magenta"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 128,
+    "h": 164
+  },
+  "cell_1x": {
+    "w": 64,
+    "h": 82
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 66,
+    "y": 66,
+    "type": "center",
+    "attach": "caster chest/core (charge-up plays on the caster before the ultimate); draw in front; plays before Ruby Lotus Severance"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 7,
+    "hits": []
+  },
+  "sfx_hint": "Fluttering flame wisps, rising sizzle, metallic X ring on f4.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Invented name and chant (the game has no name for this yet). Chant invented.",
+  "character": "Renka Kuro (Kasting proposes the rename Renka Sekiyo, pending Raf; folder/id unchanged)",
+  "character_id": "renka-kuro",
+  "rarity": "SSR+",
+  "rarity_legacy": "UR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "flame",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (flame)",
+  "design_ref": "art/character-designs/cast-revamp/renka-kuro/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "charge-up",
+  "name_source": "invented",
+  "layer": "front"
+}

@@ -1,12 +1,13 @@
 {
   "id": "ruby-lotus-severance",
   "skill_name": "Ruby Lotus Severance",
-  "chant": "Bloom, red lotus. Every petal is a blade.",
+  "chant": "Two blades, one flower. Bloom and be severed.",
   "category": "signature",
-  "element": "neutral",
+  "element": "fire",
   "palette": [
+    "magenta",
     "ruby",
-    "gold"
+    "iron"
   ],
   "sheet": "sheet.png",
   "sheet_1x": "sheet@1x.png",
@@ -18,21 +19,21 @@
   "frames": 8,
   "cell": {
     "w": 160,
-    "h": 180
+    "h": 188
   },
   "cell_1x": {
     "w": 80,
-    "h": 90
+    "h": 94
   },
   "pixel_scale": 2,
   "fps": 14,
   "duration_ms": 571,
   "loop": false,
   "anchor": {
-    "x": 74,
-    "y": 90,
+    "x": 72,
+    "y": 100,
     "type": "center",
-    "attach": "centred on the target (or on Renka for a spin attack)"
+    "attach": "centred on the target"
   },
   "sync": {
     "anticipation": 0,
@@ -44,19 +45,27 @@
       4
     ]
   },
-  "sfx_hint": "Spinning blade whirr building, slash (f2), big bloom burst with gem chime (f3), petal-blade scatter (f4).",
+  "sfx_hint": "Blades unlocking, twin flame swooshes (f2), cross SNIP flash (f3), lotus fire bloom (f4).",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
-  "fits": [
-    "Renka Kuro signature/ult (ruby greatsword spin)"
-  ],
-  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Invented skill and chant: she has no kit in the game yet.",
-  "character": "Renka Kuro",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Invented name and chant (the game has no name for this yet). Chant invented.",
+  "character": "Renka Kuro (Kasting proposes the rename Renka Sekiyo, pending Raf; folder/id unchanged)",
   "character_id": "renka-kuro",
-  "rarity": "UR",
-  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2)",
+  "rarity": "SSR+",
+  "rarity_legacy": "UR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "flame",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (flame)",
+  "design_ref": "art/character-designs/cast-revamp/renka-kuro/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "ultimate",
   "name_source": "invented",
-  "element_source": "visual only (no element assigned in the game yet); ruby glowing greatsword, crimson and gold dress; schema element set to neutral, colour carried by the ruby + gold ramp"
+  "layer": "front",
+  "revision": 2,
+  "changelog": [
+    "2026-12-17 rev 2 (kits v2): rebuilt for the cast revamp (giant scissor blades that split into two swords, magenta flame wisps, long black hime hair): crossed silver blades split into two flame arcs, meet in an X and bloom a magenta flame lotus. Was a red/gold lotus burst. Frames, fps and sync unchanged."
+  ]
 }
