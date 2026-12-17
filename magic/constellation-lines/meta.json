@@ -1,0 +1,59 @@
+{
+  "id": "constellation-lines",
+  "skill_name": "Constellation Draw",
+  "chant": "Five lights, one name. Shine on them.",
+  "category": "magic",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "sapphire",
+    "pearl"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 416,
+    "h": 288
+  },
+  "cell_1x": {
+    "w": 208,
+    "h": 144
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 857,
+  "loop": false,
+  "anchor": {
+    "x": 208,
+    "y": 144,
+    "type": "center",
+    "attach": "the centre of the enemy line (it spans the whole group)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 9,
+    "end": 11,
+    "hits": [
+      9
+    ]
+  },
+  "sfx_hint": "Five rising crystal pings on f0-4 (one per star), soft drawn-line shimmers f5-8, then a big chord + crystal crash on f9.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Ruri Caelestis (game id reika): Constellation Draw skill; the star-chart layer for the Heavenfall Chart charge",
+    "astral / star mages"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Five stars appear one per frame, glowing sapphire lines join them one per frame (with a spark on the drawing end), and on f9 the whole figure flashes with rays from every star and hits all enemies. Rings and glitter afterwards. Also covers the roster-tracker note that the constellation is missing from her sprite (use it as a separate layer).",
+  "character_id": "reika",
+  "moves_ref": "MOVES.md ruri-caelestis (gap) constellation lines",
+  "game_element": "water"
+}

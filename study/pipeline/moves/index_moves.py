@@ -1,8 +1,8 @@
 import json,sys,os
 REPO='/workspace/Veilforge-Attacks'
 done=json.load(open('/workspace/fx-moves/done.json'))   # list of paths
-reuse={'shield-bash-flash':('weapons/tower-shield-bash','hinata','tint the whitesteel ramp to light/gold (sun-gold), e.g. light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0'),
-       'water-whip-trail':('weapons/whip-sword-lash','shizuku','tint the whitesteel ramp to water #0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff')}
+reuse={'shield-bash-flash':('weapons/tower-shield-bash','hinata','tint the whitesteel ramp to sun-gold (light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0); the kit worker\'s signature/hinata-ori/hinata-ori-basic-attack is that tinted version'),
+       'water-whip-trail':('weapons/whip-sword-lash','shizuku','tint the whitesteel ramp to water (#0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff); the kit worker\'s signature/shizuku-rei/shizuku-rei-basic-attack is that tinted version')}
 rows=[]
 for p in done:
     m=json.load(open(f'{REPO}/{p}/meta.json')); s=m['sync']

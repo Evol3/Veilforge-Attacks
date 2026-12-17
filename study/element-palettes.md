@@ -34,3 +34,16 @@ Batch 3 ramps (game UI colours from Veilforgev2 src/styles.css; machine-readable
 | pearl | LR reveal (prototype LR #f3ecff + game void #b9a6e8) | #2a1f48 #6a5aa8 #b9a6e8 #e6dcff #f3ecff #ffffff |
 | silver | R / Spark accents (game spark #c5cedb) | #2a3040 #5a6478 #c5cedb #f0f4fa |
 | ash | ash fall, enemy dissolve | #2a2630 #4a4450 #7a7480 #a8a2ac |
+
+MOVES.md gap ramps (2026-12-17; machine-readable in \`study/pipeline/moves/mlib.py\` EXTRA, which also reuses the signature ramps ruby, magenta, teal, ink, amber, iron and hush from \`signature/_pipeline/sig_build.py\`):
+
+| Ramp | Use | Colours |
+|---|---|---|
+| sapphire | star / astral water (Ruri) | #0a1240 #1a3aa0 #2f6fe8 #7fb8ff #d8ecff #ffffff |
+| inkteal | teal sea-ink (Kairi's kraken ink) | #04161a #0a3a40 #127078 #2fb8b0 #9ff0e6 #f0fffc |
+| aurora_v | violet band of the aurora (with teal + wind) | #1a0e40 #4a2a9a #8a5ae8 #d0b0ff |
+| raven | black feathers (use a hush[3] rim on dark stages) | #08060c #1c1824 #3a3448 #6a6280 #a8a0c0 |
+| steam | white steam (lighter than smoke) | #3a3842 #6e6c78 #a6a4ae #d4d2da #f4f4f8 |
+| glass | glass shards, vials | #1a2a3a #4a6a80 #9ac8dc #e0f6ff #ffffff |
+| serum | Seiran's glowing green serum (a colour, not poison) | #0a2a10 #1f7a2a #4fd83f #b8ff70 #f0ffd0 |
+

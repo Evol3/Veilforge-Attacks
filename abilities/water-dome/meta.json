@@ -1,0 +1,62 @@
+{
+  "id": "water-dome",
+  "skill_name": "Stillwater Coil",
+  "chant": "Still water, hold the line.",
+  "category": "abilities",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "water"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 336,
+    "h": 320
+  },
+  "cell_1x": {
+    "w": 168,
+    "h": 160
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 857,
+  "loop": false,
+  "anchor": {
+    "x": 168,
+    "y": 292,
+    "type": "ground",
+    "attach": "ground under Shizuku (the dome surrounds her)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 9,
+    "end": 11,
+    "hits": [
+      9
+    ],
+    "hold": [
+      4,
+      7
+    ]
+  },
+  "sfx_hint": "Rising water swirl f0-2, a glassy water seal on f3, a soft held hum f4-7 (loopable), a swelling gulp on f8, then a big splash burst on f9.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Shizuku Rei (shizuku): Stillwater Coil barrier dome (taunt and guard) and its outward ring burst",
+    "water shields / barrier domes"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "The coil spirals up (f0-2), seals into a water dome (f3), and holds with a sweeping highlight. Frames 4-7 loop seamlessly (sync.hold) for as long as the guard lasts; then it bulges (f8) and bursts outward in a ring of drops (f9). The dome interior is mostly empty, so Shizuku stays visible. Draw it in the front layer.",
+  "character_id": "shizuku",
+  "moves_ref": "MOVES.md shizuku-rei (gap) water dome",
+  "game_element": "water"
+}

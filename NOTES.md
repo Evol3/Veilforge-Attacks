@@ -111,3 +111,13 @@ This batch adds `projectiles/wind-boomerang-trail`, `abilities/frozen-rain-drops
 - Honest notes: the wind trail reads a little like a twisted rope at 4x (it's fine in motion at 1x). The frozen-rain field is deliberately quiet (glints only), so it won't read as a big moment on its own. The thorn arrow's three hit points are fixed.
 
 Signed, Forge FX
+
+## 2026-12-17 (Forge FX): MOVES.md gap effects, batch 5 of 5 (done)
+
+This batch adds `magic/constellation-lines`, `magic/starfall`, `slashes/aurora-claw-trail` and `abilities/water-dome`. That completes MOVES.md's 22 gaps: **24 effects made and 2 reused** (`shield-bash-flash` is `weapons/tower-shield-bash` and `water-whip-trail` is `weapons/whip-sword-lash`, both palette-tinted; the kit worker's hinata/shizuku basic attacks are those tinted versions). Index: README MOVES-INDEX. Checklist: issue #5. Lessons: `study/04-moves-gap-lessons.md`. New meta fields: `study/meta-schema.md`. 7 new ramps: `study/element-palettes.md`. Contact sheet: `study/pipeline/moves/contact.png`.
+- `water-dome` frames 4-7 loop seamlessly (`sync.hold`), so it can be held for as long as the guard lasts before the burst on f9.
+- `starfall` lands three stars at fixed x offsets (-62/+18/+88 art px from the anchor).
+- For Claude: the live game ids are in each `character_id`. Ruri is `reika`, Hiiro `kagari`, Tsubaki `akemi`, Wakaba `iori`, Saeka `ginka`, Tamao `mikan` and Rin Campana `suzuha` (not `rin`). Several of these are still on the HOLD list.
+- Honest weak spots: `aurora-claw-trail`'s second swipe (f3-5) sits a little high-right of centre, and the f1 hit star is mostly hidden under the claws. `constellation-lines` f0-4 are small single stars, so the build-up reads only as you watch it. The `water-dome` f8 bulge has a lone white core dot.
+
+Signed, Forge FX

@@ -24,6 +24,10 @@ EXTRA={
 }
 for k,v in EXTRA.items():
     PAL[k]=v; R[k]=[hex2rgb(h) for h in v]
+_bevel0=bevel
+def bevel(img,mask,ramp,order=None):
+    order=[min(o,len(ramp)-1) for o in (order or list(range(len(ramp))))]
+    return _bevel0(img,mask,ramp,order=order)
 REPO='/workspace/Veilforge-Attacks'
 B4=np.array([[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]])/16.0
 def bayer(h,w,ox=0,oy=0):

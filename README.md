@@ -220,10 +220,14 @@ Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 `art/character-designs/mov
 | [abilities/frozen-rain-drops](abilities/frozen-rain-drops/) | Gate in the Rain: Frozen Rain | jin | water | 8 | 10 | loop | 416x264 | center | hits  loop 0 pulse 0 | ![](abilities/frozen-rain-drops/preview.gif) |
 | [projectiles/fire-orb-projectile](projectiles/fire-orb-projectile/) | Burn the Last Page: Page-Fire Orb | kagari | fire | 6 | 16 | loop | 224x120 | center | hits  loop 0 pulse 0,3 | ![](projectiles/fire-orb-projectile/preview.gif) |
 | [projectiles/splitting-thorn-arrow](projectiles/splitting-thorn-arrow/) | Thorn Volley | iori | nature | 10 | 20 | one-shot | 624x240 | left | hits 7 | ![](projectiles/splitting-thorn-arrow/preview.gif) |
+| [magic/constellation-lines](magic/constellation-lines/) | Constellation Draw | reika | water | 12 | 14 | one-shot | 416x288 | center | hits 9 | ![](magic/constellation-lines/preview.gif) |
+| [magic/starfall](magic/starfall/) | Heavenfall Chart: Starfall | reika | water | 12 | 16 | one-shot | 544x416 | ground | hits 4,6,8 | ![](magic/starfall/preview.gif) |
+| [slashes/aurora-claw-trail](slashes/aurora-claw-trail/) | Aurora Fang | ginka | lightning | 10 | 20 | one-shot | 352x320 | center | hits 1,4,7 | ![](slashes/aurora-claw-trail/preview.gif) |
+| [abilities/water-dome](abilities/water-dome/) | Stillwater Coil | shizuku | water | 12 | 14 | one-shot | 336x320 | ground | hits 9 | ![](abilities/water-dome/preview.gif) |
 
 Covered by the weapons library (palette tint, so these aren't duplicated):
-- `shield-bash-flash` (hinata): use [weapons/tower-shield-bash](weapons/tower-shield-bash/), tint the whitesteel ramp to light/gold (sun-gold), e.g. light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0.
-- `water-whip-trail` (shizuku): use [weapons/whip-sword-lash](weapons/whip-sword-lash/), tint the whitesteel ramp to water #0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff.
+- `shield-bash-flash` (hinata): use [weapons/tower-shield-bash](weapons/tower-shield-bash/), tint the whitesteel ramp to sun-gold (light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0); the kit worker's signature/hinata-ori/hinata-ori-basic-attack is that tinted version.
+- `water-whip-trail` (shizuku): use [weapons/whip-sword-lash](weapons/whip-sword-lash/), tint the whitesteel ramp to water (#0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff); the kit worker's signature/shizuku-rei/shizuku-rei-basic-attack is that tinted version.
 <!-- MOVES-INDEX:END -->
 
 <!-- OTHERCAST-INDEX:START -->

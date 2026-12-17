@@ -1,0 +1,61 @@
+{
+  "id": "starfall",
+  "skill_name": "Heavenfall Chart: Starfall",
+  "chant": "The chart is drawn. Fall, heaven, on every name.",
+  "category": "magic",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "sapphire",
+    "pearl"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 544,
+    "h": 416
+  },
+  "cell_1x": {
+    "w": 272,
+    "h": 208
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 750,
+  "loop": false,
+  "anchor": {
+    "x": 272,
+    "y": 388,
+    "type": "ground",
+    "attach": "ground line under the middle of the enemy line (the three stars land at -62/+18/+88 art px from the anchor)"
+  },
+  "sync": {
+    "anticipation": 1,
+    "peak": 8,
+    "end": 11,
+    "hits": [
+      4,
+      6,
+      8
+    ]
+  },
+  "sfx_hint": "A rising whistle from f1, three crystal meteor booms on f4, f6 and f8 (the last the biggest), glittering debris after.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Ruri Caelestis (game id reika): Heavenfall Chart ult release, starfall sweep across all enemies",
+    "meteor / astral AoE ults"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Three sapphire stars streak down at 62 degrees with pearl cores and long tails, sweeping left to right: they land on f4, f6 and f8 with ray bursts, ground rings and star-shard debris. Background shooting stars fill the sky. Use it with constellation-lines as the chart charge. Replaces the \"lightning-strike recoloured sapphire\" stopgap.",
+  "character_id": "reika",
+  "moves_ref": "MOVES.md ruri-caelestis (gap) starfall",
+  "game_element": "water"
+}

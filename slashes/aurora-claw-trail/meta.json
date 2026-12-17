@@ -1,0 +1,62 @@
+{
+  "id": "aurora-claw-trail",
+  "skill_name": "Aurora Fang",
+  "chant": "Run with me, northern lights.",
+  "category": "slashes",
+  "layer": "front",
+  "element": "lightning",
+  "palette": [
+    "teal",
+    "wind",
+    "aurora_v"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 352,
+    "h": 320
+  },
+  "cell_1x": {
+    "w": 176,
+    "h": 160
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 176,
+    "y": 160,
+    "type": "center",
+    "attach": "target hit point"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 7,
+    "end": 9,
+    "hits": [
+      1,
+      4,
+      7
+    ]
+  },
+  "sfx_hint": "Three claw rips on f1, f4 and f7 (left, right, rising), each with a shimmering airy chime tail; f7 is the heaviest.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Saeka de Colmillo (game id ginka): triple swipe basic, Aurora Fang skill (crossing aurora trails), Northern Howl combo",
+    "claw / gauntlet brawlers"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Three claw combos (left, right, then a rising swipe), each three parallel crescents banded teal / green / violet like an aurora, with a hit star and colour glitter. Raf's approved tweak from MOVES.md. weapons/claw-rake is the neutral base; this is the aurora character version.",
+  "character_id": "ginka",
+  "moves_ref": "MOVES.md saeka-de-colmillo (gap) aurora claw trail",
+  "game_element": "storm"
+}

@@ -44,3 +44,14 @@ Timing rule: a sound or damage number for a hit should fire at `sync.hits[i] * 1
 | game_hooks | string[] | Where it fits in the current game flow / engine state (e.g. "engine atkBuff > 0") |
 
 Extra preview files: `preview-stage.gif` (stage ambients tiled over a replica of the battle backdrop from battle.tsx) and `emitter-preview.gif` (particles spawned by a simple emitter). `fits` lists generic biome/use types first; named stages are examples only, because the story content is a placeholder.
+
+## MOVES.md gap additions (2026-12-17, Forge FX)
+
+| Field | Type | Meaning |
+|---|---|---|
+| character_id | string | The owner's id in the live game, \`veilforge-game/src/core/data.js\` (e.g. \`mikan\` for Tamao Zarpa, \`reika\` for Ruri Caelestis). Matches ART-REQUESTS.md's ask for character_id |
+| game_element | string | The owner's element in the live game (fire, water, grass, storm, void). \`element\` stays in this schema's vocabulary (storm -> lightning, grass -> nature) |
+| moves_ref | string | The MOVES.md entry and "(gap)" line this effect fills |
+| sync.hold | [first,last] | Optional: a frame range that loops seamlessly for a held state (water-dome f4-7 while the guard lasts) |
+| sync.release / sync.split | int | Optional projectile beats (bow release, the arrow splitting) |
+
