@@ -52,12 +52,17 @@
   "notes": "Frames 0-1 are silence rings shrinking inward (sound designer: drain the room before the cut). Game skill name, invented chant. Rev 2: frame 00 brightened (it was nearly invisible).",
   "character": "Kuroha (id sable)",
   "character_id": "sable",
-  "rarity": "SSR",
-  "rarity_source": "src/game/data.ts line 306 rarity \"eclipse\"; AGENTS.md line 358 labels Eclipse as SSR; design README line 104 says she is not UR/LR",
+  "rarity": "SSR+",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
   "name_source": "game",
   "element_source": "game (src/game/data.ts: void)",
   "revision": 2,
   "changelog": [
     "rev 2 (2026-12-17, Forge FX polish pass): Frame 00 silence rings brightened two ramp steps and given a small centre glint and frame 01 one step brighter so the anticipation reads on dark backgrounds. Frames, fps and sync unchanged."
-  ]
+  ],
+  "rarity_legacy": "SSR (upgraded to SSR+ by Kasting)",
+  "element_game": "void",
+  "kit_role": "skill",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept as her skill (it is her game skill): the pale violet hooked cut still matches the revamp hook-sword and plum/black palette. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }

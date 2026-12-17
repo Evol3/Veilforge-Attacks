@@ -1,0 +1,101 @@
+{
+  "id": "kuroha-basic-attack",
+  "skill_name": "Kuroha basic attack",
+  "chant": null,
+  "category": "signature",
+  "element": "void",
+  "palette": "per-character ramps in signature/_pipeline/fxdraw.py",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 420,
+    "h": 240
+  },
+  "cell_1x": {
+    "w": 210,
+    "h": 120
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 168,
+    "y": 220,
+    "type": "sprite-overlay",
+    "attach": "Overlay on the fighter, drawn in FRONT of the body. Place the FX cell so its anchor sits on the body cell point (148,196) (feet line, horizontal centre of the 298x201 cast-revamp cell); equivalently the body cell top-left goes at FX pixel (20,24)."
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3
+    ]
+  },
+  "sfx_hint": "Sound drains (f0-f1), thin hooked slice with almost no reverb (f3), feather rustle.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kuroha basic attack (hook-sword reap: crescent with a curled hook tip, silence rings shrinking in first, black feathers)"
+  ],
+  "source": "Procedural, drawn in code on the art-pixel grid against the real attack frames (signature/_pipeline/kits_basic.py, fxdraw.py)",
+  "notes": "Weapon shape: hook-sword reap: crescent with a curled hook tip, silence rings shrinking in first, black feathers. Checked by compositing over the real attack row (preview-on-sprite.gif). Drawn in code, so it is crisp but flatter than the generated sheets. The sprite already has some baked glow on its attack frames; this overlay is shaped to sit with it, not replace it.",
+  "character": "Kuroha (id sable)",
+  "character_id": "sable",
+  "rarity": "SSR+",
+  "rarity_legacy": "SSR (upgraded to SSR+ by Kasting)",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "void",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (void)",
+  "design_ref": "art/character-designs/cast-revamp/sable/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "basic-attack",
+  "name_source": "generic (basic attack, no skill name)",
+  "layer": "front",
+  "sync_to_sheet": {
+    "sheet": "art/character-designs/cast-revamp/sable/sheet.png",
+    "repo": "Evol3/Veilforgev2@16b78a9",
+    "row": 3,
+    "row_index_0based": 2,
+    "cell": {
+      "w": 298,
+      "h": 201
+    },
+    "body_frames": [
+      "wind-up",
+      "strike",
+      "impact",
+      "recover"
+    ],
+    "frame_map": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 3,
+      "6": 3,
+      "7": 3
+    },
+    "cell_offset": {
+      "x": 20,
+      "y": 24,
+      "note": "FX pixel where the body cell top-left goes"
+    },
+    "body_hold_ms": {
+      "0": 125,
+      "1": 62,
+      "2": 125,
+      "3": 188
+    },
+    "note": "Play the FX at 16 fps and show body frame frame_map[fx_frame] each tick, so the body attack row runs 0,0,1,2,2,3,3,3 (500 ms). FX peak f3 lands on body frame 2 (impact); the strike smear f2 is on body frame 1 (strike)."
+  }
+}
