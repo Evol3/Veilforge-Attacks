@@ -248,10 +248,13 @@ def mizuki(fr,P,rng):
             if i==2: line(F,base[0],base[1]+8,base[0]+40,base[1]+1,2,0.3,'water',0.4,0.9,keep=0.8)
         if i==5: ring(F,196,47,8,13,1.2,'water',0.6,keep=0.6)
     P.burst(194,47,14,3,speed=(1,3),ang=(-80,80),life=(3,4),g=0.2,ramp='water',kind='drop')
+    P.burst(194,50,6,5,speed=(0.3,0.9),life=(3,3),ramp='water',kind='spark',size=(1,1))
     P.burst(194,47,8,3,speed=(1,2.5),life=(2,4),ramp='coral',kind='dot',size=(1,2))
 def shiden(fr,P,rng):
     m1=(137,69); m2=(148,62)
     for i,F in enumerate(fr):
+        if i==0: sparkle(F,150,92,'volt',2,0.9); sparkle(F,120,80,'volt',1,0.7)
+        if i==1: sparkle(F,m1[0]-6,m1[1]+4,'volt',2); bolt(F,m1[0]-14,m1[1]+6,m1[0]-4,m1[1]+2,'volt',rng,3,2,1.1,outline=False)
         if i==2: star(F,*m1,6,6,2,'volt')
         if i==3:
             star(F,*m2,8,13,3,'volt',squash=0.7); line(F,m2[0],m2[1],204,m2[1]-2,4,2,'volt',0.8,1.0)

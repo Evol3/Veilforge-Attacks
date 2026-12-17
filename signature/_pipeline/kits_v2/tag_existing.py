@@ -25,4 +25,6 @@ for s in sys.argv[1:]:
         c=common(slug); m['rarity']=c['rarity']; m['rarity_legacy']=c['rarity_legacy']; m['rarity_source']=c['rarity_source']; m['character']=c['character']
         m['element_game']=c['element_game']; m['kit_role']=role; m['kit_v2_review']='2026-12-17 (Forge FX): '+note+' Art, frames, fps and sync unchanged.'
         m.setdefault('layer','front')
+        H={'third-tide':'Three quick water slashes (f1,f2,f3), big tide crash (f4), spray tail.','ash-line':'Rifle crack (f0), sizzling tracer (f1-f2), impact pop at the target end (f3), smoke hiss.','ribbon-theft':'Ribbon swish (f1-f2), cinch snap + bell (f3), soft heal shimmer as orbs fly back (f4).','rain-cut':'Rain hiss throughout, two quick draws (f1, f2), bright clash flare (f3).','planet-bead':'Bead hum, warm gong on the mandala (f3), rising heal chime with the light column (f4).'}
+        if not m.get('sfx_hint') and fid in H: m['sfx_hint']=H[fid]
         json.dump(m,open(p,'w'),indent=2,ensure_ascii=False); print('tagged',slug,fid,role)

@@ -44,7 +44,7 @@
       3
     ]
   },
-  "sfx_hint": "",
+  "sfx_hint": "Three quick water slashes (f1,f2,f3), big tide crash (f4), spray tail.",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
@@ -57,7 +57,12 @@
   "character": "Mizuki (id mira)",
   "character_id": "mira",
   "rarity": "SSR",
-  "rarity_source": "Raf confirmed 2026-12-16",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier); SSR confirmed by Raf 2026-12-16",
   "name_source": "game",
-  "element_source": "game (src/game/data.ts: tide)"
+  "element_source": "game (src/game/data.ts: tide)",
+  "rarity_legacy": "SSR",
+  "element_game": "tide",
+  "kit_role": "ultimate",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept: azure water cuts still match the revamp (bright blue ponytail, rapier). Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }

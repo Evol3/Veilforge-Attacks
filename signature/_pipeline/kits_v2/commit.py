@@ -10,12 +10,19 @@ def stage_text_append(path, addition, anchor=None):
     head=g('show','HEAD:'+path,check=False) if g('cat-file','-e','HEAD:'+path,check=False)=='' else ''
     try: head=g('show','HEAD:'+path)
     except SystemExit: head=''
-    new=insert(head,addition,anchor)
+    new=dedupe(insert(head,addition,anchor))
     sha=g('hash-object','-w','--stdin',inp=new).strip()
     g('update-index','--add','--cacheinfo','100644,%s,%s'%(sha,path))
     # also apply to working tree
     wt=open(R+'/'+path).read() if os.path.exists(R+'/'+path) else ''
-    if addition.strip() not in wt: open(R+'/'+path,'w').write(insert(wt,addition,anchor))
+    if addition.strip() not in wt: wt=insert(wt,addition,anchor)
+    open(R+'/'+path,'w').write(dedupe(wt))
+def dedupe(t):
+    seen=set(); out=[]
+    for l in t.split('\n'):
+        if l.startswith('- **') and l in seen: continue
+        seen.add(l); out.append(l)
+    return '\n'.join(out)
 def insert(text,addition,anchor):
     if anchor and anchor in text:
         i=text.index(anchor)+len(anchor); return text[:i]+addition+text[i:]
@@ -39,4 +46,4 @@ if __name__=='__main__':
         if p.returncode==0: break
         print(g('pull','--rebase','--autostash'))
     else: raise SystemExit('push failed '+p.stderr)
-    print(g('log','--oneline','-1'))
+    print('COMMITTED '+g('log','-1','--format=%h').strip())

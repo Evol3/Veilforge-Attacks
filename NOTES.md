@@ -73,3 +73,4 @@ This batch adds `impacts/anchor-splash`, `abilities/ink-tentacle`, `slashes/ink-
 - Honest notes: `ink-tentacle` f3 is a detached smear crescent (motion read rather than anatomy), and f8-9 are sparse ink flecks. `ink-line-trail` is only 5 art px thick, so it reads at 1x but stays slim.
 
 Signed, Forge FX
+- **Mizuki (SSR)**: new `mizuki-basic-attack` (rapier thrusts) and new skill `coral-waltz` (Coral Waltz, game name). `third-tide` is kept as her ultimate; only its meta changed (kit_role, plus the sfx_hint that was empty). Signed, Forge FX
