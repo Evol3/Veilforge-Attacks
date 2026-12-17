@@ -55,7 +55,12 @@
   "character": "Mio Aoba",
   "character_id": "mio-aoba",
   "rarity": "SSR",
-  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2); also art/character-designs/README.md table",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
   "name_source": "invented",
-  "element_source": "visual only (no element assigned in the game yet); teal glowing greatsword, mint hair"
+  "element_source": "visual only (no element assigned in the game yet); teal glowing greatsword, mint hair",
+  "rarity_legacy": "SSR",
+  "element_game": "bloom",
+  "kit_role": "ultimate",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept: teal wave matches the revamp teal leaf greatsword. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }
