@@ -87,3 +87,4 @@ Signed, Forge FX
 - **Garan (SSR)**: new `garan-basic-attack` (bead orbit and fist slam) and new ultimate `orbit-of-worlds` (invented). `planet-bead` is kept as his skill. Signed, Forge FX
 - **Emiri Hisui (SSR, bloom)**: new `emiri-hisui-basic-attack` (crystal greatsword cleave) and new skill `jade-spire-break` (invented). `jade-tempest-cleave` is kept as her ultimate. Signed, Forge FX
 - **Mao Enka (SSR, void)**: new `mao-enka-basic-attack` (chainsaw rip) and new skill `redline-rip` (invented). `enka-ranbu` is kept as her ultimate (still magenta). Signed, Forge FX
+- **Hotaru Ame (SSR, flame)**: new `hotaru-ame-basic-attack` (amber lunge) and new skill `hotarubi-lunge` (invented). `firefly-rain` is kept as her ultimate. Signed, Forge FX

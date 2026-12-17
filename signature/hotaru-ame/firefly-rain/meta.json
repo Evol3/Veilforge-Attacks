@@ -54,11 +54,16 @@
   "character": "Hotaru Ame",
   "character_id": "hotaru-ame",
   "rarity": "SSR",
-  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2); also art/character-designs/README.md table",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
   "name_source": "invented",
   "element_source": "visual only (no element assigned in the game yet); amber glowing sword",
   "revision": 2,
   "changelog": [
     "rev 2 (2026-12-17, Forge FX polish pass): Last frame (06) gets a sparse trail of dimmed fireflies drifting down from frame 05 so the fade-out no longer pops. Frames, fps and sync unchanged."
-  ]
+  ],
+  "rarity_legacy": "SSR",
+  "element_game": "flame",
+  "kit_role": "ultimate",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept: amber crescent and fireflies match the revamp amber greatsword and gold flame tips. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }

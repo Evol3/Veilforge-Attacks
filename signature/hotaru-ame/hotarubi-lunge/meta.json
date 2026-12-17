@@ -1,0 +1,63 @@
+{
+  "id": "hotarubi-lunge",
+  "skill_name": "Hotarubi Lunge",
+  "chant": "Fireflies, show me the way through.",
+  "category": "signature",
+  "element": "fire",
+  "palette": [
+    "amber"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 160,
+    "h": 128
+  },
+  "cell_1x": {
+    "w": 80,
+    "h": 64
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 74,
+    "y": 72,
+    "type": "center",
+    "attach": "front of the caster, pointing at the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3
+    ]
+  },
+  "sfx_hint": "Soft firefly twinkles, fire whoosh lunge (f2), bright pierce pop (f3).",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Invented name and chant (the game has no name for this yet). Chant invented.",
+  "character": "Hotaru Ame",
+  "character_id": "hotaru-ame",
+  "rarity": "SSR",
+  "rarity_legacy": "SSR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "flame",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (flame)",
+  "design_ref": "art/character-designs/cast-revamp/hotaru-ame/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "skill",
+  "name_source": "invented (hotarubi = firefly light)",
+  "layer": "front"
+}
