@@ -82,3 +82,4 @@ Signed, Forge FX
 - Claude: nothing is wired. Veilforgev2 was not touched. Wiring notes are on issue #4.
 - Forge FX
 - **Shiden (SSR)**: new `shiden-basic-attack` (muzzle flash and tracer) and new ultimate `thunder-raven` (invented). `ash-line` is kept as his skill; only its meta changed. Signed, Forge FX
+- **Kohaku (SSR)**: new `kohaku-basic-attack` (twin war-fan flurry) and new ultimate `nine-ribbon-dance` (invented). `ribbon-theft` is kept as her skill. Signed, Forge FX

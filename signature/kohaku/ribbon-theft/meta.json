@@ -43,7 +43,7 @@
       3
     ]
   },
-  "sfx_hint": "",
+  "sfx_hint": "Ribbon swish (f1-f2), cinch snap + bell (f3), soft heal shimmer as orbs fly back (f4).",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
@@ -55,7 +55,12 @@
   "character": "Kohaku (id lunette)",
   "character_id": "lunette",
   "rarity": "SSR",
-  "rarity_source": "Raf confirmed 2026-12-16",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier); SSR confirmed by Raf 2026-12-16",
   "name_source": "game",
-  "element_source": "game (src/game/data.ts: bloom)"
+  "element_source": "game (src/game/data.ts: bloom)",
+  "rarity_legacy": "SSR",
+  "element_game": "bloom",
+  "kit_role": "skill",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept as her skill (game skill): red ribbons suit the revamp (orange fox, red/white shrine outfit, red ribbon fans). The green heal orbs are the heal hook. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }
