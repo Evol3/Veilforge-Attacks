@@ -44,7 +44,7 @@
       2
     ]
   },
-  "sfx_hint": "",
+  "sfx_hint": "Rain hiss throughout, two quick draws (f1, f2), bright clash flare (f3).",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
@@ -53,10 +53,15 @@
   ],
   "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
   "notes": "Game skill name, invented chant. Two draws = hits on frames 1 and 2, flare on 3. Rain streaks are present in every frame on purpose (his rain never stops); frame 7 is rain only.",
-  "character": "Jin Kurogane",
+  "character": "Jin Kurogane (id jin) (Kasting proposes the rename Jin Amaya, pending Raf; folder/id unchanged)",
   "character_id": "jin",
   "rarity": "SSR",
-  "rarity_source": "Raf confirmed 2026-12-16",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier); SSR confirmed by Raf 2026-12-16",
   "name_source": "game",
-  "element_source": "game (src/game/data.ts: flame)"
+  "element_source": "game (src/game/data.ts: flame)",
+  "rarity_legacy": "SSR",
+  "element_game": "flame",
+  "kit_role": "skill",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept as his skill (game skill): the X cut in rain suits the revamp twin katanas and straw kasa in the rain. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }
