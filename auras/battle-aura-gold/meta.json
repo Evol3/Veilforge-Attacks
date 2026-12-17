@@ -46,7 +46,11 @@
     "any chibi (sized for ~185px-tall characters)",
     "ultimate-ready / overdrive / limit-break state"
   ],
-  "source": "Procedural (fx-work/aura.py): flame-shaped envelope with time-periodic wobble + 16 flame tongues and sparks on 8-frame periodic life cycles, so frame 7 -> 0 wraps exactly; gold ramp",
-  "notes": "Seamless 8-frame loop; faint inner fill pulses brightest on frame 4. Centre is left clear so the character stays readable.",
-  "loop_start": 0
+  "source": "Procedural, hand-tuned (fx-work/polish/aura2.py, copy in study/pipeline/polish/)",
+  "notes": "Sovereign Flame Aura rev 2. Seamless 8-frame loop at 10 fps, draw BEHIND the character with the anchor on the feet. Breathes out on frame 4 (sync.pulse). The interior is hollow so the character stays readable; the white-hot tip and inner edge carry the glow. Procedural so the loop is exact.",
+  "loop_start": 0,
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Repainted as a hand-tuned procedural loop: layered flame envelope with tongues that rise exactly one noise period per loop, five-step gold bevel (dark outline -> white inner edge), solid white-hot tip, ragged hollow interior with rising streaks, a clean pulsing ground ellipse and 18 rising sparks with lifetimes inside the loop. Seamless (frame 8 == frame 0 verified). Same cell, frames, fps, anchor and sync (pulse on frame 4)."
+  ]
 }

@@ -47,5 +47,9 @@
     "Ash Acolyte"
   ],
   "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
-  "notes": "Frame 00 (dark skull rune) is low-contrast on dark backgrounds; fine on light. Candidate for a brighter regen."
+  "notes": "Frame 00 (dark skull rune) is low-contrast on dark backgrounds; fine on light. Candidate for a brighter regen. Rev 2: frame 00 now has a bright rim and converging sparkles so it reads on dark backgrounds.",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Frame 00 brightened two ramp steps with a light-violet rim on the skull/ring, 8 converging sparkles and inward dashes as anticipation; frame 01 brightened one step with a rim. Frames, fps and sync unchanged."
+  ]
 }

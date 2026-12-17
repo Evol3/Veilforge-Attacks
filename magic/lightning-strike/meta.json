@@ -17,11 +17,11 @@
   "frames": 8,
   "cell": {
     "w": 136,
-    "h": 164
+    "h": 220
   },
   "cell_1x": {
     "w": 68,
-    "h": 82
+    "h": 110
   },
   "pixel_scale": 2,
   "fps": 16,
@@ -29,7 +29,7 @@
   "loop": false,
   "anchor": {
     "x": 62,
-    "y": 156,
+    "y": 212,
     "type": "ground",
     "attach": "ground under the target; bolt comes from above"
   },
@@ -52,5 +52,9 @@
     "Seraphine"
   ],
   "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
-  "notes": "Bolt top is flat-cut at the top of the cell (generator touched its slot top); place the cell so the top sits off-screen or under a cloud. Frames 02 and 03 are similar (intentional sustain flicker)."
+  "notes": "Bolt top is flat-cut at the top of the cell (generator touched its slot top); place the cell so the top sits off-screen or under a cloud. Frames 02 and 03 are similar (intentional sustain flicker). Rev 2: the top now tapers and fades inside a taller cell (no flat cut).",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): The bolt top now continues 28 art px higher and tapers to a 1 px dark thread that breaks up and fades before the cell top (cell 68x82 -> 68x110 art, anchor y +56). Frames, fps and sync unchanged."
+  ]
 }

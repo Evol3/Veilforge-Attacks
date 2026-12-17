@@ -17,11 +17,11 @@
   "frames": 8,
   "cell": {
     "w": 148,
-    "h": 188
+    "h": 248
   },
   "cell_1x": {
     "w": 74,
-    "h": 94
+    "h": 124
   },
   "pixel_scale": 2,
   "fps": 12,
@@ -29,7 +29,7 @@
   "loop": false,
   "anchor": {
     "x": 64,
-    "y": 162,
+    "y": 222,
     "type": "ground",
     "attach": "ground under the target"
   },
@@ -51,5 +51,9 @@
     "Himari Rosa"
   ],
   "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py)",
-  "notes": "Pillar top is flat-cut at the cell top on frames 02-03 (reads as light from the sky); weak if the cell top is visible on screen."
+  "notes": "Pillar top is flat-cut at the cell top on frames 02-03 (reads as light from the sky); weak if the cell top is visible on screen. Rev 2: the top now tapers and fades inside a taller cell (no flat cut).",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): The pillar now extends 30 art px higher, narrows and steps down the light ramp into a dithered fade before the cell top (cell 74x94 -> 74x124 art, anchor y +60). Frames, fps and sync unchanged."
+  ]
 }

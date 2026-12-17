@@ -17,7 +17,6 @@ This repo holds attack visuals and, since batch 3, world/UI FX (particles, stage
 - `gacha/` summon circle, rarity reveal bursts, card shine
 - `status/` battle status overlays, heal, level-up, star-up
 - `signature/` character-specific signature skills and ultimates for SSR, UR and LR characters
-- `signature/` character-specific signature skills and ultimates for SSR, UR and LR characters
 - `study/` research notes on how professional pixel VFX are made
 
 Each effect gets its own folder with `sheet.png` (transparent, fixed cell grid), `frames/`, a `preview.gif` and a `meta.json` (cell size, frame count, fps, loop or one-shot, anchor point, element, which characters it fits).
@@ -39,9 +38,9 @@ All sheets: one row, left to right, transparent, `pixel_scale` 2 (one FX pixel =
 | [slashes/heavy-crescent-slash](slashes/heavy-crescent-slash/) | Crescent Rend | neutral | 8 | 16 | one-shot | 184x168 | center | ![](slashes/heavy-crescent-slash/preview.gif) |
 | [slashes/sword-slash-arc](slashes/sword-slash-arc/) | Moonedge Cut | neutral | 8 | 20 | one-shot | 156x136 | center | ![](slashes/sword-slash-arc/preview.gif) |
 | [magic/fire-burst](magic/fire-burst/) | Crimson Nova | fire | 8 | 14 | one-shot | 144x172 | center | ![](magic/fire-burst/preview.gif) |
-| [magic/holy-pillar](magic/holy-pillar/) | Seraph Judgement | light | 8 | 12 | one-shot | 148x188 | ground | ![](magic/holy-pillar/preview.gif) |
+| [magic/holy-pillar](magic/holy-pillar/) | Seraph Judgement | light | 8 | 12 | one-shot | 148x248 | ground | ![](magic/holy-pillar/preview.gif) |
 | [magic/ice-shard-burst](magic/ice-shard-burst/) | Glacial Spire | ice | 8 | 12 | one-shot | 160x140 | ground | ![](magic/ice-shard-burst/preview.gif) |
-| [magic/lightning-strike](magic/lightning-strike/) | Heaven Splitter | lightning | 8 | 16 | one-shot | 136x164 | ground | ![](magic/lightning-strike/preview.gif) |
+| [magic/lightning-strike](magic/lightning-strike/) | Heaven Splitter | lightning | 8 | 16 | one-shot | 136x220 | ground | ![](magic/lightning-strike/preview.gif) |
 | [magic/nature-thorn-bloom](magic/nature-thorn-bloom/) | Thornbloom Waltz | nature | 8 | 12 | one-shot | 172x144 | ground | ![](magic/nature-thorn-bloom/preview.gif) |
 | [magic/void-rift](magic/void-rift/) | Abyssal Maw | void | 8 | 12 | one-shot | 168x160 | center | ![](magic/void-rift/preview.gif) |
 | [beams/radiant-beam](beams/radiant-beam/) | Solaris Ray | light | 8 | 14 | one-shot | 344x80 | left | ![](beams/radiant-beam/preview.gif) |
