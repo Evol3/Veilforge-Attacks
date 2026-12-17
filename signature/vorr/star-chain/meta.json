@@ -54,9 +54,14 @@
   "notes": "Game skill name, invented chant. v2 (2026-12-16): the chain on frames 00-02 now tapers and fades out (ordered dither + darker ramp step) inside the cell instead of being cut flat at the cell top.",
   "character": "Vorr",
   "character_id": "vorr",
-  "rarity": "UR",
-  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 102; CLAUDE.md line 11",
+  "rarity": "SSR+",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
   "name_source": "game",
   "element_source": "game (src/game/data.ts: storm)",
-  "version": 2
+  "version": 2,
+  "rarity_legacy": "UR",
+  "element_game": "storm",
+  "kit_role": "ultimate",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept: blue lightning and iron chain still match the revamp (blue-grey oni, chain flail crackling with lightning). Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }
