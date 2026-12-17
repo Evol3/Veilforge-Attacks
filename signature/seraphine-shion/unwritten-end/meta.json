@@ -1,13 +1,12 @@
 {
   "id": "unwritten-end",
   "skill_name": "Unwritten End",
-  "chant": "This ending is struck from the record.",
+  "chant": "This ending was never written. I strike it out.",
   "category": "signature",
   "element": "nature",
   "palette": [
-    "ink",
-    "mint",
-    "petal"
+    "champ",
+    "sage"
   ],
   "sheet": "sheet.png",
   "sheet_1x": "sheet@1x.png",
@@ -18,22 +17,22 @@
   },
   "frames": 8,
   "cell": {
-    "w": 188,
-    "h": 180
+    "w": 152,
+    "h": 172
   },
   "cell_1x": {
-    "w": 94,
-    "h": 90
+    "w": 76,
+    "h": 86
   },
   "pixel_scale": 2,
   "fps": 12,
   "duration_ms": 667,
   "loop": false,
   "anchor": {
-    "x": 84,
-    "y": 90,
+    "x": 72,
+    "y": 88,
     "type": "center",
-    "attach": "target centre"
+    "attach": "centred on the target"
   },
   "sync": {
     "anticipation": 0,
@@ -43,20 +42,27 @@
       3
     ]
   },
-  "sfx_hint": "Ink drip, quill scratch across paper (f1-f2), sharp pen-slash + bell chime on the cross-out (f3), soft paper/petal flutter tail.",
+  "sfx_hint": "Quill scratch drawing a circle, heavy gold slash and bell strike as it is crossed out (f3), pages bursting, soft flutter.",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
-  "fits": [
-    "Seraphine Shion ult \"Unwritten End\" (src/game/kits.ts line 107)",
-    "also fits her skill \"Margin Note\""
-  ],
-  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Ink sigil is crossed out on frame 3 (the hit), then shatters into petals. Game skill name, invented chant.",
-  "character": "Seraphine Shion",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Game skill name. Chant invented.",
+  "character": "Seraphine Shion (id seraphine)",
   "character_id": "seraphine",
-  "rarity": "UR",
-  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 101; CLAUDE.md line 11",
-  "name_source": "game",
-  "element_source": "game (src/game/data.ts: bloom)"
+  "rarity": "SSR+",
+  "rarity_legacy": "UR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "bloom",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (bloom)",
+  "design_ref": "art/character-designs/cast-revamp/seraphine/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "ultimate",
+  "name_source": "game (ult, src/game/kits.ts)",
+  "layer": "front",
+  "revision": 2,
+  "changelog": [
+    "2026-12-17 rev 2 (kits v2): repainted for the cast revamp (pale champagne-gold hair, ivory/sage robes, golden quill staff): gold script sigil with sage ink, crossed out by a white-gold stroke on f3, then pages and petals. Was violet/pink ink. Frames, fps and sync unchanged."
+  ]
 }
