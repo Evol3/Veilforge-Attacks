@@ -171,3 +171,25 @@ Covered by the weapons library (palette tint, so these aren't duplicated):
 - \`shield-bash-flash\` (hinata): use [weapons/tower-shield-bash](weapons/tower-shield-bash/), tint the whitesteel ramp to light/gold (sun-gold), e.g. light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0.
 - \`water-whip-trail\` (shizuku): use [weapons/whip-sword-lash](weapons/whip-sword-lash/), tint the whitesteel ramp to water #0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff.
 <!-- MOVES-INDEX:END -->
+
+<!-- OTHERCAST-INDEX:START -->
+## Other cast (R / SR, plus Kaien SSR): basic attacks and skills
+
+The 18 revamped characters outside the SSR+/UR/LR signature kits. Each has a `basic-attack` (their weapon base from `weapons/`, recoloured and reshaped, synced to their sheet's attack row with `sync_to_sheet` and a `preview-on-sprite.gif`) and one named `skill`. Kaien is SSR in the casting tracker, so he also has an `ultimate`. Roster and sources: [signature/ROSTER.md](signature/ROSTER.md).
+
+| Path | Character | Rarity | Skill name | Kind | Element | Frames | FPS | Cell (px) | Preview |
+|---|---|---|---|---|---|---|---|---|---|
+| [signature/aoi-ren/academy-form](signature/aoi-ren/academy-form/) | Aoi Ren | R | Academy Form (game) | ultimate | fire | 8 | 14 | 208x192 | ![](signature/aoi-ren/academy-form/preview.gif) |
+| [signature/aoi-ren/aoi-ren-basic-attack](signature/aoi-ren/aoi-ren-basic-attack/) | Aoi Ren | R | Aoi Ren: basic attack (katana with a red academy tassel) () | basic-attack | fire | 8 | 16 | 168x144 | ![](signature/aoi-ren/aoi-ren-basic-attack/preview-on-sprite.gif) |
+| [signature/hinata-ori/autumn-stand](signature/hinata-ori/autumn-stand/) | Hinata Ori | R | Autumn Stand (game) | ultimate | nature | 8 | 14 | 224x208 | ![](signature/hinata-ori/autumn-stand/preview.gif) |
+| [signature/hinata-ori/hinata-ori-basic-attack](signature/hinata-ori/hinata-ori-basic-attack/) | Hinata Ori | R | Hinata Ori: basic attack (bronze tower shield (sunflower crest) + short sword) () | basic-attack | nature | 8 | 16 | 160x192 | ![](signature/hinata-ori/hinata-ori-basic-attack/preview-on-sprite.gif) |
+| [signature/kaien/chain-pin](signature/kaien/chain-pin/) | Kaien (cast folder dren) | SSR | Chain Pin (game) | skill | water | 10 | 16 | 288x208 | ![](signature/kaien/chain-pin/preview.gif) |
+| [signature/kaien/green-chain](signature/kaien/green-chain/) | Kaien (cast folder dren) | SSR | Green Chain (game) | ultimate | water | 12 | 12 | 416x280 | ![](signature/kaien/green-chain/preview.gif) |
+| [signature/kaien/kaien-basic-attack](signature/kaien/kaien-basic-attack/) | Kaien (cast folder dren) | SSR | Kaien: basic attack (huge chain-needle harpoon spear on a chain) () | basic-attack | water | 10 | 20 | 304x96 | ![](signature/kaien/kaien-basic-attack/preview-on-sprite.gif) |
+| [signature/sumire-hai/sumire-hai-basic-attack](signature/sumire-hai/sumire-hai-basic-attack/) | Sumire Hai | R | Sumire Hai: basic attack (scythe-sword with a curved blade) () | basic-attack | water | 8 | 16 | 224x192 | ![](signature/sumire-hai/sumire-hai-basic-attack/preview-on-sprite.gif) |
+| [signature/sumire-hai/wisteria-ash-rain](signature/sumire-hai/wisteria-ash-rain/) | Sumire Hai | R | Wisteria Ash Rain (invented) | ultimate | water | 8 | 12 | 224x224 | ![](signature/sumire-hai/wisteria-ash-rain/preview.gif) |
+| [signature/toma-arata/mapped-step](signature/toma-arata/mapped-step/) | Toma Arata | R | Mapped Step (game) | ultimate | lightning | 8 | 14 | 256x176 | ![](signature/toma-arata/mapped-step/preview.gif) |
+| [signature/toma-arata/toma-arata-basic-attack](signature/toma-arata/toma-arata-basic-attack/) | Toma Arata | R | Toma Arata: basic attack (compass knife + glowing map page) () | basic-attack | lightning | 8 | 16 | 192x160 | ![](signature/toma-arata/toma-arata-basic-attack/preview-on-sprite.gif) |
+| [signature/tsubame/hawk-dive](signature/tsubame/hawk-dive/) | Tsubame (cast folder pell) | R | Hawk Dive (game) | ultimate | lightning | 8 | 14 | 240x216 | ![](signature/tsubame/hawk-dive/preview.gif) |
+| [signature/tsubame/tsubame-basic-attack](signature/tsubame/tsubame-basic-attack/) | Tsubame (cast folder pell) | R | Tsubame: basic attack (two curved wing-shaped boomerang blades) () | basic-attack | lightning | 10 | 20 | 304x120 | ![](signature/tsubame/tsubame-basic-attack/preview-on-sprite.gif) |
+<!-- OTHERCAST-INDEX:END -->

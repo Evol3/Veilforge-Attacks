@@ -1,0 +1,67 @@
+{
+  "id": "wisteria-ash-rain",
+  "skill_name": "Wisteria Ash Rain",
+  "chant": "Ash to rain, rain to wisteria. Rest now.",
+  "category": "signature",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "#1e1a2a #4a4060 #8a78b0 #d0c4ec #f8f4ff",
+    "#2a2630 #4a4450 #7a7480 #a8a2ac #e0dce4",
+    "#1e3a2a #3a8a5a #7fe0a0 #d0ffe0 #ffffff"
+  ],
+  "character": "Sumire Hai",
+  "character_id": "sumire-hai",
+  "rarity": "R",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026); not in the live game (veilforge-game)",
+  "name_source": "invented",
+  "element_source": "casting tracker: tide (not in the live game); casting tracker says tide",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 224,
+    "h": 224
+  },
+  "cell_1x": {
+    "w": 112,
+    "h": 112
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 112,
+    "y": 200,
+    "type": "ground",
+    "attach": "ground under the ally group (heal field); for one ally, put it at their feet"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [],
+    "heal": [
+      3,
+      4
+    ]
+  },
+  "sfx_hint": "soft scythe swish f2, gentle rain + chime f3, heal sparkles",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Sumire Hai ultimate \"Wisteria Ash Rain\" (invented; not in the live game)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "Not in the live game (no unit for Sumire in veilforge-game). Violet petals and ash-silver rain fall into a ripple circle; white plus signs on f3-5 (heal).",
+  "kind": "ultimate",
+  "cast_folder": "sumire-hai",
+  "roster_group": "other-cast"
+}

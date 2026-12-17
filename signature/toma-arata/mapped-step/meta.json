@@ -1,0 +1,65 @@
+{
+  "id": "mapped-step",
+  "skill_name": "Mapped Step",
+  "chant": "North by the tear, two steps east. Found you!",
+  "category": "signature",
+  "layer": "front",
+  "element": "lightning",
+  "palette": [
+    "#0a1440 #1f3fa0 #3f7fe8 #a8d0ff #fffbe8",
+    "#3a2408 #8a5a14 #d8a030 #ffe090 #fffbe8",
+    "#2a3040 #5a6478 #c5cedb #f0f4fa #ffffff"
+  ],
+  "character": "Toma Arata",
+  "character_id": "toma",
+  "rarity": "R",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "name_source": "game",
+  "element_source": "live game data.js: storm; casting tracker says storm",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 256,
+    "h": 176
+  },
+  "cell_1x": {
+    "w": 128,
+    "h": 88
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 184,
+    "y": 96,
+    "type": "center",
+    "attach": "target centre; the ochre route line runs in from the left (from Toma)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3
+    ]
+  },
+  "sfx_hint": "pen scratch along the route f0-2, compass stamp + crack f3, paper flutter",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Toma Arata ultimate \"Mapped Step\" (live game: veilforge-game data.js ult name / kits.js, Evol3/Veilforgev2 @13fd501)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "The route is drawn to the target, a cobalt compass rose stamps on f3 with ochre pin and white crack lines (Break / Chill).",
+  "kind": "ultimate",
+  "cast_folder": "toma",
+  "roster_group": "other-cast"
+}

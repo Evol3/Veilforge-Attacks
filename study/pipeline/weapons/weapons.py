@@ -59,8 +59,8 @@ def dual_blade_flurry():
     smear(F[3],cx-4,cy,24,6,-2.3,0.6,prog=1,fade=0.6,rough=0.3); smear(F[3],cx-4,cy,24,5,2.3,-0.6,prog=0.5)
     smear(F[4],cx-4,cy,24,8,2.3,-0.6,prog=1); star(F[4],60,32,4,6,2,0.0,4)
     smear(F[5],cx-4,cy,24,6,2.3,-0.6,prog=1,fade=0.6,rough=0.3)
-    line(F[5],26,18,66,58,3); line(F[5],26,58,66,18,3)
-    line(F[6],24,16,68,60,4,2); line(F[6],24,60,68,16,4,2); star(F[6],46,38,8,13,4,0.2,4,jit=0.3,seed=2)
+    line(F[5],26,18,66,58,3,2); line(F[5],26,58,66,18,3,2)
+    line(F[6],24,16,68,60,2,4); line(F[6],24,60,68,16,2,4); line(F[6],25,17,67,59,3,2); line(F[6],25,59,67,17,3,2); line(F[6],26,18,66,58,4,1); line(F[6],26,58,66,18,4,1); star(F[6],46,38,8,13,4,0.2,4,jit=0.3,seed=2)
     line(F[7],28,20,64,56,2); line(F[7],28,56,64,20,2); sparks(F[7],46,38,10,10,20,4,4)
     sparks(F[8],46,38,8,18,26,5,3); motes(F[8],46,38,4,16,12,1,3)
     motes(F[9],46,38,4,22,16,2,2)
@@ -314,9 +314,9 @@ def longbow_shot():
     sparkle(F[0],8,y,2,3); line(F[0],6,y-10,6,y+10,2)
     ring(F[1],8,y,5,1,4,sq=1.6); sparkle(F[1],8,y,4,4)
     def arrow(cv,x,i=4,trail=24):
-        lens(cv,max(2,x-trail),x-5,y,1.0,imax=2)
-        line(cv,x-12,y,x,y,i-1); poly(cv,[(x-4,y-3),(x+3,y),(x-4,y+3)],i)
-        line(cv,x-12,y-2,x-9,y,3); line(cv,x-12,y+2,x-9,y,3)
+        lens(cv,max(2,x-trail-6),x-8,y,1.6,imax=2)
+        line(cv,x-18,y,x,y,i-1,2); line(cv,x-16,y,x-2,y,i); poly(cv,[(x-6,y-4),(x+4,y),(x-6,y+4)],i)
+        line(cv,x-18,y-3,x-13,y,3); line(cv,x-18,y+3,x-13,y,3); line(cv,x-20,y-3,x-15,y,2); line(cv,x-20,y+3,x-15,y,2)
     xs=[0,0,30,62,94,126,150]
     for i in range(2,7): arrow(F[i],xs[i],4,26 if i>2 else 18)
     ring(F[2],10,y,8,1,2,sq=1.6)

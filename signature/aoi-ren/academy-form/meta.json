@@ -1,0 +1,66 @@
+{
+  "id": "academy-form",
+  "skill_name": "Academy Form",
+  "chant": "First form, first breath. Watch closely, sensei!",
+  "category": "signature",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "#2a0a1a #8a1428 #d8283c #ff9a8a #fff4f0",
+    "#14143a #2a2a8a #4a5ae0 #a8b8ff #ffffff"
+  ],
+  "character": "Aoi Ren",
+  "character_id": "aoi",
+  "rarity": "R",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "name_source": "game",
+  "element_source": "live game data.js: fire; casting tracker says flame",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 208,
+    "h": 192
+  },
+  "cell_1x": {
+    "w": 104,
+    "h": 96
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 104,
+    "y": 100,
+    "type": "center",
+    "attach": "target centre (one enemy, R ultimate: one target)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      1,
+      2,
+      3
+    ]
+  },
+  "sfx_hint": "two quick katana cuts (f1, f2) then a bright crest clang on f3",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Aoi Ren ultimate \"Academy Form\" (live game: veilforge-game data.js ult name / kits.js, Evol3/Veilforgev2 @13fd501)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "Two cuts form an X and the academy five-point crest flashes on f3 (red steel, indigo crest). R tier: one target, compact cell.",
+  "kind": "ultimate",
+  "cast_folder": "aoi",
+  "roster_group": "other-cast"
+}

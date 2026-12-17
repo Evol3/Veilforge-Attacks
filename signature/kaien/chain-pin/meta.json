@@ -1,0 +1,68 @@
+{
+  "id": "chain-pin",
+  "skill_name": "Chain Pin",
+  "chant": "Stitch, and stay stitched.",
+  "category": "signature",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "#082a2a #146a5a #2fae90 #9cf0d0 #f0fff8",
+    "#0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff",
+    "#1a1240 #3b2f9a #7a6cf0 #ffe14a #fffbe0"
+  ],
+  "character": "Kaien (cast folder dren)",
+  "character_id": "dren",
+  "rarity": "SSR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "name_source": "game",
+  "element_source": "live game data.js: water; casting tracker says tide",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 288,
+    "h": 208
+  },
+  "cell_1x": {
+    "w": 144,
+    "h": 104
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 625,
+  "loop": false,
+  "anchor": {
+    "x": 184,
+    "y": 112,
+    "type": "center",
+    "attach": "target centre (one enemy); three needle passes cross the target, chains stay pinned"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 6,
+    "end": 9,
+    "hits": [
+      1,
+      3,
+      5,
+      6
+    ]
+  },
+  "sfx_hint": "three needle zips with chain rattle f1, f3, f5, heavy pin clank f6, stun tweets f7-8",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kaien named skill \"Chain Pin\" (live game: veilforge-game data.js ult name / kits.js, Evol3/Veilforgev2 @13fd501)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "Three harpoon-needle passes stitch through the target (f1, f3, f5), chains stay pinned, pin burst on f6 and stun sparkles f7-8 (Stun). SSR: the first of his two skills (the other is Split Current).",
+  "kind": "skill",
+  "cast_folder": "dren",
+  "roster_group": "other-cast"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "green-chain",
+  "skill_name": "Green Chain",
+  "chant": "The current splits, the chains converge. Nobody moves until I say!",
+  "category": "signature",
+  "layer": "front",
+  "element": "water",
+  "palette": [
+    "#082a2a #146a5a #2fae90 #9cf0d0 #f0fff8",
+    "#0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff",
+    "#2a3040 #5a6478 #c5cedb #f0f4fa #ffffff"
+  ],
+  "character": "Kaien (cast folder dren)",
+  "character_id": "dren",
+  "rarity": "SSR",
+  "rarity_source": "docs/casting/roster-tracker.md (17 Dec 2026) and live game veilforge-game/src/core/data.js (Evol3/Veilforgev2 @13fd501) agree",
+  "name_source": "game",
+  "element_source": "live game data.js: water; casting tracker says tide",
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 416,
+    "h": 280
+  },
+  "cell_1x": {
+    "w": 208,
+    "h": 140
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 1000,
+  "loop": false,
+  "anchor": {
+    "x": 208,
+    "y": 256,
+    "type": "ground",
+    "attach": "ground centre of the enemy line (SSR ultimate: full scene, all enemies; bursts 128 game px apart). Stun + Break"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 5,
+    "end": 11,
+    "hits": [
+      5,
+      6
+    ]
+  },
+  "sfx_hint": "tide splits with a roar f0-4, four chains whip in f3-5, massive converging CLANG f5, crack bursts f6-8, rushing water after",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Kaien ultimate \"Green Chain\" (live game: veilforge-game data.js ult name / kits.js, Evol3/Veilforgev2 @13fd501)"
+  ],
+  "source": "Procedural, layered character ramps (study/pipeline/weapons/skills.py). Forge FX 2026-12-17.",
+  "notes": "The tide splits in two walls, four chain harpoons converge from the corners onto the enemy line, a sea-green starburst on f5 (peak), crack lines (Break) and stun sparkles on each enemy, spray settles. Bigger and longer (12f, 1 s) than the SR ultimates, as an SSR.",
+  "kind": "ultimate",
+  "cast_folder": "dren",
+  "roster_group": "other-cast"
+}
