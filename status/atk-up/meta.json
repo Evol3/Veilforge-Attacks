@@ -53,5 +53,9 @@
     "Homura Ember Throne, war cries, pact attack bonuses"
   ],
   "source": "Procedural (fx-work/batch3/status.py)",
-  "notes": "Two columns of crimson chevrons rise at the body sides (never over the face) with ember specks and a dashed ground ring that crawls around. 4 chevrons on staggered phases so frame 7 -> 0 wraps."
+  "notes": "Two columns of crimson chevrons rise at the body sides (never over the face) with ember specks and a dashed ground ring that crawls around. 4 chevrons on staggered phases so frame 7 -> 0 wraps. Rev 2: the ground ring is now a clean ellipse.",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Ground ring redrawn as a clean 1 px pixel ellipse (no boxy dashes at 4x): dark back arc, crimson front arc and four bright dashes that crawl exactly a quarter turn per loop, so it stays seamless. Chevrons and embers unchanged. Frames, fps, sync, cell and anchor unchanged."
+  ]
 }

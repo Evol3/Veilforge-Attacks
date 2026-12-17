@@ -29,8 +29,8 @@
   "duration_ms": 500,
   "loop": false,
   "anchor": {
-    "x": 96.0,
-    "y": 96.0,
+    "x": 96,
+    "y": 96,
     "type": "center",
     "attach": "centre of the card being revealed"
   },
@@ -53,6 +53,10 @@
     "SR tier card reveal (live game: Nova, teal #3ec6c2)",
     "10-pull: plays once per SR card (RarityImpact, 320 ms per card)"
   ],
-  "source": "Procedural (fx-work/batch3/gacha.py)",
-  "notes": "Fast and compact (0.5 s) so a 10-pull is not slowed down: glint, 8 rays on frame 3, ring and 8 sparkles drifting out. Teal is the live game Nova colour."
+  "source": "Procedural, repainted (fx-work/polish/fix_gacha.py on top of batch3/gacha.py)",
+  "notes": "Fast and compact (0.5 s) so a 10-pull is not slowed down: glint, 8 rays on frame 3, ring and 8 sparkles drifting out. Teal is the live game Nova colour. Rev 2: richer but still the simplest tier (crisp 8-spike star, rays, shards).",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Repainted: converging speed lines and a growing glint from frame 00, a cross flare on 02, a crisp 8-spike nova star with 8 beveled rays, a ring and 6 shards on the peak (03), shards tumbling out on 04-05. Still 0.5 s and teal only so it stays the quickest, plainest tier. Frames, fps, sync, cell and anchor unchanged."
+  ]
 }

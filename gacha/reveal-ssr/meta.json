@@ -29,8 +29,8 @@
   "duration_ms": 700,
   "loop": false,
   "anchor": {
-    "x": 128.0,
-    "y": 128.0,
+    "x": 128,
+    "y": 128,
     "type": "center",
     "attach": "centre of the card being revealed (or screen centre before the Reveal screen)"
   },
@@ -53,6 +53,10 @@
     "SSR tier reveal (live game: Eclipse, gold #e8c56b)",
     "single pulls and the Eclipse card in a 10-pull"
   ],
-  "source": "Procedural (fx-work/batch3/gacha.py)",
-  "notes": "Twelve motes converge (0-3), a 12-ray gold flash on frame 4, then double rings, a five-point star (the game's rarity star) and falling glitter. Gold matches the .frame-eclipse card glow."
+  "source": "Procedural, repainted (fx-work/polish/fix_gacha.py on top of batch3/gacha.py)",
+  "notes": "Twelve motes converge (0-3), a 12-ray gold flash on frame 4, then double rings, a five-point star (the game's rarity star) and falling glitter. Gold matches the .frame-eclipse card glow. Rev 2: swirl charge-up, crisp spiked flash, rune tick ring and shards.",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Repainted: a three-arm golden swirl and converging motes/speed lines charge the core (00-03), a crisp 12-spike gold star with 12 beveled rays, a ring and 10 shards on the peak (04), then double rings, a rotating 24-tick rune ring, a bigger five-point star and tumbling shards (05-09) before the glitter tail. Frames, fps, sync, cell and anchor unchanged."
+  ]
 }

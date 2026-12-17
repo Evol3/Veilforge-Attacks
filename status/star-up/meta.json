@@ -54,5 +54,9 @@
     "max-star celebration, awakening/ascension screens"
   ],
   "source": "Procedural (fx-work/batch3/status.py)",
-  "notes": "A glint gathers (0-2), a five-point star spins in (3) and flashes with ten rays on frame 4, settles with a ring, then five mini-stars fly out in a pentagon. Matches the gold Stars icons in bits.tsx."
+  "notes": "A glint gathers (0-2), a five-point star spins in (3) and flashes with ten rays on frame 4, settles with a ring, then five mini-stars fly out in a pentagon. Matches the gold Stars icons in bits.tsx. Rev 2: the flash (frame 04) is now a crisp star burst.",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Frames 03-04 repainted crisp: frame 03 is a sharp spinning star with five speed ticks; the frame 04 flash is now a hard-edged five-point star (seven-step gold bevel to a white core) with ten thin beveled rays and four diagonal glints instead of the blobby burst. Frames, fps, sync and anchor unchanged."
+  ]
 }

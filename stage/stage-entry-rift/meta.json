@@ -57,5 +57,9 @@
     "any biome (it is the game's rift motif, not a place)"
   ],
   "source": "Procedural (fx-work/batch3/stage2.py)",
-  "notes": "A gold-rimmed crack (0-2) tears open into a red rift with a void core (3-6), flashes gold-white on 7, throws a shockwave ring and sparkles (8-11) and seals to a single glint (12-13). Uses the altar.jpg ring colours (gold rim, rift red core)."
+  "notes": "A gold-rimmed crack (0-2) tears open into a red rift with a void core (3-6), flashes gold-white on 7, throws a shockwave ring and sparkles (8-11) and seals to a single glint (12-13). Uses the altar.jpg ring colours (gold rim, rift red core). Rev 2: the frame 07 flash is a rift-tear burst with shards (it was a plain rayed disc).",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Frame 07 flash repainted as a rift-tear burst: a white-hot jagged lens (the tear blown wide) with a gold rim over a jagged 16-spike rift-red star and a 12-spike gold star, 14 beveled shards (gold and rift red) thrown outward and six glints. The shards keep flying and tumbling through frames 08-10 over the existing shockwave ring. Frames, fps, sync and anchor unchanged."
+  ]
 }
