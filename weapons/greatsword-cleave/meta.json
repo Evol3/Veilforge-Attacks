@@ -1,0 +1,151 @@
+{
+  "id": "greatsword-cleave",
+  "skill_name": "Greatsword Cleave",
+  "chant": null,
+  "category": "weapons",
+  "layer": "front",
+  "element": "neutral",
+  "palette": [
+    "whitesteel"
+  ],
+  "tint_hint": {
+    "method": "palette_swap",
+    "base_ramp": [
+      "#262a36",
+      "#565e70",
+      "#9aa3b5",
+      "#d6dce8",
+      "#ffffff"
+    ],
+    "how": "Every pixel is exactly one of the 5 base_ramp colours (dark -> white). Replace base_ramp[i] with your 5-step ramp[i] (dark -> lightest). Keep index 4 near-white for the core.",
+    "example_ramps": {
+      "fire": [
+        "#3b0f1a",
+        "#8e2a1c",
+        "#e0461c",
+        "#ffd23f",
+        "#fff8e0"
+      ],
+      "water": [
+        "#0a1f4a",
+        "#1a4fa0",
+        "#2f8fe0",
+        "#7fd8ff",
+        "#e0faff"
+      ],
+      "lightning": [
+        "#1a1240",
+        "#3b2f9a",
+        "#7a6cf0",
+        "#ffe14a",
+        "#fffbe0"
+      ],
+      "void": [
+        "#0e0618",
+        "#5a1f8a",
+        "#9a4fe0",
+        "#d0a0ff",
+        "#f4e8ff"
+      ],
+      "nature": [
+        "#0f2a14",
+        "#1f6a2a",
+        "#4fb83f",
+        "#b0e860",
+        "#f0ffc8"
+      ],
+      "gold": [
+        "#5a3410",
+        "#b8741c",
+        "#f0b030",
+        "#ffe070",
+        "#fffbe0"
+      ],
+      "ice": [
+        "#10234a",
+        "#1f5fa8",
+        "#3fa8e8",
+        "#9fe6ff",
+        "#e8fcff"
+      ]
+    }
+  },
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 224,
+    "h": 208
+  },
+  "cell_1x": {
+    "w": 112,
+    "h": 104
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 500,
+  "loop": false,
+  "anchor": {
+    "x": 140,
+    "y": 112,
+    "type": "center",
+    "attach": "weapon contact point / target centre"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3
+    ]
+  },
+  "frame_map": {
+    "sheet_row": 3,
+    "sheet_row_index0": 2,
+    "sheet_frame_ms": 120,
+    "sheet_frames": [
+      "wind-up",
+      "strike",
+      "impact",
+      "recover"
+    ],
+    "fx_frames_per_sheet_frame": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "peak_fx_frame": 3,
+    "peak_on_sheet_frame": 1,
+    "note": "Start the FX on the first frame of the attack row. FX frame i plays at i*1000/fps ms; the row plays 120 ms per frame. Peak lands on sheet frame 1 (strike)."
+  },
+  "sfx_hint": "slow heavy wind-up f0-1, huge whoosh f2, crushing cleave f3, debris after",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "greatsword",
+    "claymore",
+    "winged greatsword",
+    "bastard sword (two hands)"
+  ],
+  "source": "Procedural (study/pipeline/weapons/weapons.py, indexed 5-colour whitesteel ramp, pixel_scale 2). Forge FX 2026-12-17.",
+  "notes": "Heavy timing: anticipation is 2 frames, peak on f3 with an afterimage band inside the main crescent."
+}

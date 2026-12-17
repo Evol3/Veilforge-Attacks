@@ -116,3 +116,39 @@ Character-specific signature skills and ultimates, in `signature/<character>/<ef
 | [signature/jin-kurogane/rain-cut](signature/jin-kurogane/rain-cut/) | Jin Kurogane | SSR | Rain Cut (game) | fire | 8 | 16 | 168x160 | center | ![](signature/jin-kurogane/rain-cut/preview.gif) |
 | [signature/garan/planet-bead](signature/garan/planet-bead/) | Garan (id halden) | SSR | Planet Bead (game) | nature | 8 | 12 | 176x188 | center | ![](signature/garan/planet-bead/preview.gif) |
 <!-- SIGNATURE-INDEX:END -->
+
+<!-- WEAPONS-INDEX:START -->
+## Weapons library (basic attacks by weapon type)
+
+Reusable basic-attack FX for every weapon type in the revamped cast (Veilforgev2 art/character-designs/cast-revamp). They're neutral whitesteel, drawn with exactly 5 indexed colours, so a character tint is a palette swap (`tint_hint` in each meta.json). Each has a `frame_map` that lines the peak up with the 4-frame attack row of the cast sheets (row 3: wind-up, strike, impact, recover; 120 ms per frame). Details: [weapons/README.md](weapons/README.md).
+
+| Path | Name | Frames | FPS | Peak fx | Peak on sheet frame | Cell (px) | Anchor | Fits | Preview |
+|---|---|---|---|---|---|---|---|---|---|
+| [weapons/anchor-chain-slam](weapons/anchor-chain-slam/) | Anchor Chain Slam | 10 | 20 | 5 | 2 (impact) | 208x192 | ground | ship anchor, chain flail, giant mace slam | ![](weapons/anchor-chain-slam/preview.gif) |
+| [weapons/boomerang-blade-return](weapons/boomerang-blade-return/) | Boomerang Blade Return | 8 | 16 | 6 | 3 (recover) | 304x120 | left | boomerang blades, chakram | ![](weapons/boomerang-blade-return/preview.gif) |
+| [weapons/boomerang-blade-throw](weapons/boomerang-blade-throw/) | Boomerang Blade Throw | 10 | 20 | 6 | 2 (impact) | 304x120 | left | boomerang blades, chakram, thrown wing blades | ![](weapons/boomerang-blade-throw/preview.gif) |
+| [weapons/broadsword-and-buckler](weapons/broadsword-and-buckler/) | Broadsword and Buckler | 8 | 16 | 4 | 2 (impact) | 192x160 | center | broadsword + buckler, sword and board, arming sword + shield | ![](weapons/broadsword-and-buckler/preview.gif) |
+| [weapons/chain-flail-crack](weapons/chain-flail-crack/) | Chain Flail Crack | 8 | 16 | 3 | 1 (strike) | 208x176 | center | chain flail, meteor hammer, kusari-fundo | ![](weapons/chain-flail-crack/preview.gif) |
+| [weapons/claw-rake](weapons/claw-rake/) | Claw Rake | 8 | 16 | 2 | 1 (strike) | 160x160 | center | claw gauntlets, beast claws, katar rake | ![](weapons/claw-rake/preview.gif) |
+| [weapons/cleaver-chop](weapons/cleaver-chop/) | Cleaver Chop | 8 | 16 | 3 | 1 (strike) | 168x192 | center | cleaver, butcher blade, chainsaw cleaver | ![](weapons/cleaver-chop/preview.gif) |
+| [weapons/compass-knife-and-map-glyph](weapons/compass-knife-and-map-glyph/) | Compass Knife and Map Glyph | 8 | 16 | 3 | 1 (strike) | 192x160 | center | compass knife + map page, cartographer magic, dagger + spell card | ![](weapons/compass-knife-and-map-glyph/preview.gif) |
+| [weapons/dual-blade-flurry](weapons/dual-blade-flurry/) | Dual Blade Flurry | 10 | 20 | 6 | 2 (impact) | 176x152 | center | dual blades, twin falchions, twin katanas | ![](weapons/dual-blade-flurry/preview.gif) |
+| [weapons/fist-palm-strike](weapons/fist-palm-strike/) | Fist Palm Strike | 8 | 16 | 2 | 1 (strike) | 144x144 | center | bare fists, palm strike, stone fist | ![](weapons/fist-palm-strike/preview.gif) |
+| [weapons/greatsword-cleave](weapons/greatsword-cleave/) | Greatsword Cleave | 8 | 16 | 3 | 1 (strike) | 224x208 | center | greatsword, claymore, winged greatsword | ![](weapons/greatsword-cleave/preview.gif) |
+| [weapons/hammer-smash-steam](weapons/hammer-smash-steam/) | Hammer Smash Steam | 8 | 16 | 3 | 1 (strike) | 200x176 | ground | war hammer, steam hammer, wrench | ![](weapons/hammer-smash-steam/preview.gif) |
+| [weapons/harpoon-chain-throw](weapons/harpoon-chain-throw/) | Harpoon Chain Throw | 10 | 20 | 5 | 2 (impact) | 304x96 | left | harpoon, chain spear, kusarigama throw | ![](weapons/harpoon-chain-throw/preview.gif) |
+| [weapons/hook-sword-rip](weapons/hook-sword-rip/) | Hook Sword Rip | 8 | 16 | 2 | 1 (strike) | 176x168 | center | hook sword, sickle, kama | ![](weapons/hook-sword-rip/preview.gif) |
+| [weapons/katana-slash](weapons/katana-slash/) | Katana Slash | 8 | 16 | 2 | 1 (strike) | 168x144 | center | katana, odachi, longsword | ![](weapons/katana-slash/preview.gif) |
+| [weapons/lance-charge](weapons/lance-charge/) | Lance Charge | 8 | 16 | 2 | 1 (strike) | 272x120 | center | lance, lance-sword, spear charge | ![](weapons/lance-charge/preview.gif) |
+| [weapons/lantern-staff-pulse](weapons/lantern-staff-pulse/) | Lantern Staff Pulse | 8 | 16 | 3 | 1 (strike) | 192x192 | center | lantern staff, censer, light orb | ![](weapons/lantern-staff-pulse/preview.gif) |
+| [weapons/longbow-shot](weapons/longbow-shot/) | Longbow Shot | 10 | 20 | 7 | 2 (impact) | 336x80 | left | longbow, shortbow, crossbow bolt | ![](weapons/longbow-shot/preview.gif) |
+| [weapons/rapier-thrust](weapons/rapier-thrust/) | Rapier Thrust | 8 | 16 | 2 | 1 (strike) | 208x80 | center | rapier, estoc, thin sword thrust | ![](weapons/rapier-thrust/preview.gif) |
+| [weapons/rifle-shot](weapons/rifle-shot/) | Rifle Shot | 8 | 16 | 1 | 0 (wind-up) | 368x80 | left | rifle, musket, handgun (scale 0.6) | ![](weapons/rifle-shot/preview.gif) |
+| [weapons/scythe-reap](weapons/scythe-reap/) | Scythe Reap | 8 | 16 | 2 | 1 (strike) | 224x192 | center | scythe, scythe-sword, reaping glaive | ![](weapons/scythe-reap/preview.gif) |
+| [weapons/spear-thrust](weapons/spear-thrust/) | Spear Thrust | 8 | 16 | 2 | 1 (strike) | 224x96 | center | spear, pike, naginata thrust | ![](weapons/spear-thrust/preview.gif) |
+| [weapons/staff-cast](weapons/staff-cast/) | Staff Cast | 8 | 16 | 3 | 1 (strike) | 160x160 | center | staff, wand, quill staff | ![](weapons/staff-cast/preview.gif) |
+| [weapons/syringe-lance-jab](weapons/syringe-lance-jab/) | Syringe Lance Jab | 8 | 16 | 2 | 1 (strike) | 232x96 | center | syringe lance, needle rapier, stinger | ![](weapons/syringe-lance-jab/preview.gif) |
+| [weapons/tower-shield-bash](weapons/tower-shield-bash/) | Tower Shield Bash | 8 | 16 | 3 | 1 (strike) | 160x192 | center | tower shield, kite shield bash, shoulder charge | ![](weapons/tower-shield-bash/preview.gif) |
+| [weapons/war-fan-sweep](weapons/war-fan-sweep/) | War Fan Sweep | 8 | 16 | 2 | 1 (strike) | 192x176 | center | war fan, tessen, fan blades | ![](weapons/war-fan-sweep/preview.gif) |
+| [weapons/whip-sword-lash](weapons/whip-sword-lash/) | Whip Sword Lash | 10 | 20 | 5 | 2 (impact) | 288x128 | left | whip-sword, urumi, chain whip | ![](weapons/whip-sword-lash/preview.gif) |
+<!-- WEAPONS-INDEX:END -->
