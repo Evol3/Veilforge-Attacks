@@ -1,0 +1,58 @@
+{
+  "id": "gold-feather-burst",
+  "skill_name": "Gold Sparrow Storm: Feather Burst",
+  "chant": "Fly, little thunder.",
+  "category": "impacts",
+  "layer": "front",
+  "element": "storm",
+  "palette": [
+    "gold",
+    "lightning"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 10,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 10,
+  "cell": {
+    "w": 272,
+    "h": 240
+  },
+  "cell_1x": {
+    "w": 136,
+    "h": 120
+  },
+  "pixel_scale": 2,
+  "fps": 18,
+  "duration_ms": 556,
+  "loop": false,
+  "anchor": {
+    "x": 136,
+    "y": 112,
+    "type": "center",
+    "attach": "target hit point (or Suzume for the ult charge)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 1,
+    "end": 9,
+    "hits": [
+      1
+    ]
+  },
+  "sfx_hint": "Wind snap and spark on f1, then a soft flutter of feathers (paper flaps) fading to f9.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Suzume Kogane (suzume): Sparrow Flurry hits, Gold Sparrow Storm charge and finisher",
+    "feather / bird themed fighters"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Twelve gold feathers burst out on f1, tumble outward, then hang quill-up and drift down with a sway. Small lightning sparks for the storm element.",
+  "character_id": "suzume",
+  "moves_ref": "MOVES.md suzume-kogane (gap) gold feather burst"
+}

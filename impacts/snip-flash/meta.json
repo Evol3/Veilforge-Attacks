@@ -1,0 +1,59 @@
+{
+  "id": "snip-flash",
+  "skill_name": "Thread Cutter: Snip",
+  "chant": "One thread, one cut.",
+  "category": "impacts",
+  "layer": "front",
+  "element": "fire",
+  "palette": [
+    "ruby",
+    "magenta",
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 208,
+    "h": 160
+  },
+  "cell_1x": {
+    "w": 104,
+    "h": 80
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 400,
+  "loop": false,
+  "anchor": {
+    "x": 132,
+    "y": 80,
+    "type": "center",
+    "attach": "target hit point (centre of the cut line)"
+  },
+  "sync": {
+    "anticipation": 1,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3
+    ]
+  },
+  "sfx_hint": "Metallic scissor shing on f0-2 rising, a hard bright SNIP on f3, then a soft ruby shimmer tail.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Renka Kuro (renka): Thread Cutter closing snip, basic snips",
+    "scissor blades / shears users"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Blades converge on a pivot at the left (f0-2), white-hot horizontal snip on f3, threads split and petal sparks fall f4-7. Ruby/magenta to match ruby-lotus-severance.",
+  "character_id": "renka",
+  "moves_ref": "MOVES.md renka-kuro (gap) snip flash"
+}

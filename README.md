@@ -152,3 +152,22 @@ Reusable basic-attack FX for every weapon type in the revamped cast (Veilforgev2
 | [weapons/war-fan-sweep](weapons/war-fan-sweep/) | War Fan Sweep | 8 | 16 | 2 | 1 (strike) | 192x176 | center | war fan, tessen, fan blades | ![](weapons/war-fan-sweep/preview.gif) |
 | [weapons/whip-sword-lash](weapons/whip-sword-lash/) | Whip Sword Lash | 10 | 20 | 5 | 2 (impact) | 288x128 | left | whip-sword, urumi, chain whip | ![](weapons/whip-sword-lash/preview.gif) |
 <!-- WEAPONS-INDEX:END -->
+
+<!-- MOVES-INDEX:START -->
+## MOVES.md gap effects (Motion's move bible)
+
+Effects for the 22 "(gap)" spots in Evol3/Veilforgev2 \`art/character-designs/movesets/MOVES.md\` (26 ids, because four gaps name two effects each). Tracked in issue #5. \`character_id\` is the game id in \`veilforge-game/src/core/data.js\`. The ids follow MOVES.md's wording, and Echo SFX mirrors them.
+
+| Path | Skill name | character_id | Element | Frames | FPS | Type | Cell (px) | Anchor | Sync | Preview |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [impacts/snip-flash](impacts/snip-flash/) | Thread Cutter: Snip | renka | fire | 8 | 20 | one-shot | 208x160 | center | hits 3 | ![](impacts/snip-flash/preview.gif) |
+| [impacts/paw-print-hit-spark](impacts/paw-print-hit-spark/) | Nine Lives: Paw Strike | mikan | storm | 7 | 20 | one-shot | 144x144 | center | hits 1 | ![](impacts/paw-print-hit-spark/preview.gif) |
+| [impacts/gold-feather-burst](impacts/gold-feather-burst/) | Gold Sparrow Storm: Feather Burst | suzume | storm | 10 | 18 | one-shot | 272x240 | center | hits 1 | ![](impacts/gold-feather-burst/preview.gif) |
+| [abilities/raven-feather-burst](abilities/raven-feather-burst/) | Last Feather | rook | storm | 12 | 16 | one-shot | 304x256 | center | hits 4 | ![](abilities/raven-feather-burst/preview.gif) |
+| [impacts/glass-vial-pop](impacts/glass-vial-pop/) | Green Measure: Vial Pop | ivyne | void | 9 | 20 | one-shot | 208x208 | center | hits 1 | ![](impacts/glass-vial-pop/preview.gif) |
+| [impacts/muzzle-flash](impacts/muzzle-flash/) | Standing Shot: Muzzle Flash | rook | storm | 6 | 24 | one-shot | 192x128 | left | hits 0 | ![](impacts/muzzle-flash/preview.gif) |
+
+Covered by the weapons library (palette tint, so these aren't duplicated):
+- \`shield-bash-flash\` (hinata): use [weapons/tower-shield-bash](weapons/tower-shield-bash/), tint the whitesteel ramp to light/gold (sun-gold), e.g. light ramp #4a2a0c #9a6418 #e0a020 #ffd84a #fffdf0.
+- \`water-whip-trail\` (shizuku): use [weapons/whip-sword-lash](weapons/whip-sword-lash/), tint the whitesteel ramp to water #0a1f4a #1a4fa0 #2f8fe0 #7fd8ff #e0faff.
+<!-- MOVES-INDEX:END -->

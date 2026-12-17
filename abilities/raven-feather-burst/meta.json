@@ -1,0 +1,59 @@
+{
+  "id": "raven-feather-burst",
+  "skill_name": "Last Feather",
+  "chant": "Hold your breath. Even the wind waits.",
+  "category": "abilities",
+  "layer": "front",
+  "element": "storm",
+  "palette": [
+    "raven",
+    "hush",
+    "lightning"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 304,
+    "h": 256
+  },
+  "cell_1x": {
+    "w": 152,
+    "h": 128
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 750,
+  "loop": false,
+  "anchor": {
+    "x": 152,
+    "y": 124,
+    "type": "center",
+    "attach": "Shiden (ult charge, centred on his chest) or the target"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 11,
+    "hits": [
+      4
+    ]
+  },
+  "sfx_hint": "Rising feather whoosh f0-3, a dark crack with an electric snap on f4, then rustle and one soft feather landing.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Shiden (game id rook): Last Feather ult charge (feathers whirl), release burst and the single feather that lands",
+    "raven / crow themed fighters"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Raven feathers whirl in (f0-3), burst out in a black-and-yellow storm flash (f4), then drift; one large feather settles through the cell (finisher beat). Black feathers get a light violet rim so they read on dark stages.",
+  "character_id": "rook",
+  "moves_ref": "MOVES.md rook/Shiden (gap) raven feather burst"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "glass-vial-pop",
+  "skill_name": "Green Measure: Vial Pop",
+  "chant": "One dose. Measured.",
+  "category": "impacts",
+  "layer": "front",
+  "element": "void",
+  "palette": [
+    "glass",
+    "serum"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 9,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 9,
+  "cell": {
+    "w": 208,
+    "h": 208
+  },
+  "cell_1x": {
+    "w": 104,
+    "h": 104
+  },
+  "pixel_scale": 2,
+  "fps": 20,
+  "duration_ms": 450,
+  "loop": false,
+  "anchor": {
+    "x": 104,
+    "y": 108,
+    "type": "center",
+    "attach": "target hit point (where the syringe lance lands)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 1,
+    "end": 8,
+    "hits": [
+      1
+    ]
+  },
+  "sfx_hint": "Thin glass creak on f0, a bright glass shatter with a wet splash on f1, tinkling shards and drips to f8.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Seiran (game id ivyne): Green Measure injection pop, The Last Dose release",
+    "alchemist / potion / flask users"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "A glass vial cracks (f0), shatters with a serum-green crown splash (f1), shards and drops arc out and fall into a small puddle. This is an impact burst only, NOT a poison status: the game has no poison, and the serum green is just Seiran's colour.",
+  "character_id": "ivyne",
+  "moves_ref": "MOVES.md ivyne/Seiran (gap) glass-shatter vial pop"
+}

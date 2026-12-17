@@ -1,0 +1,59 @@
+{
+  "id": "muzzle-flash",
+  "skill_name": "Standing Shot: Muzzle Flash",
+  "chant": null,
+  "category": "impacts",
+  "layer": "front",
+  "element": "storm",
+  "palette": [
+    "lightning",
+    "smoke",
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 6,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 6,
+  "cell": {
+    "w": 192,
+    "h": 128
+  },
+  "cell_1x": {
+    "w": 96,
+    "h": 64
+  },
+  "pixel_scale": 2,
+  "fps": 24,
+  "duration_ms": 250,
+  "loop": false,
+  "anchor": {
+    "x": 8,
+    "y": 64,
+    "type": "left",
+    "attach": "rifle muzzle (barrel tip), art faces right"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 0,
+    "end": 5,
+    "hits": [
+      0
+    ]
+  },
+  "sfx_hint": "Instant crack-boom on f0 (the gunshot itself), a short electric tick on f1, soft smoke hiss f2-5.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "Shiden (game id rook): standing shot, Ash Line and Last Feather shots (layer it on the muzzle)",
+    "rifle / musket / pistol users"
+  ],
+  "source": "procedural pixel art in code (study/pipeline/moves/), MOVES.md gap list, Forge FX 2026-12-17",
+  "notes": "Muzzle-only layer: a big jagged star flash with a forward cone on f0, a smoke ring and lightning crackle on f1, then storm-grey smoke drifting up. It has no tracer, so stack it on weapons/rifle-shot (tracer + impact) or signature/shiden/ash-line; rifle-shot's own muzzle star is small and neutral.",
+  "character_id": "rook",
+  "moves_ref": "MOVES.md rook/Shiden (gap) muzzle flash"
+}
