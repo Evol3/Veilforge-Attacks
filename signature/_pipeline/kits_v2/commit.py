@@ -33,7 +33,7 @@ def stage_full(path, content):
 if __name__=='__main__':
     cfg=json.load(open(sys.argv[1]))
     # 1 rebase onto origin (autostash keeps the other worker's uncommitted edits)
-    print(g('pull','--rebase','--autostash'))
+    print(g('pull','--rebase','--autostash','origin','main'))
     for p in cfg.get('paths',[]): g('add','-A','--',p)
     for a in cfg.get('appends',[]): stage_text_append(a['path'],a['text'],a.get('anchor'))
     for f in cfg.get('full',[]): stage_full(f['path'],open(f['src']).read())
@@ -44,6 +44,6 @@ if __name__=='__main__':
     for k in range(3):
         p=subprocess.run(['git','-C',R,'push','origin','HEAD:main'],capture_output=True,text=True)
         if p.returncode==0: break
-        print(g('pull','--rebase','--autostash'))
+        print(g('pull','--rebase','--autostash','origin','main'))
     else: raise SystemExit('push failed '+p.stderr)
     print('COMMITTED '+g('log','-1','--format=%h').strip())

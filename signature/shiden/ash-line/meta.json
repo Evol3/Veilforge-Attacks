@@ -42,7 +42,7 @@
       2
     ]
   },
-  "sfx_hint": "",
+  "sfx_hint": "Rifle crack (f0), sizzling tracer (f1-f2), impact pop at the target end (f3), smoke hiss.",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
@@ -54,11 +54,16 @@
   "character": "Shiden (id rook)",
   "character_id": "rook",
   "rarity": "SSR",
-  "rarity_source": "Raf confirmed 2026-12-16",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier); SSR confirmed by Raf 2026-12-16",
   "name_source": "game",
   "element_source": "game (src/game/data.ts: storm)",
   "revision": 2,
   "changelog": [
     "rev 2 (2026-12-17, Forge FX polish pass): Thickened and dressed up: 5-7 px fire-ramp tracer with a white core on frames 01-03, a jagged muzzle flash, a starburst impact with flying shards at the target end on the peak frame (02), an ember ring on 03 and a glowing ash trail breaking up into flecks on 04-07. Cell grew to 168x52 art (336x104), anchor (26, 52). Frames, fps and sync unchanged."
-  ]
+  ],
+  "rarity_legacy": "SSR",
+  "element_game": "storm",
+  "kit_role": "skill",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept as his skill (it is his game skill): yellow-lightning rifle line matches the revamp exactly. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }
