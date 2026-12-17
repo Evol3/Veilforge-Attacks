@@ -1,0 +1,66 @@
+{
+  "id": "ember-throne",
+  "skill_name": "Ember Throne",
+  "chant": "Kneel to the fire, it was a king before me.",
+  "category": "signature",
+  "element": "fire",
+  "palette": [
+    "fire",
+    "gold",
+    "smoke"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 164,
+    "h": 156
+  },
+  "cell_1x": {
+    "w": 82,
+    "h": 78
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 76,
+    "y": 148,
+    "type": "ground",
+    "attach": "ground under the target; flame crown rises"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      2,
+      3
+    ]
+  },
+  "sfx_hint": "Rune hiss on f1, fire roar as spires burst (f2), crown flare boom (f3), crackling embers.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Game skill name. Chant invented.",
+  "character": "Homura Infernum (id kael)",
+  "character_id": "kael",
+  "rarity": "SSR+",
+  "rarity_legacy": "UR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "flame",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (flame)",
+  "design_ref": "art/character-designs/cast-revamp/kael/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "skill",
+  "name_source": "game (src/game/data.ts skill)",
+  "layer": "front"
+}

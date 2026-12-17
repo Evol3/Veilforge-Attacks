@@ -55,8 +55,13 @@
   "notes": "Game skill name, invented chant.",
   "character": "Homura Infernum (id kael)",
   "character_id": "kael",
-  "rarity": "UR",
-  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 100; CLAUDE.md line 11",
+  "rarity": "SSR+",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
   "name_source": "game",
-  "element_source": "game (src/game/data.ts: flame)"
+  "element_source": "game (src/game/data.ts: flame)",
+  "rarity_legacy": "UR",
+  "element_game": "flame",
+  "kit_role": "ultimate",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept: a fire dragon pillar still matches the revamp (black/red armour, burning crown, dragon arm, flame greatsword). Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }

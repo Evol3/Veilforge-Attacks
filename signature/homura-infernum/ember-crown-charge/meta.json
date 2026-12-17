@@ -1,0 +1,62 @@
+{
+  "id": "ember-crown-charge",
+  "skill_name": "Ember Crown",
+  "chant": "Crown, wake. Throne, burn.",
+  "category": "signature",
+  "element": "fire",
+  "palette": [
+    "fire",
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 144,
+    "h": 192
+  },
+  "cell_1x": {
+    "w": 72,
+    "h": 96
+  },
+  "pixel_scale": 2,
+  "fps": 12,
+  "duration_ms": 667,
+  "loop": false,
+  "anchor": {
+    "x": 72,
+    "y": 74,
+    "type": "center",
+    "attach": "caster chest/core (charge-up plays on the caster before the ultimate); draw in front; plays before Dragonwake"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 4,
+    "end": 7,
+    "hits": []
+  },
+  "sfx_hint": "Rising ember crackle, whooshing spiral, deep fire-bell boom on the crown flash (f4).",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Invented name and chant (the game has no name for this yet). Chant invented.",
+  "character": "Homura Infernum (id kael)",
+  "character_id": "kael",
+  "rarity": "SSR+",
+  "rarity_legacy": "UR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "flame",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (flame)",
+  "design_ref": "art/character-designs/cast-revamp/kael/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "charge-up",
+  "name_source": "invented (named after his game passive Ember Crown)",
+  "layer": "front"
+}

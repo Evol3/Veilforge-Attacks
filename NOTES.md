@@ -56,3 +56,4 @@ Scripts are in `study/pipeline/moves/`. Nothing is wired into the game. Signed, 
 One commit per character; wiring notes in issue #6. Folder names of existing effects are unchanged.
 
 - **Nyxara Mikazuki (LR)**: new `nyxara-mikazuki-basic-attack` (giant crescent-moon arc, synced to the cast-revamp attack row, `preview-on-sprite.gif`) and new skill `crescent-step` (Crescent Step, game name). `moonhunt-eclipse-charge` is rev 2, refit to the lavender/silver look, with frames, fps and sync unchanged. `moonfall` is kept as her ultimate because it still fits and is still the biggest effect. Scripts are in `signature/_pipeline/kits_v2/`. Signed, Forge FX
+- **Homura Infernum (SSR+)**: new `homura-infernum-basic-attack` (flame-greatsword cleave), new skill `ember-throne` (Ember Throne, game name) and new charge-up `ember-crown-charge`. `dragonwake` is kept as his ultimate. Signed, Forge FX
