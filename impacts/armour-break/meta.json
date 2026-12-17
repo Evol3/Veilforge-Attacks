@@ -1,0 +1,60 @@
+{
+  "id": "armour-break",
+  "skill_name": "Armour Break",
+  "chant": null,
+  "category": "impacts",
+  "layer": "front",
+  "element": "light",
+  "palette": [
+    "gold"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 12,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 12,
+  "cell": {
+    "w": 208,
+    "h": 208
+  },
+  "cell_1x": {
+    "w": 104,
+    "h": 104
+  },
+  "pixel_scale": 2,
+  "fps": 16,
+  "duration_ms": 750,
+  "loop": false,
+  "anchor": {
+    "x": 104,
+    "y": 100,
+    "type": "center",
+    "attach": "enemy body centre (the guard shield appears over the enemy and shatters)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 5,
+    "end": 11,
+    "hits": [
+      5
+    ]
+  },
+  "sfx_hint": "armour creak f0-2, cracking f2-4, deep satisfying SHATTER on f5 (Echo SFX \"break\"), shards tinkle f6-10",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [
+    "an enemy guard / armour breaking (veilforge-game ART-REQUESTS section 5)",
+    "Break / crack status applied",
+    "boss phase change"
+  ],
+  "source": "Procedural (study/pipeline/weapons/requests.py), gold ramp. Forge FX 2026-12-17.",
+  "notes": "Requested by Claude in veilforge-game docs/ART-REQUESTS.md section 5: gold, about 12 frames. Gold heater shield forms (f0-1), cracks spread (f2-4), shatters on f5 (peak), shards fly and fall (f6-10).",
+  "game_hooks": [
+    "armour breaking (ART-REQUESTS 5)",
+    "status crack"
+  ]
+}
