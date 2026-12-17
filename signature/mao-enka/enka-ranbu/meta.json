@@ -55,7 +55,12 @@
   "character": "Mao Enka",
   "character_id": "mao-enka",
   "rarity": "SSR",
-  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2); also art/character-designs/README.md table",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
   "name_source": "invented",
-  "element_source": "visual only (no element assigned in the game yet); magenta energy greatsword; schema element set to neutral, colour carried by the magenta accent ramp"
+  "element_source": "visual only (no element assigned in the game yet); magenta energy greatsword; schema element set to neutral, colour carried by the magenta accent ramp",
+  "rarity_legacy": "SSR",
+  "element_game": "void",
+  "kit_role": "ultimate",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept: magenta flame flower still matches her magenta palette; her new chainsaw cleaver is covered by the basic attack and Redline Rip. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }
