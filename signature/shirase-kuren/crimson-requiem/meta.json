@@ -1,11 +1,12 @@
 {
   "id": "crimson-requiem",
   "skill_name": "Crimson Requiem",
-  "chant": "Sing, crimson blade. Let the white streak be your last sight.",
+  "chant": "Crimson lotus, bloom on the edge of my blade. Requiem.",
   "category": "signature",
-  "element": "neutral",
+  "element": "void",
   "palette": [
-    "ruby"
+    "ruby",
+    "hush"
   ],
   "sheet": "sheet.png",
   "sheet_1x": "sheet@1x.png",
@@ -17,19 +18,19 @@
   "frames": 8,
   "cell": {
     "w": 176,
-    "h": 164
+    "h": 160
   },
   "cell_1x": {
     "w": 88,
-    "h": 82
+    "h": 80
   },
   "pixel_scale": 2,
   "fps": 16,
   "duration_ms": 500,
   "loop": false,
   "anchor": {
-    "x": 82,
-    "y": 86,
+    "x": 80,
+    "y": 82,
     "type": "center",
     "attach": "centred on the target"
   },
@@ -38,24 +39,32 @@
     "peak": 3,
     "end": 7,
     "hits": [
-      1,
       2,
-      3
+      3,
+      4
     ]
   },
-  "sfx_hint": "Sharp blade ring, two fast heavy slashes (f1, f2), resonant crimson burst (f3), shard tinkle tail.",
+  "sfx_hint": "Void crack hum (f1), huge odachi whoosh (f2), white-hot slash ring (f3), second crossing slash + petal burst (f4).",
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
-  "fits": [
-    "Shirase Kuren signature/ult (crimson greatsword)"
-  ],
-  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Invented skill and chant: she has no kit in the game yet.",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Invented name and chant (the game has no name for this yet). Chant invented.",
   "character": "Shirase Kuren",
   "character_id": "shirase-kuren",
-  "rarity": "UR",
-  "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2)",
+  "rarity": "SSR+",
+  "rarity_legacy": "UR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "void",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (void)",
+  "design_ref": "art/character-designs/cast-revamp/shirase-kuren/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "ultimate",
   "name_source": "invented",
-  "element_source": "visual only (no element assigned in the game yet); crimson glowing greatsword; schema element set to neutral, colour carried by the ruby (crimson accent) ramp"
+  "layer": "front",
+  "revision": 2,
+  "changelog": [
+    "2026-12-17 rev 2 (kits v2): rebuilt for the cast revamp (extremely long crimson odachi, white streak, crimson/white): a giant crescent from the long blade over black void cracks, a crossing second cut and crimson lotus petals. Was a red starburst. SYNC CHANGED: hits [1,2,3] -> [2,3,4] (peak 3 unchanged)."
+  ]
 }
