@@ -52,11 +52,15 @@
     "Garan skill \"Planet Bead\" (src/game/data.ts l.192): heal and steady the line"
   ],
   "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Game skill name, invented chant. Heal pulse on frame 3 (mandala) and 4 (light column). Garan has no ult in kits.ts.",
+  "notes": "Game skill name, invented chant. Heal pulse on frame 3 (mandala) and 4 (light column). Garan has no ult in kits.ts. Rev 2: rebalanced from mostly gold to bloom green with gold accents.",
   "character": "Garan (id halden)",
   "character_id": "halden",
   "rarity": "SSR",
   "rarity_source": "Raf confirmed 2026-12-16",
   "name_source": "game",
-  "element_source": "game (src/game/data.ts: bloom)"
+  "element_source": "game (src/game/data.ts: bloom)",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Recoloured toward the bloom (nature) element: the body of every frame now uses the green ramp, with only the brightest highlights (bead glints, mandala core) kept gold/white as accents. Frames, fps and sync unchanged."
+  ]
 }

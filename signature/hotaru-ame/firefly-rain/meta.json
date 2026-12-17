@@ -50,11 +50,15 @@
     "Hotaru Ame signature/ult (amber sword)"
   ],
   "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Invented skill and chant (her name means firefly rain). 7 frames; an 8th near-empty frame was dropped. Frame 6 is sparse on purpose (fireflies blinking out).",
+  "notes": "Invented skill and chant (her name means firefly rain). 7 frames; an 8th near-empty frame was dropped. Frame 6 is sparse on purpose (fireflies blinking out). Rev 2: frame 06 fade-out filled in with drifting dim fireflies.",
   "character": "Hotaru Ame",
   "character_id": "hotaru-ame",
   "rarity": "SSR",
   "rarity_source": "art/spritesheets/women/ROSTER.md (Veilforgev2); also art/character-designs/README.md table",
   "name_source": "invented",
-  "element_source": "visual only (no element assigned in the game yet); amber glowing sword"
+  "element_source": "visual only (no element assigned in the game yet); amber glowing sword",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Last frame (06) gets a sparse trail of dimmed fireflies drifting down from frame 05 so the fade-out no longer pops. Frames, fps and sync unchanged."
+  ]
 }

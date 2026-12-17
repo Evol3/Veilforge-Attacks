@@ -17,20 +17,20 @@
   },
   "frames": 8,
   "cell": {
-    "w": 292,
-    "h": 72
+    "w": 336,
+    "h": 104
   },
   "cell_1x": {
-    "w": 146,
-    "h": 36
+    "w": 168,
+    "h": 52
   },
   "pixel_scale": 2,
   "fps": 16,
   "duration_ms": 500,
   "loop": false,
   "anchor": {
-    "x": 10,
-    "y": 36,
+    "x": 26,
+    "y": 52,
     "type": "left",
     "attach": "left end (muzzle) at the rifle barrel tip; the shot line runs right to the target. Stretch or crop in code if the target is nearer."
   },
@@ -50,11 +50,15 @@
     "Shiden skill \"Ash Line\" (src/game/data.ts l.138), a piercing rifle shot"
   ],
   "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Game skill name, invented chant. Fixed-length line, beam-style left anchor. Frame 3 adds the burst on the target end.",
+  "notes": "Game skill name, invented chant. Fixed-length line, beam-style left anchor. Frame 3 adds the burst on the target end. Rev 2: no longer a 1 px line; the shot reads at 1x with a muzzle flash, a thick tracer and an impact about 280 px (sheet scale) right of the anchor.",
   "character": "Shiden (id rook)",
   "character_id": "rook",
   "rarity": "SSR",
   "rarity_source": "Raf confirmed 2026-12-16",
   "name_source": "game",
-  "element_source": "game (src/game/data.ts: storm)"
+  "element_source": "game (src/game/data.ts: storm)",
+  "revision": 2,
+  "changelog": [
+    "rev 2 (2026-12-17, Forge FX polish pass): Thickened and dressed up: 5-7 px fire-ramp tracer with a white core on frames 01-03, a jagged muzzle flash, a starburst impact with flying shards at the target end on the peak frame (02), an ember ring on 03 and a glowing ash trail breaking up into flecks on 04-07. Cell grew to 168x52 art (336x104), anchor (26, 52). Frames, fps and sync unchanged."
+  ]
 }

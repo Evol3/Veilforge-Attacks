@@ -97,7 +97,7 @@ Character-specific signature skills and ultimates, in `signature/<character>/<ef
 
 | Path | Character | Rarity | Skill name | Element | Frames | FPS | Cell (px) | Anchor | Preview |
 |---|---|---|---|---|---|---|---|---|---|
-| [signature/nyxara-mikazuki/moonfall](signature/nyxara-mikazuki/moonfall/) | Nyxara Mikazuki | LR | Moonfall (game) | void | 12 | 12 | 272x208 | ground | ![](signature/nyxara-mikazuki/moonfall/preview.gif) |
+| [signature/nyxara-mikazuki/moonfall](signature/nyxara-mikazuki/moonfall/) | Nyxara Mikazuki | LR | Moonfall (game) | void | 12 | 12 | 272x328 | ground | ![](signature/nyxara-mikazuki/moonfall/preview.gif) |
 | [signature/nyxara-mikazuki/moonhunt-eclipse-charge](signature/nyxara-mikazuki/moonhunt-eclipse-charge/) | Nyxara Mikazuki | LR | Moonhunt Eclipse (invented) | void | 8 | 12 | 168x208 | center | ![](signature/nyxara-mikazuki/moonhunt-eclipse-charge/preview.gif) |
 | [signature/homura-infernum/dragonwake](signature/homura-infernum/dragonwake/) | Homura Infernum (id kael) | UR | Dragonwake (game) | fire | 8 | 12 | 176x156 | ground | ![](signature/homura-infernum/dragonwake/preview.gif) |
 | [signature/seraphine-shion/unwritten-end](signature/seraphine-shion/unwritten-end/) | Seraphine Shion | UR | Unwritten End (game) | nature | 8 | 12 | 188x180 | center | ![](signature/seraphine-shion/unwritten-end/preview.gif) |
@@ -111,7 +111,7 @@ Character-specific signature skills and ultimates, in `signature/<character>/<ef
 | [signature/mio-aoba/verdant-tide](signature/mio-aoba/verdant-tide/) | Mio Aoba | SSR | Verdant Tide Breaker (invented) | water | 8 | 14 | 168x140 | ground | ![](signature/mio-aoba/verdant-tide/preview.gif) |
 | [signature/beniko-ran/crimson-phoenix-ascension](signature/beniko-ran/crimson-phoenix-ascension/) | Beniko Ran | SSR | Crimson Phoenix Ascension (invented) | fire | 8 | 12 | 188x172 | center | ![](signature/beniko-ran/crimson-phoenix-ascension/preview.gif) |
 | [signature/mizuki/third-tide](signature/mizuki/third-tide/) | Mizuki (id mira) | SSR | Third Tide (game) | water | 8 | 16 | 160x156 | center | ![](signature/mizuki/third-tide/preview.gif) |
-| [signature/shiden/ash-line](signature/shiden/ash-line/) | Shiden (id rook) | SSR | Ash Line (game) | lightning | 8 | 16 | 292x72 | left | ![](signature/shiden/ash-line/preview.gif) |
+| [signature/shiden/ash-line](signature/shiden/ash-line/) | Shiden (id rook) | SSR | Ash Line (game) | lightning | 8 | 16 | 336x104 | left | ![](signature/shiden/ash-line/preview.gif) |
 | [signature/kohaku/ribbon-theft](signature/kohaku/ribbon-theft/) | Kohaku (id lunette) | SSR | Ribbon Theft (game) | nature | 8 | 12 | 156x156 | center | ![](signature/kohaku/ribbon-theft/preview.gif) |
 | [signature/jin-kurogane/rain-cut](signature/jin-kurogane/rain-cut/) | Jin Kurogane | SSR | Rain Cut (game) | fire | 8 | 16 | 168x160 | center | ![](signature/jin-kurogane/rain-cut/preview.gif) |
 | [signature/garan/planet-bead](signature/garan/planet-bead/) | Garan (id halden) | SSR | Planet Bead (game) | nature | 8 | 12 | 176x188 | center | ![](signature/garan/planet-bead/preview.gif) |
