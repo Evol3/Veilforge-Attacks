@@ -1,0 +1,65 @@
+{
+  "id": "crescent-step",
+  "skill_name": "Crescent Step",
+  "chant": "Step once. The moon does the rest.",
+  "category": "signature",
+  "element": "void",
+  "palette": [
+    "moon",
+    "lav"
+  ],
+  "sheet": "sheet.png",
+  "sheet_1x": "sheet@1x.png",
+  "layout": {
+    "columns": 8,
+    "rows": 1,
+    "order": "left-to-right"
+  },
+  "frames": 8,
+  "cell": {
+    "w": 144,
+    "h": 144
+  },
+  "cell_1x": {
+    "w": 72,
+    "h": 72
+  },
+  "pixel_scale": 2,
+  "fps": 14,
+  "duration_ms": 571,
+  "loop": false,
+  "anchor": {
+    "x": 66,
+    "y": 70,
+    "type": "center",
+    "attach": "centred on the target (dash slash)"
+  },
+  "sync": {
+    "anticipation": 0,
+    "peak": 3,
+    "end": 7,
+    "hits": [
+      3,
+      4
+    ]
+  },
+  "sfx_hint": "Airy whoosh, glassy moon ring as the crescent forms (f3), second shimmer slash (f4), tinkling stars.",
+  "facing": "right",
+  "flip_x_for_left": true,
+  "blend": "normal",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Mid-tier skill for the LR. Frames 3-4 are the crescent and its afterimage. Game skill name. Chant invented.",
+  "character": "Nyxara Mikazuki (id nyxara)",
+  "character_id": "nyxara",
+  "rarity": "LR",
+  "rarity_legacy": "LR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "void",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (void)",
+  "design_ref": "art/character-designs/cast-revamp/nyxara/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "skill",
+  "name_source": "game (her strike, src/game/data.ts)",
+  "layer": "front"
+}

@@ -53,10 +53,10 @@
   ],
   "source": "GenerateImage key art (2 images, second made with the first as reference) -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via signature/_pipeline/moonfall_v2.py)",
   "notes": "v2 (2026-12-16): rebuilt as the LR showpiece. 12 frames @ 12 fps (1 s): 0 star glint, 1 giant moon appears high, 2 moon dives with speed streaks, 3 moon lands (first contact, hit), 4 white-core flash peak (main hit + screen shake), 5 violet explosion (aftershock hit), 6 eclipse ring on the ground, 7 crescent shards burst up, 8 shards fall, 9-11 long falloff (embers, cracks, motes). Two key-art images (frames 0-5 and 6-11) merged on a shared ground line. Game skill name, invented chant. Rev 3: the moon now enters from the cell top and falls the full 164 art px; still the largest attack effect in the library (272x328).",
-  "character": "Nyxara Mikazuki",
+  "character": "Nyxara Mikazuki (id nyxara)",
   "character_id": "nyxara",
   "rarity": "LR",
-  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 99; CLAUDE.md line 11",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
   "name_source": "game",
   "element_source": "game (src/game/data.ts: void)",
   "version": 2,
@@ -64,5 +64,10 @@
   "changelog": [
     "rev 2 (2026-12-16, Forge FX): Moonfall v2 rebuild as the library showpiece (12 frames, re-timed sync).",
     "rev 3 (2026-12-17, Forge FX polish pass): Taller drop: cell grew 60 art px upward (136x164 art = 272x328, anchor y 322). Frame 00 glint now starts near the top, the frame 01 moon enters from the cell top faded in (one ramp step darker, top rows dithered), the frame 02 moon dives with long speed streaks trailing to the top before the frame 03 crash. Frames, fps and sync unchanged, so the Moonfall v2 sound timing still holds; only the anchor moves."
-  ]
+  ],
+  "rarity_legacy": "LR",
+  "element_game": "void",
+  "kit_role": "ultimate",
+  "kit_v2_review": "2026-12-17 (Forge FX): Kept: the violet/white giant moon still matches the revamp (lavender-silver hair, violet dress, crescent sword) and it is still the biggest effect in the library. Art, frames, fps and sync unchanged.",
+  "layer": "front"
 }

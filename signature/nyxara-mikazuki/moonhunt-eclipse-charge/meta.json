@@ -5,7 +5,8 @@
   "category": "signature",
   "element": "void",
   "palette": [
-    "moon"
+    "moon",
+    "lav"
   ],
   "sheet": "sheet.png",
   "sheet_1x": "sheet@1x.png",
@@ -16,22 +17,22 @@
   },
   "frames": 8,
   "cell": {
-    "w": 168,
-    "h": 208
+    "w": 160,
+    "h": 196
   },
   "cell_1x": {
-    "w": 84,
-    "h": 104
+    "w": 80,
+    "h": 98
   },
   "pixel_scale": 2,
   "fps": 12,
   "duration_ms": 667,
   "loop": false,
   "anchor": {
-    "x": 90,
+    "x": 82,
     "y": 78,
     "type": "center",
-    "attach": "caster chest/core; plays before Moonfall (ult wind-up). Draw in front of the caster."
+    "attach": "caster chest/core (charge-up plays on the caster before the ultimate); draw in front; plays before Moonfall"
   },
   "sync": {
     "anticipation": 0,
@@ -43,16 +44,23 @@
   "facing": "right",
   "flip_x_for_left": true,
   "blend": "normal",
-  "fits": [
-    "Nyxara Mikazuki ult wind-up (Moonfall)",
-    "LR summon/reveal flourish"
-  ],
-  "source": "GenerateImage key art -> grid-snap, palette-snap, cleanup (fx-work/fxpipe.py via fx-signature-work/sig_build.py)",
-  "notes": "Name borrowed from her banner weapon \"Moonhunt Eclipse\" (design README), used here as the charge-up; not a game skill. Frames 0-3 build, 4 is the white-corona flash, 5-7 collapse to a crescent and sparkle out.",
-  "character": "Nyxara Mikazuki",
+  "fits": [],
+  "source": "GenerateImage key art (kits v2) -> grid-snap, palette-snap, cleanup (study/pipeline/fxpipe.py via signature/_pipeline/kits_gen.py)",
+  "notes": "Invented name and chant (the game has no name for this yet). Chant invented.",
+  "character": "Nyxara Mikazuki (id nyxara)",
   "character_id": "nyxara",
   "rarity": "LR",
-  "rarity_source": "art/character-designs/README.md (Veilforgev2) line 99; CLAUDE.md line 11",
-  "name_source": "invented",
-  "element_source": "game (src/game/data.ts: void)"
+  "rarity_legacy": "LR",
+  "rarity_source": "docs/casting/roster-tracker.md (Veilforgev2, 17 Dec 2026; Kasting uses LR / SSR+ / SSR, SSR+ = old UR tier)",
+  "element_game": "void",
+  "element_source": "docs/casting/roster-tracker.md + cast-revamp design (void)",
+  "design_ref": "art/character-designs/cast-revamp/nyxara/ (design.png, pixel.png, sheet.png) in Veilforgev2",
+  "kit_version": 2,
+  "kit_role": "charge-up",
+  "name_source": "invented (named after her banner weapon)",
+  "layer": "front",
+  "revision": 2,
+  "changelog": [
+    "2026-12-17 rev 2 (kits v2): refit to the cast revamp look (lavender/silver hair, violet dress): motes spiral into a black eclipse, silver-white corona flash on f4, collapses into a silver crescent. Frames, fps and sync peak (4) unchanged."
+  ]
 }
